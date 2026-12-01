@@ -2,7 +2,7 @@
 
 
 <!-- LATEST:LINK:START -->
-> 最新一期：[最新-2026-12-01.html（HTML，双击打开）](最新-2026-12-01.html) ｜ [最新-2026-12-01.md（Markdown）](最新-2026-12-01.md) ｜ 2026-12-01：今日新增 408 篇，以下为逐篇独立中文摘用。
+> 最新一期：[最新-2026-12-02.html（HTML，双击打开）](最新-2026-12-02.html) ｜ [最新-2026-12-02.md（Markdown）](最新-2026-12-02.md) ｜ 2026-12-02：今日新增 557 篇，以下为逐篇独立中文摘用。
 <!-- LATEST:LINK:END -->
 
 每天自动抓取 arXiv `cs.CV`（计算机视觉与模式识别）分类的最新投稿，按日期归档并更新本页榜单。内容为论文标题、作者、摘要、分类与原文链接，适合快速扫一眼当天 CV / 深度学习视觉方向的新工作。
@@ -17,30 +17,30 @@
 
 <!-- PAPERS:START -->
 
-> 共收录 **3988** 篇 · 最近更新 2026-12-01 05:21 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
+> 共收录 **4545** 篇 · 最近更新 2026-12-02 05:22 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
 
 | 投稿日期 | 标题 | 作者 | 分类 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-11-27 | 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids | Florian Hahlbohm, Linus Franke et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37956) · [pdf](https://arxiv.org/pdf/2611.37956) |
-| 2026-11-27 | TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks | Jacob Lin, Simon Weber et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37954) · [pdf](https://arxiv.org/pdf/2611.37954) |
-| 2026-11-27 | CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation | Yaobo Liang, Lin Luo et al. | cs.RO | [abs](https://arxiv.org/abs/2611.37948) · [pdf](https://arxiv.org/pdf/2611.37948) |
-| 2026-11-27 | Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes | Johannes Weidenfeller, Frano Rajič et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37946) · [pdf](https://arxiv.org/pdf/2611.37946) |
-| 2026-11-27 | Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding | Hai-Long Sun, Chenglei Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37943) · [pdf](https://arxiv.org/pdf/2611.37943) |
-| 2026-11-27 | COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields | Xiaoshen Han, Jiahang Cao et al. | cs.RO | [abs](https://arxiv.org/abs/2611.37941) · [pdf](https://arxiv.org/pdf/2611.37941) |
-| 2026-11-27 | Mundo: Towards Customizable World Models | Yihang Luo, Zunnan Xu et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37932) · [pdf](https://arxiv.org/pdf/2611.37932) |
-| 2026-11-27 | Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image | Congyi Fan, Dezhi Zhu et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37929) · [pdf](https://arxiv.org/pdf/2611.37929) |
-| 2026-11-27 | Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving | Daniel Dauner, Maximilian Igl et al. | cs.RO | [abs](https://arxiv.org/abs/2611.37909) · [pdf](https://arxiv.org/pdf/2611.37909) |
-| 2026-11-27 | Neurosymbolic disaster assessment from satellite imagery | Arushi Gupta, Tianyuan Huang et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37905) · [pdf](https://arxiv.org/pdf/2611.37905) |
-| 2026-11-27 | Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT | Chou Mo, Yunzheng Zhu et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37901) · [pdf](https://arxiv.org/pdf/2611.37901) |
-| 2026-11-27 | AnyStitch: Generative Large Parallax Image Stitching | Zixuan Chen, Lingen Li et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37898) · [pdf](https://arxiv.org/pdf/2611.37898) |
-| 2026-11-27 | InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views | Katharina Schmid, Nicolas von Lützow et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37891) · [pdf](https://arxiv.org/pdf/2611.37891) |
-| 2026-11-27 | Localization Is Sufficient for GPS-Denied Aerial Navigation | Rukai Gao, Michael Lanier et al. | cs.RO | [abs](https://arxiv.org/abs/2611.37888) · [pdf](https://arxiv.org/pdf/2611.37888) |
-| 2026-11-27 | The Role of Recurrent Memory in Event-Based Vision | Xiao Xiang, Johan Lindqvist et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37880) · [pdf](https://arxiv.org/pdf/2611.37880) |
-| 2026-11-27 | EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents | Xinyue Liang, Yue Zhou et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37877) · [pdf](https://arxiv.org/pdf/2611.37877) |
-| 2026-11-27 | Argus: From Rasterized-Camera Self-Play to Real-Camera Driving | Yuan Yin, Elias Ramzi et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37876) · [pdf](https://arxiv.org/pdf/2611.37876) |
-| 2026-11-27 | Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI | Chou Mo, Shiyi Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37871) · [pdf](https://arxiv.org/pdf/2611.37871) |
-| 2026-11-27 | MineNetTrace: A trajectory inference approach and Sentinel-2 benchmark for global mine monitoring | Weikang Yu, Vincent Nwazelibe et al. | cs.CV | [abs](https://arxiv.org/abs/2611.37858) · [pdf](https://arxiv.org/pdf/2611.37858) |
-| 2026-11-27 | ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision | Cao Zhuo, Zhang Yingsheng et al. | cs.RO | [abs](https://arxiv.org/abs/2611.37854) · [pdf](https://arxiv.org/pdf/2611.37854) |
+| 2026-11-30 | Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation | Xu He, Runqi Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41909) · [pdf](https://arxiv.org/pdf/2611.41909) |
+| 2026-11-30 | RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement | Xueyi Liu, Haozhe Cui et al. | cs.RO | [abs](https://arxiv.org/abs/2611.41908) · [pdf](https://arxiv.org/pdf/2611.41908) |
+| 2026-11-30 | DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors | Junyuan Xiao, Guangmo Yi et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41907) · [pdf](https://arxiv.org/pdf/2611.41907) |
+| 2026-11-30 | Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction | Frano Rajič, Yutong Chen et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41905) · [pdf](https://arxiv.org/pdf/2611.41905) |
+| 2026-11-30 | DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image | I-Ting Tsai, Abe Davis et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41904) · [pdf](https://arxiv.org/pdf/2611.41904) |
+| 2026-11-30 | LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control | Shu Han, Bohan Li et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41903) · [pdf](https://arxiv.org/pdf/2611.41903) |
+| 2026-11-30 | FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows | Guy Levy, Dana Cohen-Bar et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41893) · [pdf](https://arxiv.org/pdf/2611.41893) |
+| 2026-11-30 | Vision in the Era of Agents: Toward Recursive Self-Improvement | Dong Chen, Shuai Ge et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41879) · [pdf](https://arxiv.org/pdf/2611.41879) |
+| 2026-11-30 | It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models | Giorgos Petsangourakis, Giorgos Sfikas et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41864) · [pdf](https://arxiv.org/pdf/2611.41864) |
+| 2026-11-30 | ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification | Faisal Ahmed | cs.CV | [abs](https://arxiv.org/abs/2611.41840) · [pdf](https://arxiv.org/pdf/2611.41840) |
+| 2026-11-30 | Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction | Amirreza M. Shebly, Mohammad Sarhangzadeh et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41838) · [pdf](https://arxiv.org/pdf/2611.41838) |
+| 2026-11-30 | Reciprocal World Models: Mutual Refinement of Planning and Imagination | Yifei Dong, Fengyi Wu et al. | cs.AI | [abs](https://arxiv.org/abs/2611.41827) · [pdf](https://arxiv.org/pdf/2611.41827) |
+| 2026-11-30 | General-purpose Medical Dense Prediction via Visual In-context Learning | Yuntian Bo, Piotr Koniusz et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41825) · [pdf](https://arxiv.org/pdf/2611.41825) |
+| 2026-11-30 | Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors | Hang Ye, Yuan Xu et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41803) · [pdf](https://arxiv.org/pdf/2611.41803) |
+| 2026-11-30 | RoMA: VLM as Universal Robot Policy via Environment Scaling | Siyuan Hu, Haiwen Diao et al. | cs.RO | [abs](https://arxiv.org/abs/2611.41797) · [pdf](https://arxiv.org/pdf/2611.41797) |
+| 2026-11-30 | Scaling Mixture-of-Experts Image Generators with Better Representations | Junchen Liu, Wei Xiong et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41781) · [pdf](https://arxiv.org/pdf/2611.41781) |
+| 2026-11-30 | From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs | Jiaqi Li, Guangming Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41777) · [pdf](https://arxiv.org/pdf/2611.41777) |
+| 2026-11-30 | ConceptBasis | Xinyun Zhou, Walter Gerych | cs.LG | [abs](https://arxiv.org/abs/2611.41772) · [pdf](https://arxiv.org/pdf/2611.41772) |
+| 2026-11-30 | Anchor the Man, Move the Camera | Yuntian Ke, Weijie Lyu et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41760) · [pdf](https://arxiv.org/pdf/2611.41760) |
+| 2026-11-30 | Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography | Yanan Liu, Xiaohan Yuan et al. | cs.CV | [abs](https://arxiv.org/abs/2611.41753) · [pdf](https://arxiv.org/pdf/2611.41753) |
 
 <!-- PAPERS:END -->
 
@@ -50,6 +50,7 @@
 
 <!-- ARCHIVE:START -->
 
+- [2026-12-02](data/2026-12-02.md)
 - [2026-12-01](data/2026-12-01.md)
 - [2026-11-30](data/2026-11-30.md)
 - [2026-11-29](data/2026-11-29.md)
@@ -63,7 +64,6 @@
 - [2026-11-21](data/2026-11-21.md)
 - [2026-11-20](data/2026-11-20.md)
 - [2026-11-19](data/2026-11-19.md)
-- [2026-11-18](data/2026-11-18.md)
 
 <!-- ARCHIVE:END -->
 
