@@ -2,7 +2,7 @@
 
 
 <!-- LATEST:LINK:START -->
-> 最新一期：[最新-2026-12-11.html（HTML，双击打开）](最新-2026-12-11.html) ｜ [最新-2026-12-11.md（Markdown）](最新-2026-12-11.md) ｜ 2026-12-11：今日新增 16 篇，以下为逐篇独立中文摘用。
+> 最新一期：[最新-2026-12-12.html（HTML，双击打开）](最新-2026-12-12.html) ｜ [最新-2026-12-12.md（Markdown）](最新-2026-12-12.md) ｜ 2026-12-12：今日新增 202 篇，以下为逐篇独立中文摘用。
 <!-- LATEST:LINK:END -->
 
 每天自动抓取 arXiv `cs.CV`（计算机视觉与模式识别）分类的最新投稿，按日期归档并更新本页榜单。内容为论文标题、作者、摘要、分类与原文链接，适合快速扫一眼当天 CV / 深度学习视觉方向的新工作。
@@ -17,30 +17,30 @@
 
 <!-- PAPERS:START -->
 
-> 共收录 **5000** 篇 · 最近更新 2026-12-11 08:19 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
+> 共收录 **5000** 篇 · 最近更新 2026-12-12 18:22 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
 
 | 投稿日期 | 标题 | 作者 | 分类 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-09 | StreamJIT: Duplex inference for Timely Proactive Video Interaction | Xuyi Yang, Xiaohan Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15490) · [pdf](https://arxiv.org/pdf/2612.15490) |
-| 2026-12-09 | Learning to Write Contextualized Visual Memories for Personal AI Agents | Thao Nguyen, Viet Nguyen et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15489) · [pdf](https://arxiv.org/pdf/2612.15489) |
-| 2026-12-09 | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim | Congrong Xu, Siyuan Bian et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15487) · [pdf](https://arxiv.org/pdf/2612.15487) |
-| 2026-12-09 | CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction | Jisang Han, Pedro Vélez et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15486) · [pdf](https://arxiv.org/pdf/2612.15486) |
-| 2026-12-09 | DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion | Yeji Choi, Paul Hyunbin Cho et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15485) · [pdf](https://arxiv.org/pdf/2612.15485) |
-| 2026-12-09 | Learning to Reason over Long-Horizon Personal Visual Data | Thao Nguyen, Viet Nguyen et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15482) · [pdf](https://arxiv.org/pdf/2612.15482) |
-| 2026-12-09 | CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology | Haipeng Zhao, Shahira Abousamra et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15465) · [pdf](https://arxiv.org/pdf/2612.15465) |
-| 2026-12-09 | Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast | Luchao Qi, Ishan Rajendrakumar Dave et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15464) · [pdf](https://arxiv.org/pdf/2612.15464) |
-| 2026-12-09 | Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications | Anannya Paul, Hajera Begum et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15460) · [pdf](https://arxiv.org/pdf/2612.15460) |
-| 2026-12-09 | Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization | Hongrui Yin, Hongyang Zhang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15437) · [pdf](https://arxiv.org/pdf/2612.15437) |
-| 2026-12-09 | $π^2$-Flow: Analyzing and Improving $π$-Flow | Yong-Hyun Park, Guande He et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15428) · [pdf](https://arxiv.org/pdf/2612.15428) |
-| 2026-12-09 | Conformal Uncertainty Calibration for 3D Gaussian Splatting | Melis Ocal, Alexander Timans et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15426) · [pdf](https://arxiv.org/pdf/2612.15426) |
-| 2026-12-09 | An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection | Alaa Daoud, Hiba Alqasir et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15425) · [pdf](https://arxiv.org/pdf/2612.15425) |
-| 2026-12-09 | What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition? | Thomas Gorges, Vincent Christlein | cs.CV | [abs](https://arxiv.org/abs/2612.15422) · [pdf](https://arxiv.org/pdf/2612.15422) |
-| 2026-12-09 | Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics | Aurora Rossi, Rohit Menon et al. | cs.RO | [abs](https://arxiv.org/abs/2612.15420) · [pdf](https://arxiv.org/pdf/2612.15420) |
-| 2026-12-09 | Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time | Samuel Li, Jiezhi Yang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15409) · [pdf](https://arxiv.org/pdf/2612.15409) |
-| 2026-12-09 | C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis | Shenglang Zhang, Xiang Ding et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15338) · [pdf](https://arxiv.org/pdf/2612.15338) |
-| 2026-12-09 | Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity | Hanyun Cui, Fansen Meng et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15336) · [pdf](https://arxiv.org/pdf/2612.15336) |
-| 2026-12-09 | MoLaW: Motion-Aligned Laplace-Pole Memory with Wavelet Refinement for All-in-One Video Restoration | Zhuodong Jiang, Zinuo You et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15315) · [pdf](https://arxiv.org/pdf/2612.15315) |
-| 2026-12-09 | ContextDepth: Boosting Metric Depth Estimation via Richer Context | Zeyu Xiao, Shuting Zhao et al. | cs.CV | [abs](https://arxiv.org/abs/2612.15290) · [pdf](https://arxiv.org/pdf/2612.15290) |
+| 2026-12-10 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | Kartik Narayan, Tian Cao et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17347) · [pdf](https://arxiv.org/pdf/2612.17347) |
+| 2026-12-10 | Code as Pixels: Language Model Programs for Better Image Diffusion | Hongyang Du, Yunfei Xie et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17346) · [pdf](https://arxiv.org/pdf/2612.17346) |
+| 2026-12-10 | VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing | Li-Zhong Szu-Tu, Ting-Lin Wu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17345) · [pdf](https://arxiv.org/pdf/2612.17345) |
+| 2026-12-10 | SoPhy: Physically Plausible Video Generation via Self-Distillation | Md Haider Zama, David Romero et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17344) · [pdf](https://arxiv.org/pdf/2612.17344) |
+| 2026-12-10 | MAGE: Metric Agentic Geometry Estimation using Accidental Rulers | Guangzhao He, Linyi Jin et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17342) · [pdf](https://arxiv.org/pdf/2612.17342) |
+| 2026-12-10 | SoundingBoxes: What, When, and Where Sounds Occur in Videos | Mengyu Yang, Oriol Nieto et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17343) · [pdf](https://arxiv.org/pdf/2612.17343) |
+| 2026-12-10 | Agentic Video Motion Editing with Point Tracks | Cheng-De Fan, Mian-Heng Shan et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17336) · [pdf](https://arxiv.org/pdf/2612.17336) |
+| 2026-12-10 | Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval | Honggyu An, Mungyeom Kim et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17335) · [pdf](https://arxiv.org/pdf/2612.17335) |
+| 2026-12-10 | Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding | Deheng Zhang, Letian Shi et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17323) · [pdf](https://arxiv.org/pdf/2612.17323) |
+| 2026-12-10 | VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization | Gayatri Deshmukh, Onkar Susladkar et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17316) · [pdf](https://arxiv.org/pdf/2612.17316) |
+| 2026-12-10 | Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri, Bikash Santra | cs.CV | [abs](https://arxiv.org/abs/2612.17312) · [pdf](https://arxiv.org/pdf/2612.17312) |
+| 2026-12-10 | Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | Dinura Dissanayake, Vishal M. Patel | cs.CV | [abs](https://arxiv.org/abs/2612.17307) · [pdf](https://arxiv.org/pdf/2612.17307) |
+| 2026-12-10 | In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics | Navve Wasserman, Colin Conwell | q-bio.NC | [abs](https://arxiv.org/abs/2612.17289) · [pdf](https://arxiv.org/pdf/2612.17289) |
+| 2026-12-10 | Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators | Qianqi Yan, Jinru Han et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17285) · [pdf](https://arxiv.org/pdf/2612.17285) |
+| 2026-12-10 | Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead | Jessica Bader, Mateusz Pach et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17284) · [pdf](https://arxiv.org/pdf/2612.17284) |
+| 2026-12-10 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | Qianqi Yan, Richard Y. Chen et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17277) · [pdf](https://arxiv.org/pdf/2612.17277) |
+| 2026-12-10 | Understanding and Harnessing Latent Knowledge in Large Foundation Models | Fei Shen, Linrui Xu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17246) · [pdf](https://arxiv.org/pdf/2612.17246) |
+| 2026-12-10 | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | Yuxuan Xue, Pradyumna YM et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17240) · [pdf](https://arxiv.org/pdf/2612.17240) |
+| 2026-12-10 | UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction | Junyu Zhang, Sirui Xu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17239) · [pdf](https://arxiv.org/pdf/2612.17239) |
+| 2026-12-10 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | Ahmed Heakl, Abdelrahman Elsayed et al. | cs.CV | [abs](https://arxiv.org/abs/2612.17232) · [pdf](https://arxiv.org/pdf/2612.17232) |
 
 <!-- PAPERS:END -->
 
@@ -50,6 +50,7 @@
 
 <!-- ARCHIVE:START -->
 
+- [2026-12-12](data/2026-12-12.md)
 - [2026-12-11](data/2026-12-11.md)
 - [2026-12-10](data/2026-12-10.md)
 - [2026-12-09](data/2026-12-09.md)
@@ -63,7 +64,6 @@
 - [2026-11-30](data/2026-11-30.md)
 - [2026-11-29](data/2026-11-29.md)
 - [2026-11-28](data/2026-11-28.md)
-- [2026-11-27](data/2026-11-27.md)
 
 <!-- ARCHIVE:END -->
 
