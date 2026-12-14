@@ -1,0 +1,2831 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-15 · 中文论文摘用 · CV Paper Daily</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin:0; background:#f6f7f9; color:#1f2328;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size:16px; line-height:1.75; }
+.wrap { max-width: 900px; margin:0 auto; padding: 32px 24px 80px; }
+header { background:#fff; border:1px solid #e3e6ea; border-radius:12px; padding:20px 24px; margin-bottom:20px; }
+header h1 { margin:0 0 8px; font-size:22px; }
+header .meta { color:#57606a; font-size:14px; }
+.notice { background:#fff8e6; border:1px solid #e8c66a; border-left:5px solid #d9a300;
+  border-radius:10px; padding:14px 18px; margin-bottom:20px; color:#5c4708; font-size:15px; }
+.notice strong { color:#5c4708; }
+nav a { color:#0969da; text-decoration:none; margin-right:14px; }
+nav a:hover { text-decoration:underline; }
+.card { background:#fff; border:1px solid #e3e6ea; border-radius:12px; padding: 8px 28px 28px; }
+h1 { font-size:26px; } h2 { font-size:20px; margin-top:36px; padding-top:16px; border-top:1px solid #eaecef; }
+h3 { font-size:17px; }
+blockquote { margin:12px 0; padding:8px 14px; background:#f6f8fa; border-left:4px solid #d0d7de; color:#57606a; }
+a { color:#0969da; } code { background:#f0f1f3; padding:1px 5px; border-radius:4px; font-size:.9em; }
+li { margin:4px 0; } hr { border:0; border-top:1px solid #eaecef; margin:28px 0; }
+strong { color:#111; }
+footer { text-align:center; color:#8c959f; font-size:13px; margin-top:28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>CV Paper Daily · 最新一期中文摘用（2026-12-15）</h1>
+  <div class="meta">每日一期，文件名带日期；本页只展示 2026-12-15 当天运行结果 ｜ 数据源 arXiv cat:cs.CV</div>
+  <nav style="margin-top:10px">
+    <a href="最新-2026-12-15.md">Markdown 版</a>
+    <a href="data/zh/2026-12-15.md">中文摘用归档（2026-12-15）</a>
+    <a href="data/2026-12-15.md">英文摘要日报</a>
+    <a href="README.md">项目说明</a>
+  </nav>
+</header>
+<div class="notice"><strong>提示：</strong>今日新增 163 篇，以下为逐篇独立中文摘用。</div>
+<div class="card">
+<h1>2026-12-15 · 中文论文摘用</h1>
+<blockquote>共 163 篇，每篇独立成节 ｜ 数据源：arXiv <code>cat:cs.CV</code> ｜ 中文内容由 WorkBuddy 定时任务依据英文摘要整理，原文链接见各节</blockquote>
+<h2>目录</h2>
+<ol>
+<li><a href="#1-2612.19038">ArcheOne-3D：在真实场景中定位任意三维物体</a></li>
+<li><a href="#2-2612.19037">SCHetch：面向图像可验证 PCB 原理图重建的视觉语言模型基准</a></li>
+<li><a href="#3-2612.19034">PLAMI：面向长时程操作的高效机器人智能体</a></li>
+<li><a href="#4-2612.19012">FaceDiP：面向海量开放集人脸识别的身份级差分隐私</a></li>
+<li><a href="#5-2612.19001">面向实时自主无人机竞速的单目惯性多门状态估计</a></li>
+<li><a href="#6-2612.18990">What, Where, Why：视觉语言模型的可解释权重空间去偏</a></li>
+<li><a href="#7-2612.18988">看见却未使用：视觉语言模型的视觉定位在提示阶段即已冻结</a></li>
+<li><a href="#8-2612.18985">动作条件视频世界模型作为通用机器人数据平台</a></li>
+<li><a href="#9-2612.18975">拓扑决定可操控性：V-JEPA 2 中物理变量的几何与因果控制</a></li>
+<li><a href="#10-2612.18943">Qwen-Image-2.1：通用、快速、强大的开源图像生成基础模型</a></li>
+<li><a href="#11-2612.18933">往返之间：面向少步流匹配的高阶双向一致性</a></li>
+<li><a href="#12-2612.18922">TRACER：面向可泛化图像伪造检测的双证据建模</a></li>
+<li><a href="#13-2612.18911">学习候选质量头的全日面 U-Net 细丝级融合</a></li>
+<li><a href="#14-2612.18892">不再浅尝辄止：CT 报告生成需要位置、尺寸与更强基线</a></li>
+<li><a href="#15-2612.18891">MOD-ISP：模块化、开放、可微的图像信号处理器</a></li>
+<li><a href="#16-2612.18889">MALiBU3D：面向大规模三维场景理解的多任务航空激光雷达基准</a></li>
+<li><a href="#17-2612.18876">面向混合专家全切片图像分类的区域图最优传输路由</a></li>
+<li><a href="#18-2612.18862">LesionCompass：探测文本提示三维医学模型的病灶位置理解</a></li>
+<li><a href="#19-2612.18860">在环配准：来自基础模型特征的跨模态相似度学习</a></li>
+<li><a href="#20-2612.18840">Dash3R：学习与评估真实场景行车记录仪里程计</a></li>
+<li><a href="#21-2612.18839">为有限步生成 ODE 学习推理时钟</a></li>
+<li><a href="#22-2612.18829">DILITHIUM：7 特斯拉磁共振血管成像中有限监督下的血管分割</a></li>
+<li><a href="#23-2612.18819">DexAnchor：灵巧人形机器人上身体参照几何的关系空间重定向</a></li>
+<li><a href="#24-2612.18818">从图片中寻找 CAD 零件：开放图像编码器的免训练基准</a></li>
+<li><a href="#25-2612.18809">从 B-rep CAD 文件精确检索机械零件：免训练图像编码器的基准评估</a></li>
+<li><a href="#26-2612.18799">基于学习式结构节点定位的紧凑裂缝骨架图矢量化及其工程分析</a></li>
+<li><a href="#27-2612.18731">FORGE3D：基于潜在强制的忠实观测驱动三维网格生成</a></li>
+<li><a href="#28-2612.18710">实时流式视觉语言模型的自适应帧率</a></li>
+<li><a href="#29-2612.18696">Segmento：三维生物医学成像数据集的灵活上下文分割</a></li>
+<li><a href="#30-2612.18693">LiveSpace：面向流式空间智能的在线空间记忆与实时推理</a></li>
+<li><a href="#31-2612.18687">FluxLoRA：噪声伪标签下的通量受限动态低秩自适应</a></li>
+<li><a href="#32-2612.18686">多模态模型的自主推理时扩展</a></li>
+<li><a href="#33-2612.18685">Mosaic4D：光线锚定的四维网格生成</a></li>
+<li><a href="#34-2612.18683">光度立体先验增强的稀疏多视图立体</a></li>
+<li><a href="#35-2612.18674">SLA：面向多模态上下文学习模型的样本与层级自适应加速</a></li>
+<li><a href="#36-2612.18661">从扩散到实时：把音频驱动说话头视频蒸馏为小型自回归头像的角色无关配方</a></li>
+<li><a href="#37-2612.18659">缺失模态并非致命：面向鲁棒 RGB-IR 检测的双向共享坐标补全</a></li>
+<li><a href="#38-2612.18657">面向半监督三维医学图像分割的风险预算动作后验匹配</a></li>
+<li><a href="#39-2612.18635">GUTooth：基于几何展开的三维牙齿分割</a></li>
+<li><a href="#40-2612.18634">SQuARe：从任意冻结体积编码器得到鲁棒的研究级放射模型</a></li>
+<li><a href="#41-2612.18621">DAMoE-DETR：面向密度异构小目标检测的自适应专家混合特征变换</a></li>
+<li><a href="#42-2612.18615">DECODE：在长自回归视频生成的自蒸馏中解耦不可预测内容与漂移</a></li>
+<li><a href="#43-2612.18609">解码超声成像中的联合嵌入预测架构</a></li>
+<li><a href="#44-2612.18597">相空间泼溅：无需傅里叶变换、基于 Gabor 原子的傅里叶叠层成像</a></li>
+<li><a href="#45-2612.18572">面向 CTC 语音与文本识别的认证帧剪枝</a></li>
+<li><a href="#46-2612.18553">AntiUAV3D：真实场景单目三维无人机检测的大规模基准</a></li>
+<li><a href="#47-2612.18544">自动路况评分需要多少标注：巴西维护状况指数的紧凑行车记录仪数据集与公里级验证</a></li>
+<li><a href="#48-2612.18541">学习迁移什么：面向多模态短视频虚假信息检测的许可路由机制专家</a></li>
+<li><a href="#49-2612.18513">Stroke-JEPA：逐笔勾勒世界</a></li>
+<li><a href="#50-2612.18510">SketchSmith：看见应当存在之物，而非仅已画之物</a></li>
+<li><a href="#51-2612.18500">EO-DINO：面向地球观测的无标签自蒸馏</a></li>
+<li><a href="#52-2612.18497">基于语义部件元数据的视觉反事实解释方法与评估</a></li>
+<li><a href="#53-2612.18495">不断开而重定向：面向多实例图像编辑的旋转式残差引导</a></li>
+<li><a href="#54-2612.18487">从 token 到物理证据：面向高效 3D-VLM 的查询感知视觉压缩</a></li>
+<li><a href="#55-2612.18471">HistoGym：在观察预算下比较全切片导航智能体与病理医生</a></li>
+<li><a href="#56-2612.18467">MyoFLAME：面向统计三维人脸模型的逆物理肌肉激活</a></li>
+<li><a href="#57-2612.18461">TBDM：面向手术手势分割的时间边界蒸馏模块</a></li>
+<li><a href="#58-2612.18458">AnchorWorld：基于最优传输的空间可控三维世界生成</a></li>
+<li><a href="#59-2612.18449">快速推理、更好泛化：面向世界动作模型的区域感知监督</a></li>
+<li><a href="#60-2612.18434">面向视频重拍的表面锚定对应注入</a></li>
+<li><a href="#61-2612.18432">LedgerSVG：面向广覆盖 SVG 生成与有状态编辑的需求账本评测</a></li>
+<li><a href="#62-2612.18421">ArchaeoRestore：基于文本引导视频生成的三维考古修复</a></li>
+<li><a href="#63-2612.18406">GestaltHeart：从不对齐的碎片修补破碎之心</a></li>
+<li><a href="#64-2612.18396">$Σ$-0：从任意示范学习人形灵巧全身操作</a></li>
+<li><a href="#65-2612.18394">TailKeep：基于谱尾部选择的查询无关视觉 KV 缓存压缩</a></li>
+<li><a href="#66-2612.18392">面向自主空中搜救的单目视觉洪水深度评估：统一分割与深度估计框架</a></li>
+<li><a href="#67-2612.18387">视觉语言模型中类人的颜色辨别：色调—色度不对称、色彩空间依赖与规模效应</a></li>
+<li><a href="#68-2612.18375">重新审视三维基础模型的基于边缘位姿优化</a></li>
+<li><a href="#69-2612.18370">TNI-Seg：提示干预下医学视觉语言分割的文本无干扰</a></li>
+<li><a href="#70-2612.18363">用于可编辑视频转描的保对应贝塞尔样条</a></li>
+<li><a href="#71-2612.18341">分离与校准：基于 MLLM 的免训练同物识别</a></li>
+<li><a href="#72-2612.18338">WorldTriage：面向多模态世界模型的类型化证据修复</a></li>
+<li><a href="#73-2612.18333">SituFit：任务、状态与关系变化下的相对物体适用性推理</a></li>
+<li><a href="#74-2612.18327">UniVAD：用视觉测试时提示检测未知异常的统一框架</a></li>
+<li><a href="#75-2612.18322">ProtoQPM：面向全局可解释图像分类的通用、骨干对齐原型</a></li>
+<li><a href="#76-2612.18304">StrataMem：面向高效流式视频推理的异构记忆抽象</a></li>
+<li><a href="#77-2612.18297">ViPDA：以双路径适配利用预训练视觉先验改进VLM工业异常检测</a></li>
+<li><a href="#78-2612.18295">SurgAnon：基于门控多提示文本融合与时序建模的机器人手术视频离体检测</a></li>
+<li><a href="#79-2612.18273">变分人体姿态生成中的先验学习</a></li>
+<li><a href="#80-2612.18270">基于相对表示的持续人脸深度伪造检测</a></li>
+<li><a href="#81-2612.18253">把商用IP摄像头改造为智能生物特征视觉节点：面向实时人脸识别的生产级边缘-云混合架构</a></li>
+<li><a href="#82-2612.18237">SAFARI：面向零样本目标导航的功能区域目标自适应搜索</a></li>
+<li><a href="#83-2612.18234">PTLUT-Fuse：面向高效红外-可见视频融合的持久状态条件查找表动态</a></li>
+<li><a href="#84-2612.18211">ObsOcc：面向具身场景的观测结构化高斯占据</a></li>
+<li><a href="#85-2612.18207">MiroHand：面向第一人称手部重建的统一多模态模型</a></li>
+<li><a href="#86-2612.18196">EvaMM：长视频推理中多模态记忆的关系化证据访问</a></li>
+<li><a href="#87-2612.18182">H-SynerFlow：用超图结构学习协同时空流用于动作质量评估</a></li>
+<li><a href="#88-2612.18177">迈向小样本手语识别</a></li>
+<li><a href="#89-2612.18170">TAMCAR-Morph：基于Mamba的时间上下文感知框架用于可变形心脏MRI配准</a></li>
+<li><a href="#90-2612.18167">MolParser-2-Evolving：无需人工标注的自进化OCSR系统</a></li>
+<li><a href="#91-2612.18159">从扫描中文族谱自动构建家谱的流程</a></li>
+<li><a href="#92-2612.18156">MedITRP：用生物医学视觉语言模型实现图像-表格角色条件提示</a></li>
+<li><a href="#93-2612.18155">NAVSIMv2+：LiDAR 何时有助于端到端驾驶</a></li>
+<li><a href="#94-2612.18150">面向医学图像理解的跨模态异构特权策略优化</a></li>
+<li><a href="#95-2612.18134">从批评到贡献：为图像编辑 grounding VLM 反馈</a></li>
+<li><a href="#96-2612.18129">面向高效图像超分辨率的信息共享Transformer</a></li>
+<li><a href="#97-2612.18122">基于概率投影的高斯溅射自适应相机优化</a></li>
+<li><a href="#98-2612.18100">EgoReal2Sim：通过自改进智能体仿真生成物理接地的第一人称交互</a></li>
+<li><a href="#99-2612.18055">CamoPoint：面向伪装目标检测的掩码感知修正点提示学习</a></li>
+<li><a href="#100-2612.18041">ScoreLens：基于域条件的统一图像评分</a></li>
+<li><a href="#101-2612.18040">为预测性机器人控制学习稳定的视觉令牌</a></li>
+<li><a href="#102-2612.18033">D-GIFs：用于多感官场景重建的三维高斯红外场</a></li>
+<li><a href="#103-2612.18029">OmniSAR：面向小样本SAR图像分类的统一数据集与基准</a></li>
+<li><a href="#104-2612.18026">ReVARE：视觉自回归模型中基于残差对齐的尺度路由概念擦除</a></li>
+<li><a href="#105-2612.18021">面向预训练模型周围领域专家发现的逐样本优化几何</a></li>
+<li><a href="#106-2612.18017">HeadFreeVLN：弥合全景视觉语言导航中的驱动与碰撞鸿沟</a></li>
+<li><a href="#107-2612.18012">VGTT：面向6G沉浸式通信的前馈式视觉几何令牌传输</a></li>
+<li><a href="#108-2612.18007">σ-Shift：重新思考世界-动作模型中一步动作生成的流初始化</a></li>
+<li><a href="#109-2612.17998">通过正弦非线性嵌入暴露格点一致的生成痕迹</a></li>
+<li><a href="#110-2612.17984">PACE：免训练的证据驱动点击渐进仲裁用于GUI定位</a></li>
+<li><a href="#111-2612.17983">C2F-GRPO：面向多样化文生图的由粗到细提示探索与选择性轨迹投影</a></li>
+<li><a href="#112-2612.17980">基于子孔径图像域DC-QIM的光场图像重聚焦一致水印</a></li>
+<li><a href="#113-2612.17971">DILUT：用于高效图像复原的差分索引查找表</a></li>
+<li><a href="#114-2612.17964">基于退化对齐特征帧的盲一对多图像复原</a></li>
+<li><a href="#115-2612.17945">Look Again：基于智能体引导纠正的交互式高斯场景分割</a></li>
+<li><a href="#116-2612.17931">HiBranch：面向解剖树建模的分层隐式表示</a></li>
+<li><a href="#117-2612.17929">基于一步反演的快速跨域图像合成</a></li>
+<li><a href="#118-2612.17928">免训练的精确预算Haar引导分配与图条件两阶段图像压缩感知</a></li>
+<li><a href="#119-2612.17922">基于语义-几何提议验证交换的免训练开放词汇稠密建图</a></li>
+<li><a href="#120-2612.17921">胸片报告生成中放射科医生纠正的依赖感知传播</a></li>
+<li><a href="#121-2612.17905">R²EC：以推理为中心的指代表达理解基准与渐进推理智能体</a></li>
+<li><a href="#122-2612.17896">MCL-VLA：用视觉-语言-动作模型做多选驾驶</a></li>
+<li><a href="#123-2612.17895">约束隐空间编辑实现人口属性保持的人脸混淆</a></li>
+<li><a href="#124-2612.17894">RigSplat：多传感器驾驶仿真中场景与 rig 的联合精修</a></li>
+<li><a href="#125-2612.17893">FAU CAAI 参加 FathomNetCLEF 2026：多架构集成与分布感知测试时增强</a></li>
+<li><a href="#126-2612.17889">EdiTok：在 token 空间中学习编辑三维场景</a></li>
+<li><a href="#127-2612.17885">DashWorld：在仪表盘上评测视觉世界模型</a></li>
+<li><a href="#128-2612.17882">面向多标签眼底分类的人口引导表示学习与诊断一致性</a></li>
+<li><a href="#129-2612.17881">从预训练任务到临床评分：自监督表示迁移用于Fazekas评分预测</a></li>
+<li><a href="#130-2612.17877">ViewFly：面向零样本空中视觉语言导航的语义视点目标规划</a></li>
+<li><a href="#131-2612.17876">COLORS：整合正交LoRA子空间的持续学习</a></li>
+<li><a href="#132-2612.17867">临床提示引导的区域自适应低质眼底图像增强与不确定性感知融合</a></li>
+<li><a href="#133-2612.17862">比特量化从何处破坏视觉语言模型的安全性？</a></li>
+<li><a href="#134-2612.17844">ET⁵：用于线性化视觉Transformer测试时训练的高效初始化</a></li>
+<li><a href="#135-2612.17838">通过分层曝光组合成与特征自适应实现鲁棒多曝光HDR重建</a></li>
+<li><a href="#136-2612.17836">FQD-R1：通过歧义感知记忆与显著性 grounded 推理做细粒度质量决策</a></li>
+<li><a href="#137-2612.17833">低数据场景下配对X光影像与分割掩码的双流文本引导生成</a></li>
+<li><a href="#138-2612.17828">让VGGT可用于无位姿稀疏视图三维高斯溅射</a></li>
+<li><a href="#139-2612.17794">RivetAR：面向移动增强现实的连续动态锚定</a></li>
+<li><a href="#140-2612.17785">READ：视觉语言模型中基于证据的记忆缓解</a></li>
+<li><a href="#141-2612.17775">先定位后定向：三维场景情境位姿检索的分解监督</a></li>
+<li><a href="#142-2612.17766">重思在线强化学习中的探索：基于扩散的机器人策略</a></li>
+<li><a href="#143-2612.17745">LAXE：跨本体学习统一隐动作空间</a></li>
+<li><a href="#144-2612.17744">EmbroiderAnything：从野外图像生成机器可用的刺绣图案</a></li>
+<li><a href="#145-2612.17735">左并非右：训练翻转决定侧别线索，测试时翻转必须与之匹配</a></li>
+<li><a href="#146-2612.17715">AnnoAnything3D：在三维中自动标注任意对象、任意位置</a></li>
+<li><a href="#147-2612.17710">StemCue：面向影视后期的分轨时间线可控视频配音生成</a></li>
+<li><a href="#148-2612.17699">Video-GRASP：学习组合证据以理解细粒度人类活动</a></li>
+<li><a href="#149-2612.17691">HArMo：第一人称视角下关键点引导的手部关节运动预测</a></li>
+<li><a href="#150-2612.17681">GHOST：非同步时空几何人体重建</a></li>
+<li><a href="#151-2612.17680">EMMA：通过环境扰动在流形上进行能量匹配</a></li>
+<li><a href="#152-2612.17667">EgoREACH：真实工作场景中动作、相机轨迹与三维手部姿态的第一人称数据集</a></li>
+<li><a href="#153-2612.17656">ObjBridge：把对象级语言三维模型桥接到文本到场景检索</a></li>
+<li><a href="#154-2612.17641">自然动作的结构预测物理感知</a></li>
+<li><a href="#155-2612.17634">基于 RGB 与关键点的深度学习词级美国手语识别对比</a></li>
+<li><a href="#156-2612.17632">UnsupTissueFlow：运动引导的无监督软组织分割</a></li>
+<li><a href="#157-2612.17629">面向 FPGA 视觉推理的整体图优化与协同设计</a></li>
+<li><a href="#158-2612.17627">多视图总是更好吗？PRISM-ECG：评估心电分类的表征</a></li>
+<li><a href="#159-2612.17616">TCut：无监督零样本分割的二邻接转置图与基于度的簇数估计</a></li>
+<li><a href="#160-2612.17569">一次混合，共同学习：面向单轮联邦学习的预算化隐空间混合</a></li>
+<li><a href="#161-2612.17566">GNSS 辅助自校准 UAV 摄影测量中的曝光时刻模糊性：不变性、可识别性与无曝光反馈的定时</a></li>
+<li><a href="#162-2612.17505">从早期训练预测神经网络精度：基于激活的 Taylor 重要性与输入冗余</a></li>
+<li><a href="#163-2612.18591">量化多模态大语言模型中的偏差：弃答偏移与输出不稳定</a></li>
+</ol>
+<hr>
+<a id="1-2612.19038"></a>
+<h2>1. ArcheOne-3D：在真实场景中定位任意三维物体</h2>
+<ul>
+<li><strong>原题</strong>：ArcheOne-3D: Grounding Any 3D Object in the Wild</li>
+<li><strong>作者</strong>：Dingkang Liang, Sifan Tu, Yilin Zhao et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.19038">arXiv</a> · <a href="https://arxiv.org/pdf/2612.19038">PDF</a></li>
+<li><strong>关键词</strong>：三维定位、多模态大模型、指令理解、空间智能、深度感知</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：ArcheOne-3D 提出原生三维多模态大模型，输入图像与指令即可识别物体并直接输出结构化三维框，还能解读深度增强空间感知。构建含八十五万图像与四百六十九万三维框的大规模数据集。七类指令与四个基准上超越专用单目定位模型，基于此的 VLA 在 RoboTwin2.0 成功率提升 4.2%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有多模态大模型以二维为中心，难以满足需与物理世界交互、指令指向三维物体的空间智能系统。</li>
+<li>方法：输入图像与指令直接输出结构化三维框并解读深度，设计四类自然语言三维定位任务与配套大规模数据集。</li>
+<li>结果/结论：七类指令、四个基准上超越专用单目三维定位与空间理解模型；基于此的 VLA 在 RoboTwin2.0 成功率提升 4.2%。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="2-2612.19037"></a>
+<h2>2. SCHetch：面向图像可验证 PCB 原理图重建的视觉语言模型基准</h2>
+<ul>
+<li><strong>原题</strong>：SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images</li>
+<li><strong>作者</strong>：Qinpei Luo, Ruichun Ma, Xinyu Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.19037">arXiv</a> · <a href="https://arxiv.org/pdf/2612.19037">PDF</a></li>
+<li><strong>关键词</strong>：PCB 原理图、视觉语言模型、基准测试、电气连通性、网表准确率</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：SCHetch 是从图像重建 PCB 原理图的可验证基准，含 2171 个真实样本。任务要求识别电路符号、网络标签与连线并推理关系，再生成结构化 Python 代码产出 KiCad 设计。评测十三个模型发现，最强模型也难忠实复现连通性，最佳模型检索模式网表 Jaccard 仅 51.9%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视觉语言模型能否理解复杂工程制品并构建实用工程设计仍缺乏系统探索。</li>
+<li>方法：构建含 2171 真实样本的 PCB 原理图重建基准，从符号检索、电气规则、布局重叠与网表准确率评测十三个模型。</li>
+<li>结果/结论：最强模型也难忠实复现连通性，最佳 GPT-6-Astra 检索模式平均网表 Jaccard 仅 51.9%，错误分布在流程多个环节。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="3-2612.19034"></a>
+<h2>3. PLAMI：面向长时程操作的高效机器人智能体</h2>
+<ul>
+<li><strong>原题</strong>：PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</li>
+<li><strong>作者</strong>：Sara Pieri, Paul Pacaud, Josef Sivic et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.19034">arXiv</a> · <a href="https://arxiv.org/pdf/2612.19034">PDF</a></li>
+<li><strong>关键词</strong>：机器人智能体、长时程操作、视觉语言动作模型、执行监控、失败恢复</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：PLAMI 是围绕冻结 VLA 策略做规划、监控与干预的智能体框架：委派子任务并生成执行报告与视觉摘要诊断失败，失败时决定重试或直接纠正，决策仅依赖机器人可获取信息。在 RoboCasa365 等上取得最优，较基础工具智能体成功率提高 16.7 点、推理成本降 3.6 倍。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：VLA 执行高效但长时程推理与失败恢复弱，通用智能体推理强却直接控制开销大，需协调接口。</li>
+<li>方法：以冻结 VLA 为执行器，智能体生成执行报告与视觉摘要监控进度，失败时选择重试或定向直接控制干预。</li>
+<li>结果/结论：在 RoboCasa365、RoboVoLo 与真实 UR5 上达最优，成功率提高 16.7 点且推理成本降 3.6 倍。</li>
+<li>局限或适用：决策仅依赖机器人可获取信息、无需特权状态或成功信号，属适用条件；其他局限摘要未说明。</li>
+</ol>
+<a id="4-2612.19012"></a>
+<h2>4. FaceDiP：面向海量开放集人脸识别的身份级差分隐私</h2>
+<ul>
+<li><strong>原题</strong>：FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition</li>
+<li><strong>作者</strong>：Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.19012">arXiv</a> · <a href="https://arxiv.org/pdf/2612.19012">PDF</a></li>
+<li><strong>关键词</strong>：差分隐私、人脸识别、身份级隐私、合成预训练、梯度裁剪</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：FaceDiP 面向开放集人脸识别的身份级差分隐私：先在合成身份上预训练，再按公开哈希将真实身份分组、按组裁剪梯度微调，以每人及图像为核算单位，用逐步估计的原型计算间隔损失。在 WebFace42M 微调后，IJB-C 误配率 10^-4 时真配率达 90.31%，LFW 达 99.37%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：人脸识别模型在数百万图像上训练，对训练个体存在隐私风险，差分隐私可限制单条数据对模型的影响。</li>
+<li>方法：合成身份预训练后，在身份级差分隐私下按公开哈希分组、按组裁剪梯度微调，以人为核算单位并用逐步估计原型算间隔损失。</li>
+<li>结果/结论：IJB-C 上误配率 10^-4 时真配率 90.31%、LFW 99.37%；同预算算力下较六种先前最佳方法高 3.32%。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="5-2612.19001"></a>
+<h2>5. 面向实时自主无人机竞速的单目惯性多门状态估计</h2>
+<ul>
+<li><strong>原题</strong>：Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing</li>
+<li><strong>作者</strong>：Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.19001">arXiv</a> · <a href="https://arxiv.org/pdf/2612.19001">PDF</a></li>
+<li><strong>关键词</strong>：无人机竞速、视觉惯性里程计、多门 PnP、卡尔曼滤波、状态估计</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文提出仅用单目卷帘快门相机与惯性测量单元的纯门控实时无人机竞速系统。其贡献包括：以合成图像为主训练并用域适配和关键点损失的门角检测器、融合所有可见门角的多门全局 PnP 位姿求解，以及补偿感知延迟的双状态卡尔曼滤波。公开高速数据集上达分米级精度，在 A2RL 实时完成多圈比赛。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：自主竞速无 GPS，VIO 会累积漂移且激烈飞行下受运动模糊影响；纯门控方法受门检测精度与几何利用度限制。</li>
+<li>方法：合成图像训练门角检测器加域适配，多门全局 PnP 融合可见门角，双状态卡尔曼滤波补偿延迟并平滑稀疏修正。</li>
+<li>结果/结论：公开高速数据集分米级精度，媲美最强单目方案且无需 VIO 前端；在 A2RL 实时跑完从资格赛到决赛的多圈赛事。</li>
+<li>局限或适用：检测变差时精度优雅退化；摘要未说明其他局限。</li>
+</ol>
+<a id="6-2612.18990"></a>
+<h2>6. What, Where, Why：视觉语言模型的可解释权重空间去偏</h2>
+<ul>
+<li><strong>原题</strong>：What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models</li>
+<li><strong>作者</strong>：Matteo Morellini, Francesco Gentile, Davide Talon et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18990">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18990">PDF</a></li>
+<li><strong>关键词</strong>：CLIP、去偏、权重编辑、机理解释、最差组准确率</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：WeFix 从类名出发发现 CLIP 中未知捷径并用机理解释指导定向权重编辑：用可读术语识别模型依赖的伪属性，追溯其影响定位到细粒度注意力组件，隔离出优先伪属性的组件后以闭式编辑移除其影响。无需偏见先验或任务图像，三个基准九个 CLIP 骨干上最差组准确率平均提升 11.3 点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视觉语言模型可能依赖伪上下文而非类别特征预测，事后去偏常不清楚移除了什么、位于何处、是否损失有用证据。</li>
+<li>方法：从类名识别伪属性、追溯并定位到细粒度注意力组件，解释其为何影响预测，再用闭式权重编辑选择性移除影响。</li>
+<li>结果/结论：三个基准九个 CLIP 骨干上，无偏见先验时最差组准确率平均较最强基线提升 11.3 点，且目标计算可解释。</li>
+<li>局限或适用：无需偏见先验与任务图像，有未标注图像可用 WeFix+ 结合视觉证据；摘要未说明其他局限。</li>
+</ol>
+<a id="7-2612.18988"></a>
+<h2>7. 看见却未使用：视觉语言模型的视觉定位在提示阶段即已冻结</h2>
+<ul>
+<li><strong>原题</strong>：Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models</li>
+<li><strong>作者</strong>：Mahyar Ghazanfari, Milad Heidari Sorkhehdizaj, Peng Wei ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18988">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18988">PDF</a></li>
+<li><strong>关键词</strong>：视觉语言模型、生成期注意力、视觉定位、KV 缓存、因果干预</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文研究视觉语言模型生成时图像注意力的价值，发现在选项式问答中其贡献有限：生成时切断图像访问仅改变 34% 答案，影响正确性的变化近乎各半；提示时切断则 73% 有害。十个模型上 87% 的准确率增益在仅提示可见图像时已获得。提示后清除图像键值可释放 69% 缓存，仅损失 2.1 点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：许多方法操控生成期图像注意力，作者追问读完提示后它究竟还带来什么。</li>
+<li>方法：在选项式视觉问答中对生成期与提示期分别做图像访问切断、状态损坏与跨图像移植等因果干预，覆盖十个 2B 至 32B 模型。</li>
+<li>结果/结论：87% 增益在提示阶段已锁定、生成期内容多为冗余；提示后清除图像键值释放 69% 缓存仅损失 2.1 点。</li>
+<li>局限或适用：图像描述任务中生成期致盲使物体幻觉平均增四倍；摘要未说明其他局限。</li>
+</ol>
+<a id="8-2612.18985"></a>
+<h2>8. 动作条件视频世界模型作为通用机器人数据平台</h2>
+<ul>
+<li><strong>原题</strong>：Action-Conditioned Video World Model as a Generalist Robotic Data Platform</li>
+<li><strong>作者</strong>：Weiyang Jin, Haoyu Wu, Songchun Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18985">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18985">PDF</a></li>
+<li><strong>关键词</strong>：视频世界模型、动作条件、机器人数据平台、头戴视角、数据增广</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Echo-RoboWorld 把动作条件视频世界模型做成机器人数据平台：适配头戴视角并投影末端目标引导双臂，数据块绑定片段、动作与来源而不标注成功。WorldArena 上美学更优、FID 与 FVD 更低，ERWBench 上 Overall 75.32 优于 DreamDojo 的 58.79。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：真实机器人视频无法告知学习者被指令的动作或任务是否成功验证，需可追溯的数据平台。</li>
+<li>方法：将动作条件视频世界模型适配头戴视角、投影末端目标引导双臂，生成绑定指令动作与来源、不附成功标签的数据块。</li>
+<li>结果/结论：WorldArena 上美学更优且 FID、FVD 更低；ERWBench Overall 75.32 优于 DreamDojo 的 58.79。</li>
+<li>局限或适用：RoboTwin 微调中替换 20% 视角提升 Elo，过大比例反损表现，且数据不附成功标签；摘要未说明其他局限。</li>
+</ol>
+<a id="9-2612.18975"></a>
+<h2>9. 拓扑决定可操控性：V-JEPA 2 中物理变量的几何与因果控制</h2>
+<ul>
+<li><strong>原题</strong>：Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2</li>
+<li><strong>作者</strong>：Vishal Das, Vivek Khetan ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.AI, cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18975">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18975">PDF</a></li>
+<li><strong>关键词</strong>：V-JEPA 2、表示几何、可操控性、最优传输、流形编辑</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文用 16 帧单圆盘合成视频研究冻结 V-JEPA 2 编码器，发现方向、速度、加速度均可线性解码，但拓扑不同：速度与加速度在开曲线上，方向构成闭环。跨环线性编辑穿过空洞产生幽灵状态；沿周期样条的流形编辑四层后保留 76%，并把潜在预测器导向目标方向，优于线性操控。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视频世界模型表示中线性可解码并不保证因果可控，需厘清表示几何如何决定对物理变量的操控。</li>
+<li>方法：在无泄漏显著性池化与留出值评估下，用线性探针擦除、直线编辑、跨环切割与流形编辑对照，检验三变量的解码与操控。</li>
+<li>结果/结论：方向闭环导致直线编辑产生幽灵状态；单次流形编辑四层后保留 76%，潜在预测器导向达可实现增益的 89%，远高于线性操控的 6.6%。</li>
+<li>局限或适用：结论来自简化合成测试床，自然视频中裕度可能变化；满足线性探针不等于能操控世界模型。</li>
+</ol>
+<a id="10-2612.18943"></a>
+<h2>10. Qwen-Image-2.1：通用、快速、强大的开源图像生成基础模型</h2>
+<ul>
+<li><strong>原题</strong>：Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model</li>
+<li><strong>作者</strong>：Shengming Yin, Zhening Liu, Ningyuan Tang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18943">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18943">PDF</a></li>
+<li><strong>关键词</strong>：图像生成、文生图、图像编辑、混合粒度注意力、蒸馏</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Qwen-Image-2.1 统一文生图、单图与多图编辑和透明图像生成。其用 RGB 与 RGBA 潜在对齐变分自编码器，使 RGB 潜空间模型无需重训即用 RGBA 解码器；解耦后训练配合同策略蒸馏统一栅格强化与透明感知。混合粒度因果注意力复用静态 KV 缓存，多参考图下加速 6.70 倍。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：开源模型多在文字渲染、人像等垂类出色，闭源通用模型流程不透明且算力重，社区需要通用快速强基础模型。</li>
+<li>方法：潜在对齐 RGB/RGBA 变分自编码器、解耦 RGB 与 RGBA 后训练加同策略蒸馏，以及文本用令牌级、图像用块级因果掩码的混合注意力。</li>
+<li>结果/结论：1024 平方八参考图场景较全注意力基线加速 6.70 倍；LMArena 上文生图与单图编辑均列开源模型第一。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="11-2612.18933"></a>
+<h2>11. 往返之间：面向少步流匹配的高阶双向一致性</h2>
+<ul>
+<li><strong>原题</strong>：There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching</li>
+<li><strong>作者</strong>：Krishna Srikar Durbha, Shashank Gupta, Alan C. Bovik ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18933">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18933">PDF</a></li>
+<li><strong>关键词</strong>：流匹配、少步生成、双向一致性、自强制、图像重建</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：双向流匹配虽绑定前后向平均速度以支持反演，却只在真值构造的状态上训练，而反演在模型自身到达的状态查询。作者推导零阶与高阶约束在重建态训练，发现自强制损害生成而锚定真值可改善重建，据此提出 JBiFM 加教师强制高阶项对齐瞬时速度。SiT-XL/2 四步 SSIM 较 BiFM 高 0.169。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：BiFM 与 MeanFlow 仅在教师强制状态下训练，反演却在自生成重建态查询，存在训练与推理状态不一致。</li>
+<li>方法：推导并分析零阶、高阶约束，提出 JBiFM 用一个教师强制高阶项将重建态瞬时速度与真值态对齐。</li>
+<li>结果/结论：ImageNet 256 平方上各尺度重建均改善、大尺度生成也提升，SiT-XL/2 四步 SSIM 较 BiFM 高 0.169；蒸馏 SD3-Medium 时一、二步 FID 分别降 7.52 与 4.48。</li>
+<li>局限或适用：论文处于在审状态；摘要未说明其他局限。</li>
+</ol>
+<a id="12-2612.18922"></a>
+<h2>12. TRACER：面向可泛化图像伪造检测的双证据建模</h2>
+<ul>
+<li><strong>原题</strong>：TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection</li>
+<li><strong>作者</strong>：Shiyun Lang, Haisu Guan, Yuliang Liu ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18922">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18922">PDF</a></li>
+<li><strong>关键词</strong>：图像伪造检测、双流架构、证据建模、泛化、零样本</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：TRACER 面向多种伪造形式的可泛化检测，核心洞见是伪造引入偏离真实分布的异常，可从细粒度与逻辑视角联合捕捉。框架用双流分别建模两种证据，以双向证据共享交换信息、混合层交互控制深度，再用渐进式训练激活跨流交互。多基准上达最优，平均定位 mIoU 提升 8.5%、判断准确率提升 21.7%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有取证方法多针对特定伪造形式与类型专属伪影，难以扩展到其他伪造场景。</li>
+<li>方法：双流架构分别建模细粒度与逻辑证据，双向证据共享加混合层交互促进协作，渐进式证据训练逐步激活跨流交互。</li>
+<li>结果/结论：多基准达最优，平均定位 mIoU 提升 8.5%、判断准确率提升 21.7%，对近期生成器的合成图像与视频零样本准确率达 93.6%。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="13-2612.18911"></a>
+<h2>13. 学习候选质量头的全日面 U-Net 细丝级融合</h2>
+<ul>
+<li><strong>原题</strong>：Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head</li>
+<li><strong>作者</strong>：Elian Alfonso Lopez Preciado ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18911">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18911">PDF</a></li>
+<li><strong>关键词</strong>：太阳细丝分割、全日面 U-Net、测试时增广、候选融合、Panoptic Quality</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该报告描述 2026 年太阳细丝分割挑战赛方案：用二十个全日面 ConvNeXt-T U-Net（四模型族乘五折、八路增广）预测图像，把概率图转为候选，用小型 CNN 预测候选匹配 IoU 打分，并在细丝级而非平均图级融合。公开榜 PQ 达 0.39，折外 PQ 为 0.458。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：需要在 GONG H-alpha 观测中自动分割太阳细丝，单一概率图平均难以充分利用多模型结果。</li>
+<li>方法：二十个全日面 ConvNeXt-T U-Net 集成加八路测试时增广，概率图转候选后由 CNN 预测匹配 IoU 打分，在细丝级融合。</li>
+<li>结果/结论：公开榜 PQ 0.39、折外 PQ 0.458（单模型族基线 0.439）；留一模型族消融显示各族均有贡献。</li>
+<li>局限或适用：十项受控实验（含 Mask R-CNN、更大编码器、拓扑损失等）均未提升 PQ；摘要未说明其他局限。</li>
+</ol>
+<a id="14-2612.18892"></a>
+<h2>14. 不再浅尝辄止：CT 报告生成需要位置、尺寸与更强基线</h2>
+<ul>
+<li><strong>原题</strong>：No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines</li>
+<li><strong>作者</strong>：Maulik Chevli, Johannes Brandt, Rickmer Braren et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.CL</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18892">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18892">PDF</a></li>
+<li><strong>关键词</strong>：CT 报告生成、位置与尺寸评估、基线、语言模型评判、临床实用性</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文指出 CT 报告基准多只评发现项且缺乏强弱参照，因此在发现之外评估位置与尺寸，并为每个模型设下限与标杆：错病人报告为下限、标准组件搭的模块化基线为标杆。用语言评判与确定性检查评测多个模型，发现许多已发表模型未过标杆、约半数未超下限，且无一能可靠给出病灶尺寸。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：CT 报告须准确说明异常、位置与大小，但现有基准多只评发现项且缺乏参考强弱锚点。</li>
+<li>方法：在发现之外评分位置与尺寸，设错病人报告为下限、模块化基线为标杆，在 CT-RATE 与外部德语队列用语言评判加确定性检查评测。</li>
+<li>结果/结论：高发现分数掩盖问题，约半数模型未超下限、无一可靠报告尺寸；在病灶掩码内池化视觉令牌的端到端模型在泛化与肺叶定位上更优。</li>
+<li>局限或适用：无论已发表或本文模型均未可靠给出病灶尺寸；摘要未说明其他局限。</li>
+</ol>
+<a id="15-2612.18891"></a>
+<h2>15. MOD-ISP：模块化、开放、可微的图像信号处理器</h2>
+<ul>
+<li><strong>原题</strong>：MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor</li>
+<li><strong>作者</strong>：Karanpreet Raja, SaiKiran Tedla, Michael S. Brown ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18891">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18891">PDF</a></li>
+<li><strong>关键词</strong>：图像信号处理器、DNG、可微分、PyTorch、在线数据增广</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：MOD-ISP 是用 PyTorch 实现的 17 阶段、符合 DNG 规范的图像信号处理器，具备模块化、开源、可微与 GPU 高吞吐，既可作独立渲染器也可作训练循环中的可微模块。因端到端可微，原始恢复网络可直接在目标显示空间监督以提升渲染质量，也可改进现有神经 ISP，并支持高效在线数据增广。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：AI 驱动流程需要符合 DNG 规范且模块化、开源、可微、高吞吐的软件 ISP，而现有方案仅具备其中部分属性。</li>
+<li>方法：用 PyTorch 构建 17 阶段 DNG 兼容 ISP，端到端可微以支持目标显示空间监督，并利用 GPU 高吞吐做在线增广。</li>
+<li>结果/结论：可作为独立渲染器及训练内可微模块，改善原始恢复网络渲染质量并可改进先进神经 ISP。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="16-2612.18889"></a>
+<h2>16. MALiBU3D：面向大规模三维场景理解的多任务航空激光雷达基准</h2>
+<ul>
+<li><strong>原题</strong>：MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding</li>
+<li><strong>作者</strong>：Louis Geist, Elliot Vincent, Mohamed Ali Chebbi et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18889">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18889">PDF</a></li>
+<li><strong>关键词</strong>：航空激光雷达、多任务基准、三维场景理解、自监督预训练、迁移学习</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：MALiBU3D 是横跨法国 2213 平方公里、含 595 亿激光雷达点的大规模多任务基准，每点标注土地覆盖、森林覆盖、自然生境分布、路网预测与高程回归五项任务。评测六种三维架构发现，冻结骨干的线性探针在五个外部数据集接近全监督最优，且自监督预训练常比多任务监督产生更可迁移的表示。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：大规模航空激光雷达场景理解需要统一的多任务基准与可迁移表示训练基底。</li>
+<li>方法：构建覆盖 2213 平方公里、595 亿点、五项逐点标注任务的基准，评测六种三维架构并研究监督多任务与自监督预训练。</li>
+<li>结果/结论：冻结骨干线性探针在五个外部数据集接近全监督最优；自监督预训练常比多任务监督更可迁移。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="17-2612.18876"></a>
+<h2>17. 面向混合专家全切片图像分类的区域图最优传输路由</h2>
+<ul>
+<li><strong>原题</strong>：Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification</li>
+<li><strong>作者</strong>：Xin Tian, Jiuliu Lu, Ephraim Tsalik et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18876">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18876">PDF</a></li>
+<li><strong>关键词</strong>：多实例学习、混合专家、最优传输、全切片图像、计算病理</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：ROAM 是空间感知的混合专家多实例学习聚合器，用带容量约束的熵正则最优传输把区域令牌路由到注意力池化专家：先把稠密图块压缩为局部区域令牌，再用带专家容量边缘的 Sinkhorn 传输分配质量减少对少数专家的依赖，并在迭代中加图正则抑制相邻区域碎片化。四个基准十项设置中七项最佳或并列最佳。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多实例学习聚合器常用共享或全局参数化通路压缩异质组织区域，难以分离切片内不同诊断证据；softmax 路由又致专家使用不均与空间碎片化。</li>
+<li>方法：先压缩为区域令牌，再用带专家容量边缘的 Sinkhorn 最优传输分配，并在迭代中施加图正则减少碎片化。</li>
+<li>结果/结论：四个基准、十七基线、两种冻结病理基础编码器下，十项编码器任务设置中七项排名最佳或并列最佳。</li>
+<li>局限或适用：可解释性分析显示专家在无组织级监督下形成对肿瘤、基质、正常组织的路由偏好；摘要未说明其他局限。</li>
+</ol>
+<a id="18-2612.18862"></a>
+<h2>18. LesionCompass：探测文本提示三维医学模型的病灶位置理解</h2>
+<ul>
+<li><strong>原题</strong>：LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models</li>
+<li><strong>作者</strong>：Théo Danielou, Antoine Saporta, Pierre Manceron et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18862">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18862">PDF</a></li>
+<li><strong>关键词</strong>：三维医学模型、文本提示、位置理解、病灶分割、基准</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：现有文本提示三维医学模型基准多只给类名，未检验模型是否用到类名之外的信息。LesionCompass 用仅位置不同、各唯一指向目标病灶并惩罚忽略位置者的提示构建基准，得到 LesionLoc-BodyCT：4257 次扫描、14737 个病灶、60877 文本掩膜对与 37167 个问题。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有基准以类名或整份报告命名，无法检验模型是否真正利用位置信息，而放射学惯例本就依赖位置表述。</li>
+<li>方法：按放射学惯例构造仅位置不同的提示与问题，使每个提示唯一指向目标病灶并惩罚忽略位置的模型，构建 LesionLoc-BodyCT。</li>
+<li>结果/结论：零样本下多数专用模型未能使用所述位置，前沿大语言模型智能体可以；在该数据上训练可部分缩小差距。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="19-2612.18860"></a>
+<h2>19. 在环配准：来自基础模型特征的跨模态相似度学习</h2>
+<ul>
+<li><strong>原题</strong>：Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features</li>
+<li><strong>作者</strong>：Onur Ali Zeybekoglu, David Tilly, Orcun Goksel ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18860">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18860">PDF</a></li>
+<li><strong>关键词</strong>：跨模态配准、基础模型特征、相似度度量、隐微分、可解释性</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：RegLAMP 用冻结基础特征学习局部相似度：按模态专属线性头投影并用标注监督，以流形上的特征距离评估，经配准算法隐微分适配方法与模态。以 DINOv3 为提取器，MM-WHS 心脏 MR 到 CT 配准 Dice 达 83.5%，AbdomenMRCT 验证集达 90.9% 新最优。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：解析可变形配准可解释且有竞争力，但需手工局部相似度度量，在跨模态场景未必最优。</li>
+<li>方法：用模态专属线性头投影冻结基础特征并以标注监督，经优化配准算法的隐微分使学到的度量适配具体方法与模态。</li>
+<li>结果/结论：MM-WHS 上 Dice 83.5%，优于优化方法 75.5%、深度网络 79.6%、仅冻结特征 65.8%；AbdomenMRCT 验证集 90.9% 为新最优。</li>
+<li>局限或适用：该度量以轻量投影实现，可嵌入常规优化配准，具可解释、折叠少且可显式控制正则化形变场；摘要未说明其他局限。</li>
+</ol>
+<a id="20-2612.18840"></a>
+<h2>20. Dash3R：学习与评估真实场景行车记录仪里程计</h2>
+<ul>
+<li><strong>原题</strong>：Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry</li>
+<li><strong>作者</strong>：Pujith Kachana, Samuel Li, Juan Jose Tarrio et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18840">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18840">PDF</a></li>
+<li><strong>关键词</strong>：视觉里程计、行车记录仪、世界模型、自监督、轨迹评估</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Dash3R 与 Dash3R-Bench 把视觉里程计扩展到无标签无真值的真实行车记录仪视频。该模型在带位姿标签驾驶数据与 2400 万无标签片段上联合训练，在 DINOv3 特征上做潜在动作世界建模。基准为 1000 个车队场景配 RTK/INS 真值及在线视频，用轨迹重投影误差评分。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：真实行车记录仪视频既无训练标签也无评估真值，需扩展视觉里程计的训练与评测配方。</li>
+<li>方法：在带标签驾驶数据与 2400 万无标签片段上联合训练前馈度量里程计，基于 DINOv3 特征做潜在动作世界建模；基准用 RTK/INS 真值配在线视频并以无标签指标评分。</li>
+<li>结果/结论：Dash3R 在车队数据的 Sim(3) 对齐轨迹误差上达最优，在真实行车记录仪数据上取得最低的轨迹重投影误差。</li>
+<li>局限或适用：真实场景以无标签轨迹重投影误差作代理指标；摘要未说明其他局限。</li>
+</ol>
+<a id="21-2612.18839"></a>
+<h2>21. 为有限步生成 ODE 学习推理时钟</h2>
+<ul>
+<li><strong>原题</strong>：Learning Inference Clocks for Finite-Step Generative ODEs</li>
+<li><strong>作者</strong>：Zinuo You, Zijian Shi, Xin Tian et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.LG, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18839">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18839">PDF</a></li>
+<li><strong>关键词</strong>：生成 ODE、有限步采样、推理时钟、效用感知、适配器恒等式</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：GICO 在生成器与求解器固定下做效用感知的离线评估点分配。时钟是归一化流时间密度，逆 CDF 按预算生成网格；拟合求解效用的代理加权锚定上下文条件策略，指导精修而无需再评估生成器。实验覆盖时序、分子坐标与图像，时序误差最多降 10.0%、Kabsch RMSD 降 5.4% 至 7.9%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：生成 ODE 的有限步采样效果取决于求解器在何处评估冻结向量场，需按效用分配评估点。</li>
+<li>方法：以归一化流时间密度定义时钟并用逆 CDF 生成网格，用效用代理加权锚定上下文条件策略，借助精确有限预算伴随恒等式指导精修。</li>
+<li>结果/结论：时序误差最多降 10.0%、Kabsch RMSD 降 5.4% 至 7.9%；低分辨率图像 12 项中 10 项 FID 最低， stochastic 扩展在其余两项领先。</li>
+<li>局限或适用：留出的测试支持上下文与预算迁移而无需重拟合；摘要未说明其他局限。</li>
+</ol>
+<a id="22-2612.18829"></a>
+<h2>22. DILITHIUM：7 特斯拉磁共振血管成像中有限监督下的血管分割</h2>
+<ul>
+<li><strong>原题</strong>：DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning</li>
+<li><strong>作者</strong>：Chethan Radhakrishna, Hendrik Mattern, Oliver Speck et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18829">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18829">PDF</a></li>
+<li><strong>关键词</strong>：7T TOF-MRA、血管分割、弱监督、最大强度投影、WNet</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：DILITHIUM 用三维 WNet 分割 7T TOF-MRA 的脑血管，避免 0.3 毫米体素级标注成本。无标签时用软归一化割与感知重建损失训练，或仅用标注的二维最大强度投影作监督。十四个体积五折验证下，无监督中位 Dice 为 53.8 至 54.3，投影监督升至 60.6 至 64.8。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：深度学习分割 7T TOF-MRA 血管效果好，但需体素级三维标注，在 0.3 毫米分辨率下制作缓慢。</li>
+<li>方法：构建三维 WNet，无标签时用软归一化割与感知重建损失，或以标注的二维 MIP 作唯一监督，并从 MIP 标注选输出通道、按期望血管体积分数定阈值获得二值掩膜。</li>
+<li>结果/结论：无监督中位 Dice 53.8 至 54.3，MIP 监督升至 60.6 至 64.8，恢复无监督与全监督间 25 个 Dice 点中的 7 至 10 点。</li>
+<li>局限或适用：多数假阳体素（中位 76%）位于脑外，一卷绕伪影数据使含监督在内所有方法变差；无标签二值化失败。</li>
+</ol>
+<a id="23-2612.18819"></a>
+<h2>23. DexAnchor：灵巧人形机器人上身体参照几何的关系空间重定向</h2>
+<ul>
+<li><strong>原题</strong>：DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids</li>
+<li><strong>作者</strong>：Gilbert Tanner, Matthias Heyrman, Mayank Mittal et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18819">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18819">PDF</a></li>
+<li><strong>关键词</strong>：动作重定向、灵巧人形机器人、关系空间、手语、接触保持</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：DexAnchor 是围绕关系空间重定向器的视频到机器人系统，把语义表面锚点从参数化人体模型迁移到机器人表面几何，再映射锚点对距离以保持接触并按可达范围缩放间距，并用稀疏全轨迹优化在关节限位与自碰撞约束下生成平滑动作。结合单目重建与覆盖 5348 个手语的策略，在实体人形上完成执行。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：人形动作重定向常独立跟踪映射的地标，不适用于语义取决于身体部位空间关系的动作，如手放在下巴还是胸前会改变手语词义。</li>
+<li>方法：迁移语义表面锚点到机器人几何，映射锚点对距离保持接触并按可达范围缩放，配合稀疏全轨迹优化及单目重建与手语策略。</li>
+<li>结果/结论：达到标注身体接触的 77%（基线 50%），各关系类接触误差低 41% 至 60%，同时全身指标与基线相当。</li>
+<li>局限或适用：同一重定向公式还适用于会话共语手势与另两种人形形态；摘要未说明其他局限。</li>
+</ol>
+<a id="24-2612.18818"></a>
+<h2>24. 从图片中寻找 CAD 零件：开放图像编码器的免训练基准</h2>
+<ul>
+<li><strong>原题</strong>：Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders</li>
+<li><strong>作者</strong>：Vidit Bhatnagar, Jayanta Basak, Debashis Guha ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18818">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18818">PDF</a></li>
+<li><strong>关键词</strong>：CAD 零件检索、免训练基准、图像编码器、视角泛化、开放词汇检测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文构建有已知答案的基准，检验开放图像编码器免训练按外观检索 CAD 零件的能力：渲染库中零件、用冻结编码器嵌入并按最佳匹配视图排序。同源未见视图 93% 至 97% 进前五，异渲染器图片仅 38% 至 63%；加粗略尺寸可把未见角度前五率升至 97%，真实 T-LESS 物体 92% 进前五。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：当零件精确几何不可得、只有照片截图或三维扫描时，CAD 库只能按外观检索，需评估开放编码器的免训练能力。</li>
+<li>方法：渲染库中零件、用冻结编码器嵌入并按最佳匹配视图排序，构造已知答案基准，考察视角、渲染器、尺寸线索与真实数据。</li>
+<li>结果/结论：同源未见视图前五率 93% 至 97%，异渲染器仅 38% 至 63%；加粗略尺寸升至 97%，真实 T-LESS 物体 92% 进前五。</li>
+<li>局限或适用：判断无相近匹配仍属开放问题，SigLIP 2 最高分以 0.90 的 AUROC 区分缺失零件；摘要未说明其他局限。</li>
+</ol>
+<a id="25-2612.18809"></a>
+<h2>25. 从 B-rep CAD 文件精确检索机械零件：免训练图像编码器的基准评估</h2>
+<ul>
+<li><strong>原题</strong>：Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files</li>
+<li><strong>作者</strong>：Vidit Bhatnagar, Jayanta Basak, Debashis Guha ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18809">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18809">PDF</a></li>
+<li><strong>关键词</strong>：CAD 零件检索、图像编码器、B-rep、免训练、尺寸先验</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：构建含四百个零件的基准，评估冻结图像编码器在无训练下按外观检索 CAD 零件。渲染每个零件并按最佳匹配视图排序：同风格未见视角前五命中率 93% 至 97%，跨渲染器骤降；借助大致尺寸，未见过视角可达 97%，真实 T-LESS 物体 92% 进入前五。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：当零件精确几何不可得（文件为网格、仅有照片、截图或三维扫描）时，CAD 库只能按外观检索，需检验开放图像编码器在免训练下的检索能力。</li>
+<li>方法：用四百零件库构建带已知答案的基准，渲染各零件、用冻结编码器嵌入并按最佳匹配视图排序，另测尺寸先验与开放词汇检测框选。</li>
+<li>结果/结论：同风格未见视角前五命中率 93% 至 97%，跨渲染器降至 38% 至 63%；加尺寸后未见视角达 97%；真实 T-LESS 物体 92% 进前五，Topex 照片 90% 命中。</li>
+<li>局限或适用：视角差异与渲染器差异显著拉低性能，判断无相近匹配仍具挑战；摘要未说明其他局限。</li>
+</ol>
+<a id="26-2612.18799"></a>
+<h2>26. 基于学习式结构节点定位的紧凑裂缝骨架图矢量化及其工程分析</h2>
+<ul>
+<li><strong>原题</strong>：Compact Crack Skeletal Graph Vectorization via Learned Structural-Node Localization for Engineering Analysis</li>
+<li><strong>作者</strong>：Qingyu Xian, Weiqin Jiao, Liao Jian ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18799">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18799">PDF</a></li>
+<li><strong>关键词</strong>：裂缝骨架图、结构节点定位、Mamba、矢量化、拓扑属性</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对裂缝转图节点冗余、启发式简化需调参的问题，提出学习式紧凑骨架图矢量化框架。用 Mamba 多分支网络联合预测裂缝掩码、骨架掩码与结构节点热图，经确定性构造生成紧凑矢量图并附加拓扑属性。CrackSeg9k 上节点数较稠密基线减少约 92% 至 94%，存储降低 91.8%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：裂缝掩码提供像素级证据但不显式编码几何拓扑；现有图流程继承骨架像素密度导致节点冗余，启发式简化的紧凑与保真平衡需仔细调参。</li>
+<li>方法：把结构节点定位表述为稀疏结构预测，用基于 Mamba 的多分支网络联合预测裂缝掩码、骨架掩码与结构节点热图，后两者经确定性构造生成紧凑矢量图。</li>
+<li>结果/结论：CrackSeg9k 上节点数较代表稠密基线减少约 92% 至 94%，倒角距离与相对长宽误差最低、拓扑保真高；记录生成时间降 39.4%、存储降 91.8%。</li>
+<li>局限或适用：AutoCAD 与 QGIS 演示支持属性检查、严重度评估、可视化与对象查询；摘要未说明其他局限。</li>
+</ol>
+<a id="27-2612.18731"></a>
+<h2>27. FORGE3D：基于潜在强制的忠实观测驱动三维网格生成</h2>
+<ul>
+<li><strong>原题</strong>：Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing</li>
+<li><strong>作者</strong>：Jonghoon Lee, Seong Hyeon Park, Byungwoo Jeon et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18731">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18731">PDF</a></li>
+<li><strong>关键词</strong>：三维网格生成、观测忠实、潜在强制、多视图、基准</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 FORGE3D 与 FORGE3DBench，面向从真实观测忠实重建特定物体。通过几何与外观潜在强制把观测编码进生成潜在空间，从观测证据初始化生成，再用对应感知多视图注意力微调外观。基准含三百多资产、二十背景与二十四视角。三个基准上多视图重建达最优，并提升 6D 位姿估计。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有生成器视觉上吸引人，但从真实观测忠实重建特定物体仍难；观测常仅作粗条件，且缺乏评估重建忠实度的真实场景基准。</li>
+<li>方法：FORGE3D 通过几何与外观潜在强制把几何、视觉观测编码进潜在空间；用于预训练生成器时无需额外训练即可提升保真，再用对应感知多视图注意力微调外观。</li>
+<li>结果/结论：FORGE3DBench 含三百余资产、二十背景、二十四视角及多样摆放、光照与遮挡；三个基准上多视图几何与外观达最优，并改善下游 6D 位姿估计。</li>
+<li>局限或适用：几何潜在强制无需额外训练即可生效；摘要未说明其他局限。</li>
+</ol>
+<a id="28-2612.18710"></a>
+<h2>28. 实时流式视觉语言模型的自适应帧率</h2>
+<ul>
+<li><strong>原题</strong>：Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models</li>
+<li><strong>作者</strong>：Giorgio Cruciata, Gennaro Gala, Thomas Verelst et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18710">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18710">PDF</a></li>
+<li><strong>关键词</strong>：流式视觉语言模型、自适应帧率、感知控制、话语控制、边缘部署</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：面向边缘设备的流式 VLM 显存与延迟约束，提出训练框架教授两项在线控制：感知为下一秒选帧率，话语决定是否作答。用专用控制令牌实现，并把时间定位标注转为带帧级控制标签的多轮对话。微调得到 StreamODA，在两个基准上以更小令牌预算匹配固定帧率基线 AURA。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：边缘设备预算严格，固定帧率处理视频低效；最优帧率高度依赖任务，密集采样虽捕获细粒度运动，也会引入冗余上下文降低静态任务精度。</li>
+<li>方法：用感知与话语控制令牌教会模型两项在线控制，并把时间定位视频标注转换为带帧级控制标签的多轮流式对话作监督。</li>
+<li>结果/结论：微调 Qwen3 与 Qwen3.5 得到 StreamODA，在两个基准上以显著更小的令牌预算匹配 AURA 准确率；同等高帧率预算的随机感知策略明显更差。</li>
+<li>局限或适用：适合长静态段夹杂短暂相关事件的流式场景；摘要未说明其他局限。</li>
+</ol>
+<a id="29-2612.18696"></a>
+<h2>29. Segmento：三维生物医学成像数据集的灵活上下文分割</h2>
+<ul>
+<li><strong>原题</strong>：Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets</li>
+<li><strong>作者</strong>：Hallee E. Wong, Etienne Chollet, Neel Dey et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18696">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18696">PDF</a></li>
+<li><strong>关键词</strong>：上下文学习、三维医学分割、免训练少样本、生物医学基础模型、交互分割</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Segmento 仅凭少量标注样例即可在新三维生物医学数据集分割多个标签，无需任务训练。用交叉注意力比较目标体素与标注上下文区域表征，单次前向跨标签复用特征；在广泛体积数据上训练并用数据引擎合成新任务。跨物种、模态与结构泛化，在未见数据集显著优于现有方法并加速标注流程。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：科学家常成像现有数据集未覆盖、基础模型训练未见的生物结构，模型表现差；重训需大量算力与多数人缺乏的机器学习专长。</li>
+<li>方法：用交叉注意力比较目标体与标注上下文区域的体素级表征，单次前向跨标签复用特征；在广泛体积数据上训练并开发合成新分割任务的数据引擎。</li>
+<li>结果/结论：能泛化到不同生物体、成像模态、解剖结构与异常，在未见数据集上大幅超越现有方法并加快标注工作流。</li>
+<li>局限或适用：代码与预训练权重已公开；摘要未说明其他局限。</li>
+</ol>
+<a id="30-2612.18693"></a>
+<h2>30. LiveSpace：面向流式空间智能的在线空间记忆与实时推理</h2>
+<ul>
+<li><strong>原题</strong>：LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence</li>
+<li><strong>作者</strong>：Youngbeom Yoo, Seoung Wug Oh, Seon Joo Kim ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18693">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18693">PDF</a></li>
+<li><strong>关键词</strong>：空间记忆、流式推理、单目几何、多模态大模型、免训练</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：LiveSpace 是免训练的流式空间智能框架，结合在线空间记忆与查询感知推理。随视频用单目几何与目标检测增量建立持久三维实例记忆及时间索引；查询时经规划、检索、回答取回证据，组装紧凑上下文交给冻结 MLLM。在 UCS-Bench 与 OVO-S-Bench 上准确率高于均匀采样，且低延迟。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：可穿戴助手与具身机器人需从连续视频回答已不在视野中物体的空间问题；处理全部历史不现实，均匀采样会漏掉相关观测。</li>
+<li>方法：随视频用单目几何与目标检测增量构建持久三维实例的空间记忆、空间历史与相机轨迹及时间索引；查询时以规划、检索、回答取回证据，在有限预算下组装上下文给冻结 MLLM。</li>
+<li>结果/结论：在两个基准上准确率高于同冻结 MLLM 的均匀帧采样，支持按到达速率在线建记忆与低延迟回答；时间检索与空间记忆互补。</li>
+<li>局限或适用：回答输入受预算约束；摘要未说明其他局限。</li>
+</ol>
+<a id="31-2612.18687"></a>
+<h2>31. FluxLoRA：噪声伪标签下的通量受限动态低秩自适应</h2>
+<ul>
+<li><strong>原题</strong>：FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels</li>
+<li><strong>作者</strong>：Hongyang He, Xinyuan Song, Daizong Liu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18687">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18687">PDF</a></li>
+<li><strong>关键词</strong>：低秩自适应、半监督学习、伪标签噪声、非线性扩散、视觉基础模型</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对半监督学习中伪标签误差影响视觉基础模型低秩更新的数值与子空间，提出 FluxLoRA。它把每样本梯度视为紧凑适应核中的矩阵值场，用特征图与标注梯度锚点引导非线性扩散，并以独立可靠性门衰减改变适应子空间的残差方向，在低秩矩阵流形上演化更新。六个 VTAB 任务与 CIFAR 上均提升准确率。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：伪标签错误会同时影响视觉基础模型低秩更新的取值与所张成的子空间。</li>
+<li>方法：把每样本梯度视为矩阵值场，以特征图与标注梯度锚点引导非线性扩散，用独立可靠性门抑制改变子空间的残差方向，并在低秩矩阵流形上演化更新。</li>
+<li>结果/结论：六个 VTAB 任务各两种标签预算及 CIFAR-10/100 上评估；V-PET 集成与 CLIP 结合平均 67.1%、与 DINOv3 结合 69.4%，分别超最强基线 6.1 与 4.8 个百分点。</li>
+<li>局限或适用：理论分析不假设能恢复干净梯度；摘要未说明其他局限。</li>
+</ol>
+<a id="32-2612.18686"></a>
+<h2>32. 多模态模型的自主推理时扩展</h2>
+<ul>
+<li><strong>原题</strong>：Autonomous Inference-Time Scaling for Multimodal Models</li>
+<li><strong>作者</strong>：Lidia Troeshestova ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18686">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18686">PDF</a></li>
+<li><strong>关键词</strong>：推理时扩展、文生图、图像编辑、闭环精炼、多模态大模型</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该硕士论文研究文生图与指令引导图像编辑的推理时扩展。针对现有方法依赖外部多模态或语言模型、成本高且可及性差的问题，提出自主扩展框架：单一模型用自身能力生成或编辑图像、评估结果并在闭环中精炼提示。多个基准上质量持续提升，并给出构建有效多步多模态生成系统的实用建议。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：潜在扩散与自回归进展使多模态大模型能用单一权重解读、生成与编辑图像，但现有推理时扩展依赖外部模型，增加成本并限制可及性。</li>
+<li>方法：提出自主扩展框架，让单一模型用自身能力完成生成或编辑、评估结果并在闭环中迭代精炼提示。</li>
+<li>结果/结论：多个基准上质量一致提升，并归纳出开发有效多步多模态生成系统的实用指南。</li>
+<li>局限或适用：为硕士论文，工作于 2026 年 6 月完成；摘要未说明其他局限。</li>
+</ol>
+<a id="33-2612.18685"></a>
+<h2>33. Mosaic4D：光线锚定的四维网格生成</h2>
+<ul>
+<li><strong>原题</strong>：Mosaic4D: Ray-Anchored 4D Mesh Generation</li>
+<li><strong>作者</strong>：Robin Borth, Matthias Nießner ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18685">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18685">PDF</a></li>
+<li><strong>关键词</strong>：四维网格生成、光线锚定、逐帧紧致框、动态场景、尺度解析</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：现有四维生成器在单一规范框内生成整段序列，大位移形变下损失质量。Mosaic4D 在每帧各自紧致框内生成，框锚定于相机光线并联合求解各框放置，使几何精确投影到像素、各帧在潜在空间隐式交换信息；并提出框令牌解析相对尺度与深度。在 ActionBench 与 Mosaic4DBench 上达最优。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：从视频生成高质量四维网格需精确对应每帧图像证据与几何；现有方法用单一规范框，在大平移与大形变下牺牲分辨率与质量。</li>
+<li>方法：每帧在锚定于相机光线的紧致框内生成并联合求解各框放置，使几何精确投影到像素；引入框令牌解析相对尺度、沿光线移动框恢复深度，测试时做光线锚定框优化。</li>
+<li>结果/结论：在 ActionBench 与含大形变的 Mosaic4DBench 上达最优；统一架构支持单图、多视图与动态生成，还能把单视频分解为静态部分与运动物体以生成四维场景。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="34-2612.18683"></a>
+<h2>34. 光度立体先验增强的稀疏多视图立体</h2>
+<ul>
+<li><strong>原题</strong>：Photometric Stereo Prior Boosted Sparse Multi-View Stereo</li>
+<li><strong>作者</strong>：Jilong Zhang, Songyun Yang, Yufei Han et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18683">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18683">PDF</a></li>
+<li><strong>关键词</strong>：稀疏多视图立体、光度立体、虚拟光照、法线恢复、逆向神经渲染</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：稀疏多视图立体因视角少易产生伪影，多视图光度立体能借光照变化恢复细节却依赖多光照输入。该方法用虚拟光照把 MVS 转为 MVPS 兼容设置：先用逆向神经渲染估计 BRDF 参数，再合成不同光照图像并由预训练光度立体网络推断精细法线以细化几何。合成数据上多数物体取得最佳 CD。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：稀疏 MVS 因视角有限产生伪影；MVPS 可借光照变化恢复细节但需多光照输入，实用性受限。</li>
+<li>方法：两阶段框架先用逆向神经渲染从稀疏视图估计表面 BRDF 参数，再由多光照渲染模块合成不同光照图像，用预训练光度立体网络推断细节法线并细化材质与细尺度几何。</li>
+<li>结果/结论：合成数据上重建精度有竞争力、多数物体取得最佳倒角距离；真实数据定性结果显示较基线稀疏视图逆渲染保留更多细节。</li>
+<li>局限或适用：真实结果以定性展示为主；摘要未说明其他局限。</li>
+</ol>
+<a id="35-2612.18674"></a>
+<h2>35. SLA：面向多模态上下文学习模型的样本与层级自适应加速</h2>
+<ul>
+<li><strong>原题</strong>：SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models</li>
+<li><strong>作者</strong>：Wenbo Li, Ji Ma, Wei Suo et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18674">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18674">PDF</a></li>
+<li><strong>关键词</strong>：多模态上下文学习、令牌剪枝、免训练加速、不确定性路由、层级自适应</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：多模态上下文学习冗余依赖查询与模型：简单查询零样本即可回答，中间层令牌冗余更高。提出免训练框架 SLA，用不确定性路由决定是否启用 M-ICL 并做层级剪枝。八个基准、四个 LVLM 上性能提升 3.4%，OpenFlamingo-9B 的 FLOPs 与延迟降 59.2% 与 55.3%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：M-ICL 计算成本高，现有加速多剪枝冗余视觉令牌且对所有查询统一压缩，忽视冗余随查询与模型变化。</li>
+<li>方法：SLA 免训练框架结合样本级不确定性门控路由（决定是否启用 M-ICL）与层级动态视觉令牌剪枝，减少不必要计算。</li>
+<li>结果/结论：八个基准、四个 LVLM 上模型级平均相对性能提升 3.4%；OpenFlamingo-9B 上平均注意力 FLOPs 与延迟分别降低 59.2% 与 55.3%。</li>
+<li>局限或适用：面向资源受限部署场景；摘要未说明其他局限。</li>
+</ol>
+<a id="36-2612.18661"></a>
+<h2>36. 从扩散到实时：把音频驱动说话头视频蒸馏为小型自回归头像的角色无关配方</h2>
+<ul>
+<li><strong>原题</strong>：From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars</li>
+<li><strong>作者</strong>：Andrija Petrović, Miloš Milićević, Emilija Stevanović et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.GR, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18661">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18661">PDF</a></li>
+<li><strong>关键词</strong>：说话头生成、知识蒸馏、自回归模型、唇同步、实时推理</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：音频驱动扩散模型如 InfiniteTalk 生成可信说话头，但每输出一秒需数个 GPU 秒，无法驱动交互头像。该配方把教师渲染蒸馏为 6.6M 参数自回归步进模型，仅凭语音生成 416x720 帧，单 GPU 约 13 倍实时。配方角色无关，无需关键点或逐角色调优；六个角色上唇同步均超教师。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：扩散式说话头模型推理慢，每输出一秒需数个 GPU 秒，无法支持交互式实时头像。</li>
+<li>方法：蒸馏为 6.6M 参数自回归步进模型，含每秒 5 潜码的自编码器、头部稳定、自由运行 L1 步进模型、唇同步口部专家与对抗训练参考解码器；配方对所有角色一致，无需关键点或三维模型。</li>
+<li>结果/结论：单 GPU 约 13 倍实时且可多路并发；四个用完整配方训练的角色唇同步置信度均超教师，参考解码器把面部细节由教师的 0.60 提至 0.87 并减半 FID。</li>
+<li>局限或适用：所比基于人脸检测的方法无法处理动漫角色，本配方无需改动即可适用；摘要未说明其他局限。</li>
+</ol>
+<a id="37-2612.18659"></a>
+<h2>37. 缺失模态并非致命：面向鲁棒 RGB-IR 检测的双向共享坐标补全</h2>
+<ul>
+<li><strong>原题</strong>：Missing Modality Is Not Vital: Bidirectional Shared-Coordinate Imputation for Robust RGB-IR Detection</li>
+<li><strong>作者</strong>：Chao Dong, Xi Xu, Song-Liang Pan et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18659">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18659">PDF</a></li>
+<li><strong>关键词</strong>：RGB-IR 检测、缺失模态、共享字典、双向补全、鲁棒性</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：常规 RGB-IR 检测器受益于跨模态互补信息，但推理时任一模态缺失会显著退化。SCAI 在每个融合尺度用共享字典编码两模态特征得到系数与质量对；双模态时用 SDAF 融合，缺失时用 BiGCMI 从可用模态预测系数编码并校准质量。单一检测器处理完整、缺红外、缺可见三种输入，四个基准上鲁棒。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：RGB-IR 检测依赖互补跨模态信息，但推理时任一模态缺失会导致性能急剧下降。</li>
+<li>方法：提出 SCAI，用共享字典编码两模态产生系数与质量对；完整时用 SDAF 统一融合，缺失时用 BiGCMI 从可用模态预测缺失系数编码并自适应校准质量，送入同一融合流程。</li>
+<li>结果/结论：四个公开基准上任一模态缺失仍鲁棒，接近专用单模态检测器，同时完整输入保持强性能。</li>
+<li>局限或适用：无需图像重建与条件专用模型；摘要未说明其他局限。</li>
+</ol>
+<a id="38-2612.18657"></a>
+<h2>38. 面向半监督三维医学图像分割的风险预算动作后验匹配</h2>
+<ul>
+<li><strong>原题</strong>：Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation</li>
+<li><strong>作者</strong>：Dechen Hao, Jinfu Yang, Shiyu Yan et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18657">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18657">PDF</a></li>
+<li><strong>关键词</strong>：半监督分割、三维医学图像、风险预算、动作后验、类别平衡</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：三维医学分割在标注有限时难利用无标数据，尤其稀疏前景与弱边界；现有方法难区分漏检与误纳的不同代价。RBAPM 把无标监督表述为类条件动作决策，从标注数据统计动作误差并校准误纳与漏检风险，在风险预算下推断动作感知类后验并以类别平衡后验匹配监督学生。多个数据集上优于所评半监督方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：标量置信度或不确定性难反映漏检与误纳的不同代价，稀疏前景结构与弱边界尤其具挑战。</li>
+<li>方法：RBAPM 从标注数据估计类条件动作误差统计，对误纳与漏检分别校准，在风险预算约束下推断动作感知类后验，并以类别平衡后验匹配监督学生、体素权重考虑风险估计可靠性。</li>
+<li>结果/结论：多个三维医学分割数据集、不同标注设置下有效利用无标数据，优于所评估的半监督方法。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="39-2612.18635"></a>
+<h2>39. GUTooth：基于几何展开的三维牙齿分割</h2>
+<ul>
+<li><strong>原题</strong>：GUTooth: 3D Teeth Segmentation via Geometric Unwrapping</li>
+<li><strong>作者</strong>：Wangyang Xu, Xin Qiao, Chenyou Wan et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18635">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18635">PDF</a></li>
+<li><strong>关键词</strong>：三维牙齿分割、几何展开、法线图、SAM2、实例匹配</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：直接三维与多视图方法难兼顾全牙弓上下文、精细边界与计算成本。GUTooth 用 BRGE 构建全牙弓低畸变法线图及与原始曲面的对应，在采样原始顶点上做实例匹配与掩码监督；基于 SAM2 从法线图自动预测实例与身份。Teeth3DS 上优于所评方法，并可无目标集训练迁移到 3D-IOSSeg。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：三维牙齿分割需兼顾全牙弓上下文、精细边界与计算成本，直接三维与多视图方法难以平衡。</li>
+<li>方法：用边界松弛几何编码 BRGE 构造低畸变全牙弓法线图及与原始牙面的对应，在采样原始顶点上做实例匹配与掩码监督；基于 SAM2 从法线图自动预测牙齿实例与身份。</li>
+<li>结果/结论：Teeth3DS 上优于所评方法，并在无需目标数据集训练下有效迁移到 3D-IOSSeg。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="40-2612.18634"></a>
+<h2>40. SQuARe：从任意冻结体积编码器得到鲁棒的研究级放射模型</h2>
+<ul>
+<li><strong>原题</strong>：SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder</li>
+<li><strong>作者</strong>：Lucien Auriol-Delpla, Baptiste Callard, Julien Khlaut et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, eess.IV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18634">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18634">PDF</a></li>
+<li><strong>关键词</strong>：研究级模型、放射影像、交叉注意力读出、冻结编码器、缺失序列</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：放射科医生读片会通读 MRI 或 CT 研究的全部体积，但多数编码器只处理单个体积；联合编码需配准、序列齐全且计算昂贵。SQuARe 用可学习查询对所有单独编码体积的令牌交叉注意力，把冻结单体积编码器变为研究级分类器。十三对中的十一对更优，脑 MRI 宏 AUC 由 79.5 升至 89.3。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：临床研究含多个未配准、数量不定、序列缺失或错标的体积，把单体积编码器扩展到整项研究困难，联合编码训练与推理成本高。</li>
+<li>方法：SQuARe 读出用少量可学习查询交叉注意力于各单独编码体积的令牌，不需配准与序列完整假设，也不做整研究预训练。</li>
+<li>结果/结论：八个编码器上十三对中的十一对优于替代方案，缺序列或少训练样本时相当或更优；脑 MRI 上 37 项发现宏 AUC 从 79.5 升至 89.3，注意力峰值在 76% 研究内落于病灶。</li>
+<li>局限或适用：权重将在录用后发布；摘要未说明其他局限。</li>
+</ol>
+<a id="41-2612.18621"></a>
+<h2>41. DAMoE-DETR：面向密度异构小目标检测的自适应专家混合特征变换</h2>
+<ul>
+<li><strong>原题</strong>：DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection</li>
+<li><strong>作者</strong>：Chao Dong, Xi Xu, Song-Liang Pan et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18621">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18621">PDF</a></li>
+<li><strong>关键词</strong>：小目标检测、混合专家、密度自适应路由、DETR、航拍图像</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：航拍图拥挤簇与小目标共存，稠密区需局部处理，稀疏背景需广上下文。DAMoE-DETR 把密度转为决定各位置特征变换的路由信号：编码器 GLA-MoE 在多核专家间路由，解码前 DC-MoE 依密度先验调节记忆投影。AI-TOD-v2 上较 D-FINE-S 提升 5.5 AP，达 34.5 AP。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：同一航拍场景中稠密与稀疏区域对上下文需求冲突，现有密度引导检测多只重加权特征或调整查询，特征变换仍大致共享。</li>
+<li>方法：把密度转为路由信号；编码器 GLA-MoE 依语义与局部空间线索在多核专家间稀疏路由并以密度阈值监督偏向细粒度，解码前 DC-MoE 依密度先验调节记忆投影并支持特征精化与动态查询分配。</li>
+<li>结果/结论：路由分析显示专家随密度升高偏向更小感受野；AI-TOD-v2 上较 D-FINE-S 提升 5.5 AP 达 34.5 AP 与 70.2 AP50，VisDrone 38.7 AP、HazyDet 61.9 AP。</li>
+<li>局限或适用：TIDE 分析显示误检、假阴与漏检误差贡献下降；摘要未说明其他局限。</li>
+</ol>
+<a id="42-2612.18615"></a>
+<h2>42. DECODE：在长自回归视频生成的自蒸馏中解耦不可预测内容与漂移</h2>
+<ul>
+<li><strong>原题</strong>：DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation</li>
+<li><strong>作者</strong>：Xiaoxi Liang, Yishan Huang, Jiasheng Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18615">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18615">PDF</a></li>
+<li><strong>关键词</strong>：自回归视频生成、自蒸馏、长时漂移、低频监督、内容锚定</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：自回归视频生成具流式交互优势，但长时展开误差累积致严重漂移。作者发现漂移与自然运动共现，其不可预测内容在回归损失下损害输出。DECODE 在数据侧把学生在线展开与真实视频之差叠加到干净历史，训练侧让教师仅在低频带监督，并以内容锚保持开头干净。VBench-Long 上超越现有最优自蒸馏方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：自回归视频生成在长展开中漂移严重；在策略自蒸馏虽提供更长窗口、更密监督，但现有方法或严重退化或增益有限。</li>
+<li>方法：发现漂移与自然运动共现且不可预测内容在回归损失下有害；提出 DECODE，数据侧用 Drift Grafting 叠加学生自身漂移并保留真实内容，训练侧用 Target Projection Supervision 仅低频监督，另设内容根锚保持开头干净。</li>
+<li>结果/结论：VBench-Long 及多项漂移敏感指标上超越当前最优自蒸馏方法。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="43-2612.18609"></a>
+<h2>43. 解码超声成像中的联合嵌入预测架构</h2>
+<ul>
+<li><strong>原题</strong>：Decoding JEPAs in Ultrasound Imaging</li>
+<li><strong>作者</strong>：Marina Crespo-Aguirre, Simon Böhi, Paul Fischer et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18609">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18609">PDF</a></li>
+<li><strong>关键词</strong>：超声成像、JEPA、掩码自编码器、频谱掩码、鲁棒表示</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：超声斑点噪声与深度衰减、声影、模糊等伪影会损害细粒度特征。MAE 仅靠像素重建易学冗余低层特征且对噪声敏感，JEPA 在潜在空间预测却忽视低层细节。DecJEPA 把潜在预测与像素重建结合，并用频谱掩码增广把受损区域表征对齐高质量目标。外部数据集上同规模架构中总体最强，模拟伪影下增益最大。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：超声诊断依赖细粒度特征，但斑点与采集伪影会使其退化；MAE 与 JEPA 各有偏重，难兼顾高层表征与低层细节。</li>
+<li>方法：DecJEPA 结合潜在空间预测与像素级重建以增强细粒信息，并用频谱掩码数据增广，把受损区域表征对齐高质量目标区域以增强从噪声中解码结构的能力。</li>
+<li>结果/结论：外部数据集上在同架构规模方法中总体最强，与更大基线相当；模拟采集伪影下总体最高，严重损坏时增益最大。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="44-2612.18597"></a>
+<h2>44. 相空间泼溅：无需傅里叶变换、基于 Gabor 原子的傅里叶叠层成像</h2>
+<ul>
+<li><strong>原题</strong>：Phase-space splatting: Fourier-transform-free Fourier ptychography with Gabor atoms</li>
+<li><strong>作者</strong>：Matthew Chan, Casey Pellizzari, Christopher Metzler ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18597">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18597">PDF</a></li>
+<li><strong>关键词</strong>：傅里叶叠层成像、Gabor 原子、相空间泼溅、复杂度、实时重建</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：傅里叶叠层成像从低分辨强度图恢复高分辨振幅与相位，但重建计算昂贵。该方法用 Gabor 原子而非像素表示复场，因其傅里叶变换及与高斯乘积仍是原子，前向模型可解析求值、无需快速傅里叶变换，把计算由 O(HW log HW) 降至 O(HW)。2048² 下加速 2.6 倍、内存降 7.5 倍。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：傅里叶叠层成像广泛用于数字病理等领域，但重建的高计算成本限制了其实时应用。</li>
+<li>方法：用一组 Gabor 原子而非像素表示样本复场，利用其傅里叶变换及与高斯乘积仍为 Gabor 原子的性质解析计算前向模型，免除快速傅里叶变换。</li>
+<li>结果/结论：HW 像素下计算复杂度从 O(HW log HW) 降到 O(HW)；在 HW=2048² 分辨率下取得 2.6 倍加速与 7.5 倍内存下降。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="45-2612.18572"></a>
+<h2>45. 面向 CTC 语音与文本识别的认证帧剪枝</h2>
+<ul>
+<li><strong>原题</strong>：Certified Frame Pruning for CTC-Based Speech and Text Recognition</li>
+<li><strong>作者</strong>：Kang Liu, Suyan Li ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.LG, cs.CL, cs.CV, eess.AS</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18572">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18572">PDF</a></li>
+<li><strong>关键词</strong>：CTC 解码、帧剪枝、Wasserstein 距离、认证决策、动态规划</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：CTC 解码器可能重复读取相同帧概率以搜索关键词或为词典打分，需确定哪些帧可删而保持决策。证明完整与压缩转录分布间的编辑 Wasserstein-1 距离等于期望转录长度的减少，据此得到失真预算下保留最少帧的动态规划与贪心法。语音与场景文本基准上贪心删除过半帧，配合回退后决策与全帧一致。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：CTC 解码会重复读取帧概率以搜索不同关键词或用不同词典打分，需研究删帧而保持决策不变。</li>
+<li>方法：证明编辑 Wasserstein-1 距离等于期望转录长度的下降，据此给出失真预算下最少保留帧的动态规划与可精确计算失真的快速贪心法，并给出认证关键词决策与词典胜者的条件。</li>
+<li>结果/结论：语音与场景文本基准上贪心总体删除过半帧且接近最优帧数；配合选择性回退或帧恢复，所评关键词与词典决策均与全帧解码一致。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="46-2612.18553"></a>
+<h2>46. AntiUAV3D：真实场景单目三维无人机检测的大规模基准</h2>
+<ul>
+<li><strong>原题</strong>：AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild</li>
+<li><strong>作者</strong>：Shuai Tang, Muye Li, Jiale Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18553">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18553">PDF</a></li>
+<li><strong>关键词</strong>：无人机检测、单目三维检测、基准数据集、旋转感知深度、几何引导</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：真实场景单目三维无人机检测估计类别、位置与姿态；但现有数据集侧重二维，三维标注规模与场景多样性有限。AntiUAV3D 含 154,480 真实帧与 600,000 仿真帧及精确三维框，覆盖多样类别与朝向。另提带旋转感知深度模块的 MonoUAV3D，真实测试集上 3D AP 提升 9.83 点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有反无人机数据集侧重二维，三维标注规模与场景多样性不足，限制检测器训练与统一评测。</li>
+<li>方法：构建含 154,480 真实帧与 600,000 仿真帧、带精确三维框的基准；提出 MonoUAV3D，用旋转感知深度模块从预测尺寸与横滚俯仰估计相机垂直物理高度，经透视投影算几何深度并预测残差修正。</li>
+<li>结果/结论：基准评测揭示小、远、任意朝向无人机的深度估计难度；MonoUAV3D 在真实测试集上较最新方法 3D AP 提升 9.83 点、定位误差降低 1.91 米。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="47-2612.18544"></a>
+<h2>47. 自动路况评分需要多少标注：巴西维护状况指数的紧凑行车记录仪数据集与公里级验证</h2>
+<ul>
+<li><strong>原题</strong>：How Much Annotation Does Automatic Road Condition Scoring Need? A Compact Action-Camera Dataset and Kilometer-Level Validation of the Brazilian Maintenance Condition Index</li>
+<li><strong>作者</strong>：Régis Désiré Philippe De Bel, Paulo Eduardo Palma Baptista, Rheno Batista Tormin Filho et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18544">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18544">PDF</a></li>
+<li><strong>关键词</strong>：路况评分、维护状况指数、行车记录仪、公里级验证、数据量研究</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：巴西公路机构用维护状况指数 ICM 逐公里评级，现可用车顶相机巡查。该研究探究自动系统复现公里级路面分项需多少标注图像：在 500 至 34,316 图像子集上训练检测与裂缝分割模型。检测精度每翻倍约升五个 AP50 点至 8,000 张后趋缓，集成 mAP50 0.678，并在留出公里上验证。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：需确定自动系统复现机构逐公里路面指数所需的标注量，并按公里而非按图像验证指数。</li>
+<li>方法：用单条公路运动相机巡查构建紧凑数据集并按录制划分，在 500 至 34,316 图像的嵌套子集上训练；检测器融合两个 YOLO26 与一个检测 transformer，按几何计数带逐公里计数。</li>
+<li>结果/结论：检测精度约每翻倍升五个 AP50 点，至 8,000 张后趋缓，裂缝分割约 2,000 张后停滞；集成 mAP50 0.678，优于最佳单模型 0.637。</li>
+<li>局限或适用：数千帧自有巡查图像足以预填 ICM 供人工复核；摘要未说明其他局限。</li>
+</ol>
+<a id="48-2612.18541"></a>
+<h2>48. 学习迁移什么：面向多模态短视频虚假信息检测的许可路由机制专家</h2>
+<ul>
+<li><strong>原题</strong>：Learning What to Transfer: Permission-Routed Mechanism Experts for Multimodal Short-Video Misinformation Detection</li>
+<li><strong>作者</strong>：Yanyu Li, Liang Han ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18541">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18541">PDF</a></li>
+<li><strong>关键词</strong>：短视频虚假信息检测、许可路由、机制专家、检索增强、证据迁移</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：短视频虚假信息检测需同时推理内部多模态内容与外部事件证据；现有方法忽略操纵机制差异与外部信息可迁移性。PRME 为检索先例分配强、弱、无三级软许可：强允许事实特征迁移与机制引导，弱仅保留机制先验，无则只用内部证据，再由机制专家池做真实性推理。FakeSV 与 FakeTT 上持续提升。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：检测需兼顾内部内容与外部证据，现有方法忽视操纵机制间差异与外部信息的可迁移性。</li>
+<li>方法：PRME 对检索先例赋予强、弱、无软许可，分别控制事实特征迁移、仅机制先验、仅内部证据，再由共享的机制特定专家池执行专门真实性推理。</li>
+<li>结果/结论：FakeSV 与 FakeTT 上持续提升检索增强检测，在 FakeSV 时间与事件划分、FakeTT 时间划分上增益显著；消融与关系分层分析验证有效性。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="49-2612.18513"></a>
+<h2>49. Stroke-JEPA：逐笔勾勒世界</h2>
+<ul>
+<li><strong>原题</strong>：Stroke-JEPA: Sketching the World One Stroke at a Time</li>
+<li><strong>作者</strong>：Chaitat Utintu, Arkaprabha Basu, Yi-Zhe Song ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18513">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18513">PDF</a></li>
+<li><strong>关键词</strong>：草图、JEPA、笔顺、自监督学习、草图识别</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Stroke-JEPA 将草图当作人类预测过程的记录，用因果编码器按绘画顺序读笔，仅凭下一笔起点预测目标编码。无位置编码时可单独消融笔顺，人类顺序在五种排序中最突出。在 QuickDraw 预训练后迁移到 TU-Berlin 与 Sketchy，以更少参数和算力领先光栅 JEPA。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：图像上的 JEPA 必须自行发明顺序，而草图天然记录了人逐笔预测的时序与层级，需要专门利用这一记录的自监督目标。</li>
+<li>方法：因果上下文编码器按绘画顺序读笔，预测器仅获下一笔起点，回归全注意力目标编码的嵌入；层级由落笔跳变近似检测，无需部件标签。</li>
+<li>结果/结论：迁移到 TU-Berlin 与 Sketchy 优于同数据光栅 JEPA，参数约三分之一、算力约六分之一，并在未完草图识别、异物笔画检测、跨视角笔画匹配和缺笔定位上领先。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="50-2612.18510"></a>
+<h2>50. SketchSmith：看见应当存在之物，而非仅已画之物</h2>
+<ul>
+<li><strong>原题</strong>：SketchSmith: Seeing What Should Be There, Not Just What Is Drawn</li>
+<li><strong>作者</strong>：Chaitat Utintu, Arkaprabha Basu, Anjan Dutta et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18510">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18510">PDF</a></li>
+<li><strong>关键词</strong>：隐含部件分割、视觉语言模型、草图、部件补全</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：SketchSmith 研究隐含部件分割：当杯柄等部件缺失时，模型须指出该部件是完整、部分还是缺失，并在没有一笔线条时分割其位置。十款现成视觉语言模型均看不见缺失部件，得分低于忽略指令的基线；微调 LISA-13B 后缺失部件 IoU 从 6.6 升至 42.9，错在位置而非形状。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：缺笔画的图是经典智力题，视觉语言模型常不看图就猜答案，需让其指明部件并分割，才能检验是否真正理解。</li>
+<li>方法：定义 implied-part segmentation 三态任务，用删笔画构造精确真值；SketchSmith 先分割后陈述，单 token 解码范围与已画笔画，用 Locus Map 定位，冻结预训练 inpainting 模型补缺。</li>
+<li>结果/结论：十款现成模型都不报缺失且低于忽略指令基线；微调 LISA-13B 缺失部件 IoU 由 6.6 升至 42.9，剩余错误在位置不在形状；SketchSmith 领先两项基准。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="51-2612.18500"></a>
+<h2>51. EO-DINO：面向地球观测的无标签自蒸馏</h2>
+<ul>
+<li><strong>原题</strong>：EO-DINO: Self-Distillation with No Labels for Earth Observation</li>
+<li><strong>作者</strong>：Gajesh Ladhar, Shashank Vasisht, Bharati Khanijo et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18500">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18500">PDF</a></li>
+<li><strong>关键词</strong>：地球观测、自蒸馏、光学与SAR、基础模型、无标签学习</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：EO-DINO 将 DINO 式自蒸馏扩展到光学与雷达地球观测，用共享编码器加三种轻量传感器输入适配器：波长条件动态超网络支持不同波段配置，RGB 与卷积 SAR 适配器处理高分可见光与双极化雷达。配合各向同性高斯正则和掩码块预测，无需标签即可学习；在 18 项任务上平均排名最佳，领先六项。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：地球观测需在同一模型中融合多光谱光学、雷达与高分辨率 RGB，且跨传感器配对数据难得、标签稀缺。</li>
+<li>方法：共享视觉编码器配三种轻量输入适配器；EMA 教师—学生框架配合增广全局/局部视图，SIGReg 各向同性高斯正则与掩码块预测共同提供无标签目标。</li>
+<li>结果/结论：18 项分类、分割与变化检测任务中平均排名最佳、六项第一，单一模型支持三类输入，无需跨传感器配对采集。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="52-2612.18497"></a>
+<h2>52. 基于语义部件元数据的视觉反事实解释方法与评估</h2>
+<ul>
+<li><strong>原题</strong>：An Approach and Evaluation of Visual Counterfactual Explanations Using Semantic Parts Metadata</li>
+<li><strong>作者</strong>：Florence Böttger, Tim Barz-Cech, Willy Scheibel et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.HC</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18497">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18497">PDF</a></li>
+<li><strong>关键词</strong>：反事实解释、语义部件、关键点、可解释性、用户研究</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文用含关键点位置的语义部件元数据改进视觉反事实解释，鼓励对某部件的编辑换成同部件的其他实例。在 CUB-200-2011 上，编辑数减少 0.1、关键点精度至少提高 7.3 和 17.7 个百分点；但用户研究显示人类感知反而下降 6.7 至 31.3 个百分点，据此讨论指标与实验设计。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：以两图之间一组编辑生成的反事实解释常不保证编辑之间的连贯性。</li>
+<li>方法：扩展已有反事实生成方法，利用含关键点位置的语义部件元数据，鼓励把给定语义部件替换为该部件的其他实例。</li>
+<li>结果/结论：CUB-200-2011 上编辑数减少 0.1，跨关键点与同关键点编辑的关键点精度分别至少提高 7.3 与 17.7 个百分点；用户研究的感知精度却下降 6.7 至 31.3 个百分点。</li>
+<li>局限或适用：计算指标与人类感知不一致；作者据此批判性讨论指标选择和实验设计。</li>
+</ol>
+<a id="53-2612.18495"></a>
+<h2>53. 不断开而重定向：面向多实例图像编辑的旋转式残差引导</h2>
+<ul>
+<li><strong>原题</strong>：Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing</li>
+<li><strong>作者</strong>：Jing-Cheng Yang, Ling Lo, Jian-Yu Jiang-Lin et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18495">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18495">PDF</a></li>
+<li><strong>关键词</strong>：多实例编辑、免训练、残差引导、扩散模型、图像编辑</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：RoSIE 是免训练的多实例图像编辑框架，在每个 transformer 块后转向残差更新，保留注意力阶段的跨实例交互。它从参考图、指令与邻实例 token 取互补信号，把多个目标合并为对残差偏差的一次旋转，只改方向不改幅度。结果实例解耦与编辑保真更好，感知质量损失有限。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多实例编辑要同时执行多条局部指令，避免编辑互相干扰并保持视觉连贯；独立去噪分支或注意力限制常产生接缝与伪影。</li>
+<li>方法：RoSIE 在同一次前向中从参考图、指令和邻实例 token 提取互补信号，把各目标合并为对每个 token 残差更新偏差的旋转，调整方向而保持幅度。</li>
+<li>结果/结论：多实例编辑基准上实例解耦与编辑保真提升、感知质量下降有限；同平均强度下旋转式转向的保真—质量权衡优于加性转向；配置可从 FLUX.2 Klein 4B 迁移到 9B 而无需重调。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="54-2612.18487"></a>
+<h2>54. 从 token 到物理证据：面向高效 3D-VLM 的查询感知视觉压缩</h2>
+<ul>
+<li><strong>原题</strong>：From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs</li>
+<li><strong>作者</strong>：Mu Qiao, Jie Yin, Yunzhi Zhuge et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18487">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18487">PDF</a></li>
+<li><strong>关键词</strong>：3D-VLM、视觉压缩、查询感知、物理证据、token 剪枝</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Q3DPress 将压缩单元从单个视觉 token 换成查询感知的物理证据：先按查询条件化评分选组并锚定融合，再联合语义、查询必要性与 3D 距离剪除组间冗余。在 10% token 保留率下，Video-3D-LLM 与 VLM-3R 分别保有原性能 95.4% 和 89.5%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多视角 3D-VLM 视觉 token 序列过长、推理开销大；已有压缩依赖几何与视觉相似，忽略跨视角查询相关性并混淆语义相近但空间不同的证据。</li>
+<li>方法：两阶段框架：QGS 以闭式组移除评分估计查询条件化必要性并选组，AGF 将组内互补观测融合为锚定证据 token；SRP 联合语义相似、查询必要性与 3D 距离剪除组间冗余。</li>
+<li>结果/结论：两种代表性 3D-VLM 在激进压缩下稳定有效；10% 保留率下分别保有 95.4% 与 89.5% 原性能，超过最强对比方法 5.7 与 2.9 个百分点。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="55-2612.18471"></a>
+<h2>55. HistoGym：在观察预算下比较全切片导航智能体与病理医生</h2>
+<ul>
+<li><strong>原题</strong>：HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget</li>
+<li><strong>作者</strong>：Zhi-Bo Liu, Yuchen Zhang, Jia Shen et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18471">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18471">PDF</a></li>
+<li><strong>关键词</strong>：全切片图像、导航智能体、病理、观察预算、强化学习</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：HistoGym 把全切片导航建模为图像金字塔上的序贯决策：智能体从起始窗平移缩放到 20 倍肿瘤块，成本是所看块数。基准含九种起始窗与三种病灶大小，对比六类方法与 19 位病理医生；分类器打分法看得多找得到更多病灶，强化/模仿学习与 VLM 智能体最多只找到 24%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：病理医生低倍浏览少量区域即可定位病灶，模型却读所有高倍块；导航模型在不同数据任务上评测，无法互比或与医生比较。</li>
+<li>方法：把全切片导航形式化为图像金字塔上的序贯决策，成本为查看块数；构建公开基准，含九种起始窗、三种病灶大小，比较六类方法与 19 位医生的观看记录。</li>
+<li>结果/结论：分类器打分法接近医生预算时找到 87% 病灶（医生 77%）；强化/模仿学习与 VLM 智能体最多 24%，起始窗达 8 mm 时均低于 50%；小病灶可见倍率下逐块打分可把 34% 提至 87%。</li>
+<li>局限或适用：低倍单视图只能判断下方有无肿瘤、不能指示方向，需比较候选；摘要未说明其他局限。</li>
+</ol>
+<a id="56-2612.18467"></a>
+<h2>56. MyoFLAME：面向统计三维人脸模型的逆物理肌肉激活</h2>
+<ul>
+<li><strong>原题</strong>：MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models</li>
+<li><strong>作者</strong>：Yixuan Shen, Yuyang Ji, Ren Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.GR, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18467">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18467">PDF</a></li>
+<li><strong>关键词</strong>：三维人脸、FLAME、肌肉激活、逆物理、生物力学</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：MyoFLAME 为 FLAME 增加解剖解释层。给定 FLAME 输入，它输出 42 个命名肌肉激活坐标、颅骨网格与匹配皮肤表面，并把表面位移受约束地投影到颌相关混合肌肉响应基上。该基底含有限元与括约肌环收缩响应，预计算后以闭式映射适配个体，逐样本优化再由轻量代理近似，实现交互速率推理。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：FLAME 只描述面部表面形变，无法解释由哪些解剖结构造成，例如微笑由颧大肌还是笑肌驱动、激活是否双侧对称。</li>
+<li>方法：把 FLAME 表面位移受约束投影到颌条件混合肌肉响应基（骨到皮肌肉的线弹性有限元响应与括约肌解析环收缩），预计算于标定颌网格；闭式线性映射省去学习的身份到解剖模块，逐样本逆物理优化由残差代理摊销。</li>
+<li>结果/结论：对任意 FLAME 输入产生三层对齐解剖输出，激活坐标推理达到交互速率，并可无缝替换 FLAME 接口。</li>
+<li>局限或适用：坐标来自受约束逆物理投影，并非体内生理肌肉用力测量；摘要未说明其他局限。</li>
+</ol>
+<a id="57-2612.18461"></a>
+<h2>57. TBDM：面向手术手势分割的时间边界蒸馏模块</h2>
+<ul>
+<li><strong>原题</strong>：TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation</li>
+<li><strong>作者</strong>：Ezem Sura Ekmekci, S{é}batien Frey, Snehashis Majhi et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18461">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18461">PDF</a></li>
+<li><strong>关键词</strong>：手术手势、时间边界、知识蒸馏、RGB 视频、细粒度分割</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：TBDM 用仅 RGB 视频做细粒度手术手势分割：训练时以真值衍生的在场/不在场时间区做交叉注意力，显式建模动作边界，再由轻量投影层蒸馏边界感知特征，推理无额外开销。在 CholecT50 与 RARP-45 上全面改进基线，编辑分数最高提升 8.5，并取得最优编辑分数 81.4。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：手术动作细微且时间重叠，手势边界难以精确定位；多数方法依赖 RGB 与运动学数据。</li>
+<li>方法：TBDM 在训练时用真值标注衍生的类在场/类不在场时间区做交叉注意力，显式编码转换信息；轻量投影层通过分类损失与 MSE 蒸馏损失学习边界特征，推理只用投影层。</li>
+<li>结果/结论：CholecT50 与 RARP-45 上各指标一致提升，编辑分数最高 +8.5；RARP-45 达最优编辑分数 81.4、F1@50 77.9，跨架构有效。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="58-2612.18458"></a>
+<h2>58. AnchorWorld：基于最优传输的空间可控三维世界生成</h2>
+<ul>
+<li><strong>原题</strong>：AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport</li>
+<li><strong>作者</strong>：Yinghao Li, Lingdong Shen, Jiacheng Li et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18458">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18458">PDF</a></li>
+<li><strong>关键词</strong>：三维世界生成、最优传输、空间可控、免训练、高斯解码</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：AnchorWorld 是免训练的稀疏文本锚点 3D 世界生成框架：把上下文 token 视作经验分布，用空间加权 Wasserstein 重心建立跨提示对应；分阶段生成并用共享世界状态协调重叠窗；解码时按体素与 Gaussian 槽对齐并重分配不透明度，实现忠实区域控制与连贯边界。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多提示空间控制困难，已有融合不显式建模特征对应，且重叠区局部解码会造成 Gaussian 参数不一致与边界伪影。</li>
+<li>方法：免训练框架含三部分——空间 token 传输（经验分布的空间加权 Wasserstein 重心）、分阶段世界生成（稀疏结构与结构化潜变量、共享世界状态、可选草图引导）、协调 Gaussian 解码（按体素与槽对齐、池化后转换、不透明度重分配）。</li>
+<li>结果/结论：多锚点场景实验显示忠实区域控制、连贯语义过渡与重叠区一致解码。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="59-2612.18449"></a>
+<h2>59. 快速推理、更好泛化：面向世界动作模型的区域感知监督</h2>
+<ul>
+<li><strong>原题</strong>：Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models</li>
+<li><strong>作者</strong>：Xiaoyang Liu, Xi Ye, Mengfei Xia et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18449">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18449">PDF</a></li>
+<li><strong>关键词</strong>：世界动作模型、机器人控制、区域感知监督、LQG、泛化</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文以线性—二次—高斯抽象指出 Fast-WAM 的瓶颈是动作相关信息与干扰信息争用容量。RAS-WAM 仅在训练时用任务掩码对区域归一化视频速度损失重加权，权重 0.75，推理计算不变，LIBERO-Plus 与五任务 RoboTwin 成功率分别提升 8.42 与 4.40 个百分点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：Fast-WAM 推理不生成未来视频、效率高，但在 LIBERO-Plus 等较难基准上泛化弱于未来条件与联合预测变体。</li>
+<li>方法：用 LQG 抽象分析上下文学习的表征瓶颈，提出 RAS-WAM，仅在训练时以任务掩码重加权区域归一化的视频速度损失，区域权重 0.75，不改模型规模与推理计算。</li>
+<li>结果/结论：LIBERO-Plus 与五任务 RoboTwin 成功率分别提高 8.42 与 4.40 个百分点；视频诊断表明更好的控制不必对应更逼真的未来视频。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="60-2612.18434"></a>
+<h2>60. 面向视频重拍的表面锚定对应注入</h2>
+<ul>
+<li><strong>原题</strong>：Surface-Anchored Correspondence Injection for Video Reshooting</li>
+<li><strong>作者</strong>：Boying Li, Cheng Zhang, Meng Wei et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18434">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18434">PDF</a></li>
+<li><strong>关键词</strong>：视频重拍、表面锚定、相机轨迹、位置编码、对应注入</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文提出视频重拍新范式，把源—目标对应锚定到观测表面并直接注入网络：统一的相机几何位置编码把局部射线坐标系放在观测表面，建立 token 级对应，在大运动下也可控；表面锚定噪声把源视频信息送入目标视角，与渲染外观一起构成稠密跨视角载体。仅增加 3.8% 参数即提升相机控制、内容保持与时序一致性。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视频重拍要改相机轨迹又保留原事件，依赖源目标视图在空间、时间与外观上的稳定对应；已有方法让对应隐式或经扭曲源渲染间接注入。</li>
+<li>方法：统一相机几何位置编码在无观测表面时退化为纯相机形式；表面锚定噪声把源视频信息传输到目标视角，配合渲染源外观形成稠密跨视对应载体，从位置编码与噪声两处注入。</li>
+<li>结果/结论：相比 SOTA 重拍方法，相机控制与源内容保持更好，多种挑战轨迹下时序一致性强，仅多 3.8% 参数。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="61-2612.18432"></a>
+<h2>61. LedgerSVG：面向广覆盖 SVG 生成与有状态编辑的需求账本评测</h2>
+<ul>
+<li><strong>原题</strong>：LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing</li>
+<li><strong>作者</strong>：Minrui Huang, Miuyi Chan, Jiaxin Li et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18432">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18432">PDF</a></li>
+<li><strong>关键词</strong>：SVG 生成、有状态编辑、需求账本、基准、多模态大模型</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：LedgerSVG 是 SVG 生成与有状态编辑基准，含六类 168 个源设计、600 个任务与 2840 个原子目标，含对自身输出的连续编辑。评分按需求账本：须满足当前全部目标且此前已满足要求仍生效。作者把教师裁判蒸馏为 4B 学生；20 个方法中最强前沿模型仍大量失败，自修订常破坏已通过草稿。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：真实设计每条新指令都要在不破坏已有设计与先前请求的前提下执行；现有 SVG 基准偏重图标与单轮，相似度与整体分数会掩盖未满足需求。</li>
+<li>方法：构建 168 源设计、600 任务、2840 原子目标的基准，含连续编辑；需求账本评分要求当前全部目标满足且先前要求仍生效；把人工教师裁判蒸馏为 4B 学生用于单请求评分，并以其作强化学习奖励。</li>
+<li>结果/结论：20 个方法中最强前沿模型仍失败大量请求，31B 以内开源模型差距明显，少有连续编辑轨迹全过；自修订常破坏已接受草稿；以裁判作奖励在 Qwen3.8-27B 上带来小幅提升。</li>
+<li>局限或适用：代码、数据与 4B 学生裁判将在录用后发布；摘要未说明其他局限。</li>
+</ol>
+<a id="62-2612.18421"></a>
+<h2>62. ArchaeoRestore：基于文本引导视频生成的三维考古修复</h2>
+<ul>
+<li><strong>原题</strong>：ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation</li>
+<li><strong>作者</strong>：Yiming Du, Xuqin Wang, Yang Bai et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18421">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18421">PDF</a></li>
+<li><strong>关键词</strong>：考古修复、三维重建、文本引导、视频生成、证据锚定提升</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：ArchaeoRestore 用视频修复与证据锚定提升修复文本引导的损坏考古扫描，保留完好表面、只在网格缺失处填充。作者构建含损坏—完好配对、渲染视频、文本描述与损坏掩码的 ArchaeoPairs 数据集。对比多类方法后，它在完好、损坏和缺失区域都保住原有表面并恢复纹理与形状，新增表面最少。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多类型退化下，重建精细纹理与完整几何同时保留完好表面很难；2D 补全带来跨视角不一致，3D 生成模型少有在文本引导下联合修复几何与纹理。</li>
+<li>方法：文本引导框架，用视频修复加证据锚定提升，仅在输入网格不完整处填充；构建 ArchaeoPairs 成对数据集用于域适配与评估。</li>
+<li>结果/结论：对图像到 3D、直接 3D 与视频方法的基准比较显示，该方法保留完好表面，同时修复损坏区与缺失形状，臆造表面最少。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="63-2612.18406"></a>
+<h2>63. GestaltHeart：从不对齐的碎片修补破碎之心</h2>
+<ul>
+<li><strong>原题</strong>：GestaltHeart: Mending a Broken Heart from Fragments That Never Align</li>
+<li><strong>作者</strong>：Junjie Cheng, Linyang Tian, Naicheng Jiang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18406">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18406">PDF</a></li>
+<li><strong>关键词</strong>：心脏补全、标注碎片、扩散模型、潜 token 槽、生成模型</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：GestaltHeart 从不完整标注碎片学习完整心脏：每个结构占独立潜 token 槽，单个扩散模型只用该例碎片填充的槽训练，未标注结构不被视作缺失。模拟实验中从未共标结构仅比全观测 oracle 低约 2 IoU；在四数据集 2024 例、29 种结构上可补全并生成完整心脏。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：临床数据集只标注所需结构，公开数据标注碎片永不共现；朴素合并把未标注结构当作背景（不存在），模型因而学会留空。已有心脏补全依赖完整病例，受限于小数据或少结构。</li>
+<li>方法：每结构独立潜 token 槽，一个扩散模型在所有槽上训练、每例仅用其碎片填满的槽，未标注结构从不被当作缺失。</li>
+<li>结果/结论：模拟实验中从未共标结构仅比全观测 oracle 低约 2 IoU；四个公开数据集 2024 例、29 种结构上可补全缺失结构、生成含全部 29 结构的整心并跨数据集迁移标签；盲评中心脏外科医生更偏好其结果。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="64-2612.18396"></a>
+<h2>64. $Σ$-0：从任意示范学习人形灵巧全身操作</h2>
+<ul>
+<li><strong>原题</strong>：$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration</li>
+<li><strong>作者</strong>：Sheng Yin, Rui Li, Jiabao Tang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18396">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18396">PDF</a></li>
+<li><strong>关键词</strong>：人形机器人、灵巧操作、示范复用、已达成几何、全身控制</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：Σ-0 从已达成几何（头、根、腕姿态与十个指尖位置）学习人形操作，标签由前向运动学或人体跟踪得到，无需匹配硬件或转换控制器动作空间。它在指尖作用处监督、在延迟下连续执行预测块，用固定全身控制器。加入人类与第二遥操作源后，G1 三项任务分布内成功率从 53.3% 升至 83.3%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：人形示范来源多样，但接口把示范绑定采集方式，难以跨系统直接汇聚。</li>
+<li>方法：Σ-0 从已达成几何学习——头、根、腕姿态和十指尖位置，由测量状态前向运动学或人体跟踪获得；在指尖实际作用处监督，在推理与跟踪延迟下连续执行预测块，所有任务与来源共用一个固定全身控制器。</li>
+<li>结果/结论：三项 G1 本地任务中，加入人类示范与第二遥操作源使分布内平均成功率从 53.3% 升到 83.3%，初始池中未见物体上从 8.3% 升到 61.7%；纯公开示范训练在五项任务达 65% 至 100% 成功率。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="65-2612.18394"></a>
+<h2>65. TailKeep：基于谱尾部选择的查询无关视觉 KV 缓存压缩</h2>
+<ul>
+<li><strong>原题</strong>：TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection</li>
+<li><strong>作者</strong>：George Pavlidis, Vasileios Arampatzakis, Vasileios Sevetlidis ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18394">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18394">PDF</a></li>
+<li><strong>关键词</strong>：KV 缓存压缩、查询无关、视觉 token、对数行列式、DocVQA</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：TailKeep 免训练、查询无关，仅凭缓存 Value 向量选择视觉 token：按各层各头 Value 能量加权，用岭正则对数行列式多样性目标贪心保留能为末层描述符增加新方向的 token，无需矩阵分解。在 DocVQA 上显著优于能量基线与 SnapKV 式适配。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视觉语言模型把文档页编码为数千视觉 token 存入 KV 缓存；同页多问时须在问题未知前压缩一次缓存。</li>
+<li>方法：仅用缓存 Value：按各层各头 Value 能量加权，再以岭正则对数行列式多样性目标贪心保留能沿未覆盖方向增加能量的末层描述符，目标对谱能量凹且无需分解；分块 Metal 内核每页 41 至 125 毫秒。</li>
+<li>结果/结论：100 页 DocVQA、583 问、Qwen2.5-VL-7B 上，75% 与 85% 视觉 token 驱逐率下精确匹配比 end-of-image attention 高 8.75 与 12.35 个百分点，50% 差异不显著；也优于能量基线与 SnapKV 式适配。</li>
+<li>局限或适用：50% 驱逐率下差异不显著；摘要未说明其他局限。</li>
+</ol>
+<a id="66-2612.18392"></a>
+<h2>66. 面向自主空中搜救的单目视觉洪水深度评估：统一分割与深度估计框架</h2>
+<ul>
+<li><strong>原题</strong>：Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework</li>
+<li><strong>作者</strong>：Zarin Anjum Madhiha, Antar Mazumder, Amirul Islam et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18392">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18392">PDF</a></li>
+<li><strong>关键词</strong>：洪水搜救、单目深度估计、无人机、三维建图、实时分割</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文提出基于单目深度估计的联合分割与三维建图框架，仅用无人机图像即可恢复洪灾区人员与物体的相对深度，支持自主规划。流水线分割洪水、人、车辆、房屋四类并算相对高度统计；离线建图用 RF-DETR-Seg-Medium，掩码 mAP@50-95 达 67.2%，机载实时推理用 YOLO11l-seg。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：无人机搜救受载荷与航时权衡限制；LiDAR 与 RGB-D 等深度传感器耗电、处理昂贵，轻量 2D 相机又缺深度，无法按相对高度优先救援。</li>
+<li>方法：基于单目深度估计的联合分割与 3D 建图，只用图像流恢复相对深度；分割洪水、人、车辆、房屋四类并算每类相对高度统计，离线用 RF-DETR-Seg-Medium，实时用 YOLO11l-seg。</li>
+<li>结果/结论：RF-DETR-Seg-Medium 掩码 mAP@50-95 达 67.2%（人类 51.3%）；YOLO11l-seg 支持机载实时推断以支撑自主搜救决策。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="67-2612.18387"></a>
+<h2>67. 视觉语言模型中类人的颜色辨别：色调—色度不对称、色彩空间依赖与规模效应</h2>
+<ul>
+<li><strong>原题</strong>：Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling</li>
+<li><strong>作者</strong>：Pablo Hernández-Cámara, Emma Amorós-Belda, Raúl Santos-Rodriguez et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18387">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18387">PDF</a></li>
+<li><strong>关键词</strong>：视觉语言模型、颜色辨别、心理物理、DKL 色彩空间、规模效应</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文用心理物理 odd-one-out 范式与人类 DKL 研究的刺激阈值标准，测了四族 22 种配置在二维圆盘和三维物体上的色调、色度阈值。VLM 复现人类特征：色调阈值低于色度，蓝橙不对称最大，圆盘低于三维物体；阈值随规模下降，最大模型在部分二维条件追平人类，但三维物体上无一达人类敏感度。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：VLM 越来越多用于视觉要求高的任务，但其色觉敏感度是否遵循人类那种结构化、非均匀模式尚未检验。</li>
+<li>方法：用心理物理 odd-one-out 范式，沿用人类 DKL 色彩空间对照研究的刺激与阈值判定，在 DKL 四个象限测二维均匀圆盘和渲染三维哑光物体的色调、色度阈值；22 种配置、四模型族、0.8 至 38B。</li>
+<li>结果/结论：复现人类定性特征（色调阈值低于色度、蓝橙不对称最大、圆盘低于三维物体），阈值随规模下降且色调更陡；最大模型部分二维条件追平或超过人类，三维物体上无一达人类水平。</li>
+<li>局限或适用：三维物体敏感度仍低于人类；摘要未说明其他局限。</li>
+</ol>
+<a id="68-2612.18375"></a>
+<h2>68. 重新审视三维基础模型的基于边缘位姿优化</h2>
+<ul>
+<li><strong>原题</strong>：Edge-based Pose Optimization for 3D Foundation Models Revisited</li>
+<li><strong>作者</strong>：Mattia D'Urso, Leonardo Monchieri, Francesco Di Sario et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18375">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18375">PDF</a></li>
+<li><strong>关键词</strong>：位姿优化、三维基础模型、边缘对齐、SfM、重定位</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文用亚像素边缘残差由粗到细联合优化冻结 3DFM 的相机与深度，无需关键点匹配或轨迹。ETH3D 上把 VGGT-$Ω$ 的 AUC@1 从 23.1 提至 86.4，运行时间最多低 16 倍；同一方法用于六种 3DFM 均超 80 AUC@1，在线轨迹误差八个数据集中六个最低。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多视角 3D 基础模型重建快，但相机位姿不如依赖特征匹配与光束平差的经典 SfM 准确。</li>
+<li>方法：以无关键点匹配与轨迹的边缘对齐，用亚像素残差、由粗到细调度联合优化冻结 3DFM 的相机与深度；处理其歧义、离散化与条件问题，支持离线、在线重建与视觉重定位。</li>
+<li>结果/结论：ETH3D 上 VGGT-$Ω$ 的 AUC@1 从 23.1 升至 86.4（加特征度量阶段 87.4），离线基准上匹配或超过 COLMAP+LoMa 且运行时间最多低 16 倍；六种 3DFM 平均 AUC@1 均超 80；在线八个数据集中六个轨迹误差最低，重定位达或超 SOTA。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="69-2612.18370"></a>
+<h2>69. TNI-Seg：提示干预下医学视觉语言分割的文本无干扰</h2>
+<ul>
+<li><strong>原题</strong>：TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)</li>
+<li><strong>作者</strong>：Fan Zhang, Shaolin Xin, Hua Wang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18370">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18370">PDF</a></li>
+<li><strong>关键词</strong>：医学图像分割、视觉语言模型、提示干预、反事实一致性、门控残差</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：TNI-Seg 面向医学视觉语言分割中的提示干预，先预测仅图像的基准掩码，再让按规则独立抽取的属性短语只经子句局部门控残差修改它；对掩码不变编辑施加反事实一致性，对解析出的否定用残差能量抑制监督。评估显示，它在干净提示上保持竞争力、保留相关文本效用，并减少掩码不变与图像不一致提示引起的预测变化。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：许多方法把整个提示编码为统一条件，异质文本属性共同影响掩码；图像与目标固定时，诊断、不确定性、严重度或冗余描述不应必然改变边界，图像不一致文本也不应覆盖视觉证据。</li>
+<li>方法：先出仅图像基准掩码，规则抽取的属性短语只经子句局部门控残差修改；掩码不变编辑施加反事实一致性，解析器识别的否定用残差能量抑制监督。</li>
+<li>结果/结论：干净提示分割保持竞争力、保留掩码相关文本效用，并减少所评掩码不变与图像不一致提示导致的预测变化；扩展版增加匹配对照、标注审计与有限目标切换和自由形式评测。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="70-2612.18363"></a>
+<h2>70. 用于可编辑视频转描的保对应贝塞尔样条</h2>
+<ul>
+<li><strong>原题</strong>：Correspondence-Preserving Bézier Splines for Editable Video Rotoscoping</li>
+<li><strong>作者</strong>：Laszlo Rikker, Yijie Guo, Yue Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18363">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18363">PDF</a></li>
+<li><strong>关键词</strong>：视频转描、贝塞尔样条、抠像、时序一致性、可编辑表示</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：分割模型输出精确视频抠像，但栅格结果缺少样条的可编辑性，限制其在专业转描中的应用。该文提出两阶段抠像到样条模型：阶段 A 预测跨帧稳定的固定有序轮廓锚点，阶段 B 依据输入抠像与局部轮廓几何把锚点补成可编辑的 Bézier 手柄。合成基准上保持轮廓保真，时序稳定性显著优于逐帧拟合与可微向量优化。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：分割模型抠像精确但栅格输出不可编辑，难以用于需要样条表示的专业影视转描。</li>
+<li>方法：两阶段 matte-to-spline：A 预测固定、有序且跨帧稳定的轮廓锚点；B 以输入抠像和局部轮廓几何为条件补全为可编辑 Bézier 手柄。</li>
+<li>结果/结论：合成基准上在保持轮廓保真同时，时序稳定性大幅超过逐帧拟合与可微向量优化基线。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="71-2612.18341"></a>
+<h2>71. 分离与校准：基于 MLLM 的免训练同物识别</h2>
+<ul>
+<li><strong>原题</strong>：Separate and Calibrate: Training-Free Same-Object Recognition with MLLMs</li>
+<li><strong>作者</strong>：Deepayan Das, Massimiliano Mancini, Davide Talon et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18341">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18341">PDF</a></li>
+<li><strong>关键词</strong>：同物识别、多模态大模型、免训练、参考校准、潜读出</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：该文区分同物识别的可分离性与阈值化：微调 MLLM 提升准确率却几乎不动 AUROC，增益主要在阈值。LaRRC 在冻结 MLLM 上免训练两阶段校正：把残差流投影到已决断层的均值差方向，再用查询与镜像/无关图的参考分数校准阈值，在 FGVQA 与 NearID 上显著优于原生回答。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：MLLM 难判断两图是否同一物体，常归因于细粒度感知不足；其实混淆了可分离性与阈值化两种能力。</li>
+<li>方法：LaRRC 两阶段免训练：把残差流投影到模型已给出是或否答案层的均值差方向做判别读出；参考式校准在查询与镜像副本、固定无关图之间归一化分数，冻结参数、无需标签与目标批。</li>
+<li>结果/结论：FGVQA 与 NearID 上显著优于 Qwen2.5-VL-3B、InternVL3.5-1B 与 Qwen3-VL-4B/8B 的原生回答；免训练即让 InternVL3.5-1B 超过其微调版，叠加微调模型进一步提升。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="72-2612.18338"></a>
+<h2>72. WorldTriage：面向多模态世界模型的类型化证据修复</h2>
+<ul>
+<li><strong>原题</strong>：WorldTriage: Typed Evidence Repair for Multimodal World Models</li>
+<li><strong>作者</strong>：Yupeng Tang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.LG, cs.MM</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18338">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18338">PDF</a></li>
+<li><strong>关键词</strong>：世界模型、证据修复、推理时干预、语义冲突、信念条件</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：WorldTriage 是冻结多模态世界模型的推理时修复层：事件头用预测先验与新息把局部噪声路由到时间收缩，集合级头定位冲突后缀交给最后可信估计器；低置信或无有效锚定走恒等路径，在三个模型上降低语义冲突的展开风险并提升未来视频与音频 R@1。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：损坏的多模态观测会扭曲世界模型信念与预测未来；噪声、语义冲突、延迟和陈旧需不同处理，有些修复缺乏证据支持。</li>
+<li>方法：信念条件的推理时修复层，声明范围限定局部嵌入噪声与有锚定后缀冲突；分离是否干预与如何修复，事件头用预测先验与新息路由噪声做时间收缩，集合级头定位冲突后缀用最后可信估计器；修正证据重过滤，低置信或无效锚定走精确恒等路径。</li>
+<li>结果/结论：严格因果协议下三个独立训练的 EPIC-KITCHENS-100 模型上，语义冲突展开风险降 1.095 nats，未来视频/音频 R@1 提高 4.36/12.23 个百分点，逐模型视频 bootstrap 区间均大于零；增益迁移到 AVE、后验均值信念传播、Transformer 编码器世界模型等，并传到动作预测；互换类型估计器使冲突与联合增益转负。</li>
+<li>局限或适用：声明范围仅限局部嵌入噪声与有锚定的后缀冲突，无证据支持的损坏保持原样；摘要未说明其他局限。</li>
+</ol>
+<a id="73-2612.18333"></a>
+<h2>73. SituFit：任务、状态与关系变化下的相对物体适用性推理</h2>
+<ul>
+<li><strong>原题</strong>：SituFit: Reasoning about Relative Object Suitability under Task, State, and Relation Changes</li>
+<li><strong>作者</strong>：Jimin Yun, Jin Hyun Kim, Sungeun Hong et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18333">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18333">PDF</a></li>
+<li><strong>关键词</strong>：物体适用性、任务导向检测、VERSO-Bench、情境推理、Macro-F1</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：介绍VERSO-Bench，标注4.1万候选任务实例为可用、次优或不适合，并纳入任务、状态、关系成对变化。提出SituFit，判断候选物是否满足任务本质要求及相对其他物体是否就绪。已知与未知任务Macro-F1达71.3%和69.7%，显著优于对手，次优物体上提升尤为明显。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：物体能否使用取决于状态与相对关系，且随任务而变，现有任务导向检测多孤立评估单个任务-场景对。</li>
+<li>方法：构建含成对任务、状态、关系变化的VERSO-Bench，并提出判断本质要求满足度与相对就绪度的SituFit。</li>
+<li>结果/结论：SituFit在已知与未知任务Macro-F1均领先，配对评测显示其更准地捕捉任务引起的适用性变化。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="74-2612.18327"></a>
+<h2>74. UniVAD：用视觉测试时提示检测未知异常的统一框架</h2>
+<ul>
+<li><strong>原题</strong>：UniVAD: A Unified Framework for Detecting Unseen Anomalies with Visual Test-Time Prompts</li>
+<li><strong>作者</strong>：Guangpin Tao, Tianjia Jiang, Wei Zhu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18327">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18327">PDF</a></li>
+<li><strong>关键词</strong>：通用异常检测、视觉提示、动态原型映射、紧凑原型约束、情景训练</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对通用异常检测中测试时视觉提示利用不足，提出UniVAD，支持仅正常、仅异常与对比三类提示。动态原型映射从提示嵌入为局部块与全局token构建动态原型，紧凑原型约束促使同类内正常与异常token分离。情景训练在两个层级监督。十二个真实数据集上异常检测与定位平均分更高。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：通用异常检测需用单一模型检测未知异常，现有方法对测试时视觉提示利用有限。</li>
+<li>方法：设计动态原型映射与紧凑原型约束，并以图像标签和像素掩码做两层级情景训练。</li>
+<li>结果/结论：在十二个真实数据集多种提示设置下，主基准的平均异常检测与定位得分更高。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="75-2612.18322"></a>
+<h2>75. ProtoQPM：面向全局可解释图像分类的通用、骨干对齐原型</h2>
+<ul>
+<li><strong>原题</strong>：ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification</li>
+<li><strong>作者</strong>：Robert Zimmermann, Thomas Norrenbrock, Bodo Rosenhahn ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18322">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18322">PDF</a></li>
+<li><strong>关键词</strong>：可解释分类、原型网络、视觉基础模型、全局可解释性、相似度守恒</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对视觉基础模型上分类器难解释、原型分类器需大量原型，提出ProtoQPM。它将每个原型锚定到真实训练块，学习少量广泛共享的原型以实现全局可解释，并通过相似度守恒使可解释适配器与冻结骨干对齐。在四个细粒度基准和ImageNet-1k上，精度可比现有可解释原型分类器，且原型更少、更通用。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：DINO等视觉基础模型特征强但其上简单分类器难解释，原型分类器又常需过多原型。</li>
+<li>方法：原型锚定真实训练块，学习少量共享原型，并借相似度守恒保持适配器与冻结骨干对齐。</li>
+<li>结果/结论：在细粒度基准与ImageNet-1k上精度可比，且以更少通用原型实现全局可解释与骨干对齐。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="76-2612.18304"></a>
+<h2>76. StrataMem：面向高效流式视频推理的异构记忆抽象</h2>
+<ul>
+<li><strong>原题</strong>：StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning</li>
+<li><strong>作者</strong>：Xin Tang, Lei Ji, Xiao Liu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18304">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18304">PDF</a></li>
+<li><strong>关键词</strong>：流式视频推理、异构记忆、事件分割、记忆原生智能体、StrataStream</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：面向流式视频推理的效率与保真权衡，提出StrataMem异构记忆框架。因果事件分割过滤冗余帧并检测自适应边界，异构记忆把观测整合为视觉、文本与检索互补记忆，记忆原生智能体按需检索历史证据。实验显示GPT-5.5仅用20%上下文token即达最优，Qwen3-VL-8B提升12.9。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：流式视频推理须在严格算力与内存约束下兼顾效率与保真，单一记忆表示导致二者权衡。</li>
+<li>方法：因果事件分割、视觉/文本/检索异构记忆抽象与记忆原生智能体三者结合，并构建StrataStream数据集。</li>
+<li>结果/结论：GPT-5.5仅用20%全记忆上下文token达最优，Qwen3-VL-8B在OVO-Bench提升12.9。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="77-2612.18297"></a>
+<h2>77. ViPDA：以双路径适配利用预训练视觉先验改进VLM工业异常检测</h2>
+<ul>
+<li><strong>原题</strong>：ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection</li>
+<li><strong>作者</strong>：Guangpin Tao, Kangxin Yin, Shirong Zou et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18297">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18297">PDF</a></li>
+<li><strong>关键词</strong>：工业异常检测、视觉语言模型、视觉异常先验、双路径适配、参数高效</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对VLM多模态表示稀释异常线索的问题，提出参数高效的ViPDA。它计算查询图与正常参考的视觉差异，经视觉异常检索器聚合为紧凑异常查询，再由视觉前缀推理注入语言解码层、视觉残差决策校准输出。仅训练轻量路由模块、冻结骨干。在10个VLM上验证，平均0.682M可训练参数下精度超过LoRA。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：VLM用于工业异常检测时，异常线索在中间多模态表示中变弱，即视觉异常先验稀释。</li>
+<li>方法：经视觉异常检索器提取并聚合异常先验，分视觉前缀推理与视觉残差决策两路注入，只训练路由模块。</li>
+<li>结果/结论：在MMAD和AnomalyCoT用10个VLM验证，平均0.682M可训练参数下域内、跨域、跨基准平均精度超LoRA。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="78-2612.18295"></a>
+<h2>78. SurgAnon：基于门控多提示文本融合与时序建模的机器人手术视频离体检测</h2>
+<ul>
+<li><strong>原题</strong>：SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling</li>
+<li><strong>作者</strong>：Suyash Kumar, S{é}bastien Frey, Ezem Sura Ekmekci et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18295">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18295">PDF</a></li>
+<li><strong>关键词</strong>：离体检测、手术视频匿名化、文本提示融合、LSTM、半监督自训练</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对机器人手术视频缺乏离体检测标准协议，提出轻量时间戳标注协议与门控文本融合LSTM基线。它融合视觉嵌入与门控文本提示并用LSTM建模序列。在17台达芬奇手术上测试F1 smooth达0.9849，优于监督版OoBNet与IODA，12个测试视频仅漏检1段；半监督自训练进一步提升AP。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：离体检测是手术视频隐私保护前提，但机器人领域在标注稀缺下缺乏标准评测协议。</li>
+<li>方法：提出每段15至20分钟的时间戳标注协议，并用融合SurgVLP视觉嵌入、门控文本提示与有状态LSTM的基线。</li>
+<li>结果/结论：在12种术式17台手术上F1 smooth达0.9849、AP达0.9956，优于监督版对照，半监督自训练再提升AP。</li>
+<li>局限或适用：适用于隐私敏感的妇科手术等场景，该术式达片段级零假阳假阴；其他局限摘要未说明。</li>
+</ol>
+<a id="79-2612.18273"></a>
+<h2>79. 变分人体姿态生成中的先验学习</h2>
+<ul>
+<li><strong>原题</strong>：Prior Learning for Variational Human Pose Generation</li>
+<li><strong>作者</strong>：Cuong Le, Ioannis Athanasiadis, Pavlo Melnyk et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18273">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18273">PDF</a></li>
+<li><strong>关键词</strong>：人体姿态、变分自编码器、多模态先验、高斯混合、SMPL拟合</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对VAE单模态高斯先验易生成平均化姿态、不适合复杂人体姿态的问题，提出用参数可学习的高斯混合作为VAE的多模态隐先验。在AMASS上，其Recall、Precision、FID与重建误差均优于单模态；在Human3.6M的SMPL拟合中3D姿态精度最高，MPJPE-PA最多改善15.8%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：人体姿态分布本质多模态，VAE的单模态高斯先验易导致生成群体平均姿态的平滑效应。</li>
+<li>方法：以参数可学习的高斯混合建模VAE隐空间的多模态先验。</li>
+<li>结果/结论：在AMASS上生成与精度指标明显改善，在Human3.6M的SMPL网格拟合中3D姿态MPJPE-PA最多改善15.8%。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="80-2612.18270"></a>
+<h2>80. 基于相对表示的持续人脸深度伪造检测</h2>
+<ul>
+<li><strong>原题</strong>：Continual Facial Deepfake Detection Using Relative Representations</li>
+<li><strong>作者</strong>：Gianluca Giuliani, Niccolò Biondi, Andrea Ciamarra et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18270">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18270">PDF</a></li>
+<li><strong>关键词</strong>：深度伪造检测、持续学习、数据集增量、相对表示、灾难性遗忘</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对新生成模型引发灾难性遗忘，将人脸深度伪造检测建模为数据集增量学习：二分类固定但伪造分布随时间变化，不存储旧样本。提出CFD-RR，冻结骨干、选固定真实人脸锚点，用图像与锚点相似度表示每张图，仅训练紧凑分类器。在HQFD与CDDB上取得较高最终AUC，减少遗忘并提升前向迁移。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：新生成模型伪影与训练时不同，检测器适配新伪造域易灾难性遗忘，且旧样本不可回放。</li>
+<li>方法：CFD-RR冻结骨干，选固定真实人脸锚点，用与锚点的相似度表示图像，跨域仅训练紧凑分类器。</li>
+<li>结果/结论：在新基准HQFD与CDDB上最终AUC高、遗忘更少、前向迁移更好。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="81-2612.18253"></a>
+<h2>81. 把商用IP摄像头改造为智能生物特征视觉节点：面向实时人脸识别的生产级边缘-云混合架构</h2>
+<ul>
+<li><strong>原题</strong>：Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition</li>
+<li><strong>作者</strong>：Naqcho Ali Mehdi, Aamir Alir Drigh ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18253">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18253">PDF</a></li>
+<li><strong>关键词</strong>：边缘-云架构、人脸识别、活体检测、INT8量化、隐私保护</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：介绍平台TrackingFace，用标准边缘PC把普通IP摄像头变为保护隐私的人脸识别与反欺诈节点。混合边缘-云架构在边缘并行运行CPU优化模型，含隔离检测、姿态跟踪与四层活体检测。对AdaFace做INT8量化带来约9倍加速且余弦漂移不超过0.013，双影子模式在切换前与AWS云识别对比验证。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：海量CCTV与IP摄像头仅作被动记录，专用生物终端又要昂贵换硬件并造成入口瓶颈。</li>
+<li>方法：三模态边缘-云架构，边缘侧含检测、ROI门控、对齐、姿态跟踪、四层PAD，AdaFace量化加速并以双影子模式验证。</li>
+<li>结果/结论：INT8量化带来约9倍CPU加速且余弦漂移不超过0.013，可在零云成本下完成边缘切换。</li>
+<li>局限或适用：适用于考勤、门禁、医疗、工业集合、零售与住宅安防等多种生产场景；其他局限摘要未说明。</li>
+</ol>
+<a id="82-2612.18237"></a>
+<h2>82. SAFARI：面向零样本目标导航的功能区域目标自适应搜索</h2>
+<ul>
+<li><strong>原题</strong>：SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</li>
+<li><strong>作者</strong>：Kaibo Jin, Yun Pei, Minghang Zhu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18237">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18237">PDF</a></li>
+<li><strong>关键词</strong>：零样本目标导航、功能区域、VLM自适应搜索、重观测、SPL</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对零样本ObjectNav只探索未知区域、发现候选后才优化视点而漏看目标，提出SAFARI。它把邻近同功能物体聚合成功能区域，并用VLM引导的自适应搜索与区域-前沿推理，屏蔽目标难出现区域的前沿，对目标相关区域选物体从更近视点重观测。在HM3D-OVON、v1、v2上SPL最高，SR最好或次好。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：零样本方法偏向探索未知区域，视点优化只在发现候选后进行，需细粒度观察的目标易被漏掉且无法回找。</li>
+<li>方法：构建功能区域表示，并用VLM引导的Region-Frontier Reasoning屏蔽无关前沿、对相关物体重观测。</li>
+<li>结果/结论：在三个HM3D基准上SPL最高、SR最好或次好，消融验证功能区域与两机制互补有效。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="83-2612.18234"></a>
+<h2>83. PTLUT-Fuse：面向高效红外-可见视频融合的持久状态条件查找表动态</h2>
+<ul>
+<li><strong>原题</strong>：PTLUT-Fuse: Persistent State-Conditioned Lookup Dynamics for Efficient Infrared-Visible Video Fusion</li>
+<li><strong>作者</strong>：Xilai Li, Chusheng Fang, Yang Liu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18234">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18234">PDF</a></li>
+<li><strong>关键词</strong>：红外-可见融合、查找表、持久状态、时序修复、TrustGate</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对逐帧查找表忽略历史、只按当前查询的问题，提出PTLUT-Fuse。空间状态递归汇总前缀并编码为基LUT连续坐标，与当前亮度、红外响应共同改变表项和插值权重。近期偏差另查修复LUT产生有界残差，由TrustGate调节。框架严格因果、工作集不随帧数增长，融合质量与时序一致性更优，下游精度也提升。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：局部时间窗外历史无持久状态通路，逐帧LUT对相似当前输入总访问相似表区，难随上下文演化。</li>
+<li>方法：固定宽度空间状态编码为基融合LUT坐标，近期偏差交时序修复LUT并以TrustGate限幅，严格因果。</li>
+<li>结果/结论：多个红外-可见数据集上融合质量与时序一致性优于代表方法，并提升下游任务精度。</li>
+<li>局限或适用：适用于需因果推理、工作集不随帧数增长的流式视频融合；其他局限摘要未说明。</li>
+</ol>
+<a id="84-2612.18211"></a>
+<h2>84. ObsOcc：面向具身场景的观测结构化高斯占据</h2>
+<ul>
+<li><strong>原题</strong>：ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes</li>
+<li><strong>作者</strong>：Yanheng Wen, Jing Yang, Yuehai Chen et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18211">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18211">PDF</a></li>
+<li><strong>关键词</strong>：语义占据预测、高斯抛撒、流式建图、Dirichlet更新、具身场景</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对射线高斯方法忽视同源候选关系、流式建图难分空白与未知，提出ObsOcc。Ray Decoder以射线候选为结构化高斯查询，经自注意与可变形交叉注意做射线内交互和多尺度取特征；流式建图体素化丢弃帧高斯，用免训练Dirichlet更新累积类别预测。在Occ-ScanNet上IoU达66.96。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：基于射线的高斯方法先采样后独立回归忽略同像素候选关系，稠密记忆昂贵、稀疏记忆难区分空与未知。</li>
+<li>方法：Ray Decoder保留观测投影结构，流式建图用固定体素网格与免训练Dirichlet更新累积类别预测。</li>
+<li>结果/结论：在Occ-ScanNet达66.96 IoU、61.74 mIoU，在EmbodiedOcc-ScanNet达63.31 IoU、57.12 mIoU，取得最优。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="85-2612.18207"></a>
+<h2>85. MiroHand：面向第一人称手部重建的统一多模态模型</h2>
+<ul>
+<li><strong>原题</strong>：MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction</li>
+<li><strong>作者</strong>：Yifan Wu, Boran Wang, Zijing Yang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18207">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18207">PDF</a></li>
+<li><strong>关键词</strong>：第一人称手部重建、多模态、Mixture-of-Transformers、世界坐标、射线对齐</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对互联网视频与第一人称设备的异构相机和传感器，提出统一框架MiroHand，在世界坐标、度量尺度下做第一人称手部重建。它用Mixture-of-Transformers联合推理RGB、深度、内参与外参，并在射线对齐的虚拟相机中预测每只手。实验显示其在多个基准上取得最优绝对度量精度。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：3D手部数据来源相机与传感器异构，需一个统一模型处理所有来源以支撑可扩展具身AI。</li>
+<li>方法：用Mixture-of-Transformers联合推理RGB、深度、内外参，在射线对齐虚拟相机中预测每只手。</li>
+<li>结果/结论：在多个基准上取得最优绝对度量精度。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="86-2612.18196"></a>
+<h2>86. EvaMM：长视频推理中多模态记忆的关系化证据访问</h2>
+<ul>
+<li><strong>原题</strong>：EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning</li>
+<li><strong>作者</strong>：Mingyue Yu, Tianyidan Xie, Yanlun Peng et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18196">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18196">PDF</a></li>
+<li><strong>关键词</strong>：长视频推理、多模态记忆、证据笔记、事件组织、关系检索</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对长视频关键细节埋在相似活动、需结合上下文与跨片段证据，提出EvaMM。它把相互支持的观测归为Evidence Note，再组织成Event；命中Note或Event即返回整个Event及全部Note。在三个长视频问答基准上准确率达78.6%、78.0%、80.0%，检索轮次与token更少。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：长视频重要时刻常被相似重复活动淹没，区分细节依赖相关上下文，复杂问题需跨片段证据。</li>
+<li>方法：构建时把互支持观测组织成Evidence Note与Event，检索时整组返回并可借问题关系链接多次事件搜索。</li>
+<li>结果/结论：在EgoLifeQA、Ego-R1 Bench与Video-MME(Long)上分别达78.6%、78.0%、80.0%，且检索轮次与输入token更少。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="87-2612.18182"></a>
+<h2>87. H-SynerFlow：用超图结构学习协同时空流用于动作质量评估</h2>
+<ul>
+<li><strong>原题</strong>：H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment</li>
+<li><strong>作者</strong>：Shaowu Yao, Qing Lei, Hongbo Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18182">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18182">PDF</a></li>
+<li><strong>关键词</strong>：动作质量评估、超图、时空协同、多核算子、秩相关</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对全局时序建模平滑质量线索、解耦时空处理破坏协同一致性，提出H-SynerFlow超图框架，在局部窗口建模帧与关节高阶依赖。协同超图流用粗细多粒度超边约束关节-时间一致性，语义对齐多核超图算子缓解特征与质量目标的语义差距。在RG上Spearman相关达0.870，比最佳0.810提升7.4%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：全局建模易过度平滑细粒度质量线索，解耦时空处理又破坏协同动态的时空一致性。</li>
+<li>方法：以协同超图流构建多粒度超边约束关节-时间一致性，配语义对齐多核算子与质量感知模块。</li>
+<li>结果/结论：在RG上Spearman相关0.870，较此前最佳0.810提升7.4%，并在Fis-V、FS1000上验证有效性。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="88-2612.18177"></a>
+<h2>88. 迈向小样本手语识别</h2>
+<ul>
+<li><strong>原题</strong>：Towards Few-Shot Sign Language Recognition</li>
+<li><strong>作者</strong>：Haoran Chen, Rui Zhao, Yang Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.CL</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18177">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18177">PDF</a></li>
+<li><strong>关键词</strong>：小样本手语识别、高-way分类、直推式原型、局部一致性、类平衡分配</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对小样本手语识别只评估5-way或10-way、低估大词表难度，研究高-way设定。最强多模态大模型在200-way零样本仅13.75%。提出OLC-TPR，用全局与时序有序局部互补特征，借一致性约束、类平衡分配联合细化类原型，在CNSL和WLASL的50至200-way下均优于现有方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：新词表常只有少量标注样本，而5-way或10-way协议低估大词表下小样本手语识别的真实难度。</li>
+<li>方法：提出OLC-TPR，以全局与时序有序局部特征互补表示，用一致性约束和类平衡分配直推式细化原型。</li>
+<li>结果/结论：候选集越大准确率越低；OLC-TPR在CNSL和WLASL的50、100、200-way设定下均优于已有方法，1-shot增益更大。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="89-2612.18170"></a>
+<h2>89. TAMCAR-Morph：基于Mamba的时间上下文感知框架用于可变形心脏MRI配准</h2>
+<ul>
+<li><strong>原题</strong>：TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration</li>
+<li><strong>作者</strong>：Milad Saberian, Pedram Yazdipoor, Shayan Kebriti et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.IV, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18170">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18170">PDF</a></li>
+<li><strong>关键词</strong>：心脏MRI配准、可变形配准、Mamba、双向时序融合、Delta编码</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对传统配准忽略邻近容积时序信息，提出TAMCAR-Morph，利用舒张与收缩末期邻近容积。Mamba空间编码器建模长程空间依赖，双向时序Mamba融合模块在特征空间捕捉时序依赖且计算复杂度线性；Delta编码以归一化差异提供互补信号。在ACDC和M&amp;Ms上取得最高DSC。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：心动周期使解剖结构形状和位置变化大，传统固定-移动图像对配准忽略邻近容积时序信息。</li>
+<li>方法：Mamba空间编码器加双向时序Mamba融合，利用邻近容积增强ED/ES表示，并以Delta编码提供互补信号。</li>
+<li>结果/结论：ACDC上DSC 76.47%为最高；M&amp;Ms上DSC 72.47%、HD95 10.16mm两项第一，轻量版参数更少。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="90-2612.18167"></a>
+<h2>90. MolParser-2-Evolving：无需人工标注的自进化OCSR系统</h2>
+<ul>
+<li><strong>原题</strong>：MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation</li>
+<li><strong>作者</strong>：Xi Fang, Chaozheng Huang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18167">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18167">PDF</a></li>
+<li><strong>关键词</strong>：光学化学结构识别、自进化、E-SMILES、Markush结构、立构化学</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对复杂立构构型与Markush结构超出表示与识别边界，提出MolParser-2-Evo自进化OCSR系统，无需额外标注即可联合改进表示、数据与识别。系统在科学文献上大规模推理识别困难案例，指导E-SMILES演化和训练数据与模型的迭代精炼，从而扩展可编码结构空间并提升其内识别。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：复杂立构与Markush结构超出表示和识别边界，且描摹原图难恢复 intended 立构，标注困难。</li>
+<li>方法：用文献大规模推理发现困难案例，联动推进E-SMILES演化、训练数据精炼与模型迭代。</li>
+<li>结果/结论：该耦合过程扩展可编码结构空间并提升其中识别，减少对人工标注与绘图工具开发的依赖。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="91-2612.18159"></a>
+<h2>91. 从扫描中文族谱自动构建家谱的流程</h2>
+<ul>
+<li><strong>原题</strong>：An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies</li>
+<li><strong>作者</strong>：Yue Yu, Carol H. Shiue, Wolfgang Keller ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, econ.GN</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18159">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18159">PDF</a></li>
+<li><strong>关键词</strong>：中文族谱、家谱重建、版面阅读、结构化记录、世代关系</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对中文族谱以版面表达亲属关系、近亲传记跨页跨卷分布难转录，提出端到端自动流程，结合面向版面阅读与结构化记录抽取，最终重建代际链接。在随机抽取的120部族谱上恢复逾25万人信息；与人工转录对比父子链接一致率达97%，含过继约定导致的差异。书中信息与历史人口证据复核进一步支持可靠性。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：族谱以版面空间表达亲属关系，近亲传记跨页跨卷分布，普通转录无法保留关系信息。</li>
+<li>方法：结合面向版面的阅读、结构化记录抽取与代际链接重建的端到端流程。</li>
+<li>结果/结论：120部抽样族谱恢复逾25万人信息，父子链接与人工转录一致率97%，并经书中与历史人口证据复核。</li>
+<li>局限或适用：适用于原文档版面承载关系信息的来源，可推广至类似结构化关系抽取；其他局限摘要未说明。</li>
+</ol>
+<a id="92-2612.18156"></a>
+<h2>92. MedITRP：用生物医学视觉语言模型实现图像-表格角色条件提示</h2>
+<ul>
+<li><strong>原题</strong>：MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models</li>
+<li><strong>作者</strong>：Yuxuan Wu, Yusong Xiao, Jiuyang Su et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18156">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18156">PDF</a></li>
+<li><strong>关键词</strong>：医学图像-表格、角色条件提示、结构化描述、视觉语言模型、互补证据融合</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对医学图像-表格文本化未利用元数据语义结构、强制对齐压制特有证据，提出角色条件提示框架适配冻结生物医学视觉语言模型。分组结构化描述引入组级语义引导以保留元数据固有结构；角色条件提示按模态、表示角色与编码器层动态生成；互补证据整合用共享表示引导融合。四个任务上平均性能最高。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：常规文本化未充分利用临床元数据语义结构，强制完全跨模态对齐会压制模态特有证据。</li>
+<li>方法：分组结构化描述、按模态与角色与层动态生成的角色条件提示，以及共享表示引导的互补证据整合模块。</li>
+<li>结果/结论：在四项医学图像-表格任务上，所提框架在受评单模态与多模态方法中平均性能最高。</li>
+<li>局限或适用：摘要未说明。</li>
+</ol>
+<a id="93-2612.18155"></a>
+<h2>93. NAVSIMv2+：LiDAR 何时有助于端到端驾驶</h2>
+<ul>
+<li><strong>原题</strong>：NAVSIMv2+: When Does LiDAR Help End-to-End Driving?</li>
+<li><strong>作者</strong>：Youngwan Jin, Junyong Lee, Daehan Kim et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18155">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18155">PDF</a></li>
+<li><strong>关键词</strong>：端到端驾驶、LiDAR融合、夜景仿真、NAVSIM、FuseDrive</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对navhard只渲染相机、navtest仅白天，提出NAVSIM v2+，为navhard提供合成LiDAR和夜间版。配对实验显示善用LiDAR时性能提升，源于远处道路边界更准、减少可行驶失败，合成夜间下纯相机退化更多。据此提出FuseDrive，在白天与合成夜间平均navtest得分最佳。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有端到端规划基准navhard只渲染相机、navtest仅白天，LiDAR价值在最该有用的场景无从衡量。</li>
+<li>方法：为navhard加验证过的合成LiDAR并构建navtest/navhard合成夜间版，用配对纯相机与相机+LiDAR规划器比较。</li>
+<li>结果/结论：善用LiDAR可提升性能、减少可行驶区域失败；夜间纯相机退化更大，FuseDrive昼夜平均navtest得分最佳。</li>
+<li>局限或适用：适用于相机困难的夜间驾驶评估；其他局限摘要未说明。</li>
+</ol>
+<a id="94-2612.18150"></a>
+<h2>94. 面向医学图像理解的跨模态异构特权策略优化</h2>
+<ul>
+<li><strong>原题</strong>：Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding</li>
+<li><strong>作者</strong>：Juntao Jiang, Wenqi Zhong, Guangyu Guo et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18150">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18150">PDF</a></li>
+<li><strong>关键词</strong>：知识蒸馏、异构基础模型、策略优化、特权信息、医学影像</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对异构医学基础模型难联合迁移到纯视觉学生，提出HiPPO在线策略蒸馏框架。它以学生状态为条件从统一码本采样候选表示，用教师特有投影在原生空间评分并强化反馈更强的候选；所选表示驱动位置级视觉蒸馏与特权语义蒸馏。建立的MedBridge-Bench涵盖逾1.8万例影像，推理时教师与特权模块均丢弃。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：医学基础模型-modalities与目标各异，难联合迁移到临床偏好的紧凑纯视觉模型。</li>
+<li>方法：HiPPO以学生状态为条件采样码本候选，按各教师原生空间评分并强化，驱动视觉蒸馏与特权语义蒸馏。</li>
+<li>结果/结论：建立涵盖逾1.8万例CT、MRI与PET/CT的MedBridge-Bench，HiPPO提升紧凑模型并取得有竞争力性能。</li>
+<li>局限或适用：所有教师、特权输入与策略模块在推理时丢弃，不增加部署开销；其他局限摘要未说明。</li>
+</ol>
+<a id="95-2612.18134"></a>
+<h2>95. 从批评到贡献：为图像编辑 grounding VLM 反馈</h2>
+<ul>
+<li><strong>原题</strong>：From Critique to Credit: Grounding VLM Feedback for Image Editing</li>
+<li><strong>作者</strong>：Jicai Pan, Yingguo Gao, Bingcan Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18134">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18134">PDF</a></li>
+<li><strong>关键词</strong>：图像编辑、强化学习、空间信用分配、VLM反馈、缺陷热力图</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对强化学习后训练图像编辑时空间信用分配难、语义成功编辑与局部伪影并存，提出C2C框架。它提取缺陷token在源图与编辑图上的注意力，滤噪后聚合为缺陷热力图；对欠佳样本据此把负向信用重分配到缺陷区域，并以补丁级目标缓解别处过度抑制。在两个编辑基准上优于Flow-GRPO。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：编辑成功的语义改动与局部伪影常并存，细粒度空间信用分配难，已有方法需硬编码区域或稠密标注奖励模型。</li>
+<li>方法：C2C提取描述缺陷token的注意力图并滤噪聚合成热力图，据此重分配负向信用并加补丁级目标。</li>
+<li>结果/结论：在GEdit-Bench与ImgEdit-Bench上优于Flow-GRPO，可视化显示热力图与评判诊断一致，局部细节与完整性更好。</li>
+<li>局限或适用：无需真值掩码、区域标注或辅助定位模型；其他局限摘要未说明。</li>
+</ol>
+<a id="96-2612.18129"></a>
+<h2>96. 面向高效图像超分辨率的信息共享Transformer</h2>
+<ul>
+<li><strong>原题</strong>：Information-Shared Transformer for Efficient Image Super-Resolution</li>
+<li><strong>作者</strong>：Hesong Li, Ying Fu, Debin Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18129">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18129">PDF</a></li>
+<li><strong>关键词</strong>：图像超分辨率、Transformer、通道共享门、空间共享嵌入、自注意力复杂度</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对Transformer超分自注意力复杂度高，提出信息共享Transformer，通过共享通道与空间信息提升特征多样性。通道共享门用对称双分支结构高效表示非线性映射；空间共享嵌入将不同大小patch嵌入不同头的同一token，减少token并学多尺度依赖。各规模下精度与效率均更优。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：自注意力计算复杂度高，阻碍Transformer超分在轻量模型与高速场景中的应用。</li>
+<li>方法：设计通道共享门提升特征转换效率，空间共享嵌入把多尺度patch并入不同头的token以减少token数。</li>
+<li>结果/结论：不同模型规模下均优于现有超分方法且效率更高。</li>
+<li>局限或适用：适用于轻量与高速超分应用；代码与预训练模型摘要称将公开，其他局限摘要未说明。</li>
+</ol>
+<a id="97-2612.18122"></a>
+<h2>97. 基于概率投影的高斯溅射自适应相机优化</h2>
+<ul>
+<li><strong>原题</strong>：Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting</li>
+<li><strong>作者</strong>：Kaimin Liao, Luchao Wang, Yaohua Tang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18122">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18122">PDF</a></li>
+<li><strong>关键词</strong>：高斯溅射、相机优化、概率投影、各向异性平滑、协方差传播</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对高斯溅射中大位姿误差使投影光斑错位、削弱光度梯度的问题，提出ProbProj概率投影框架：用可学习分布表示相机位姿并把协方差传播到投影中心，边缘化覆盖后产生空间变化的各向异性平滑。联合优化位姿均值与协方差使平滑随对齐自适应扩张或收缩，无需预设调度，集成三条流程均提升精度与质量。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：大位姿误差使投影光斑与图像观测错位，削弱用于校正的光度梯度。</li>
+<li>方法：以可学习分布表示位姿、传播协方差到投影中心，边缘化覆盖产生带幅度补偿的各向异性平滑，并联合优化均值与协方差。</li>
+<li>结果/结论：集成到涵盖VGGT初始化精修与无COLMAP增量重建的三条流程，相机精度与重建质量均提升；消融与扰动实验检验其作用。</li>
+<li>局限或适用：可支持固定场景精修与相机-场景联合优化；摘要未说明其他局限。</li>
+</ol>
+<a id="98-2612.18100"></a>
+<h2>98. EgoReal2Sim：通过自改进智能体仿真生成物理接地的第一人称交互</h2>
+<ul>
+<li><strong>原题</strong>：EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation</li>
+<li><strong>作者</strong>：Zhiyi Jiang, Yang-Yang Li, Lin Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18100">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18100">PDF</a></li>
+<li><strong>关键词</strong>：第一人称交互、物理接地、智能体仿真、手力标签、自改进循环</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出物理接地的EgoReal2Sim智能体框架，从真实采集与文本提示生成带力标签的第一人称手物交互：有示范者在仿真中重建并改动运动，无示范者直接由文本生成。两条路径共享自改进循环，用物理与视觉检查引导、保留成功经验、修订失败工具，并导出逐顶点手力标签，生成成功率从21.1%升至60.2%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：需要生成带力标签的第一人称手物交互，并同时覆盖有示范与仅文本提示两种情形。</li>
+<li>方法：仿真重建与运动改动、文本直接生成两条路径共享自改进循环，标注管线结合物体动力学与接触、抓取先验导出每个网格顶点手力。</li>
+<li>结果/结论：标签在未见主体搬运帧上牛顿-欧拉一致率98.4%，并用校准压力验证；自改进把成功率由21.1%升至60.2%，加入仿真监督使手力估计误差降21.3%。</li>
+<li>局限或适用：标注先验按数据源定制；摘要未说明其他局限。</li>
+</ol>
+<a id="99-2612.18055"></a>
+<h2>99. CamoPoint：面向伪装目标检测的掩码感知修正点提示学习</h2>
+<ul>
+<li><strong>原题</strong>：CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection</li>
+<li><strong>作者</strong>：Yanfeng Liu, Qiwei Ma, Quanlin Chen et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18055">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18055">PDF</a></li>
+<li><strong>关键词</strong>：伪装目标检测、修正点提示、多模态大模型、SAM2、强化学习</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：针对点提示掩码仍遗漏前景或含入背景，提出CamoPoint：训练大模型为冻结SAM2生成初始与掩码感知修正点提示。推理时初始点引导SAM2出掩码，模型检查图像与掩码后决定停止或修正；先监督微调再两阶段强化学习分别优化发现与检查策略。三个基准上优于所评MLLM-SAM基线与多数专用网络。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：点提示可定位伪装物体，但所得掩码仍可能遗漏前景或含入邻近背景，需按当前掩码生成修正点。</li>
+<li>方法：训练多模态大模型为冻结SAM2产生初始与掩码感知修正点；构建按诱导掩码质量过滤教师点提示的CamoPoint5K，先SFT再两阶段RL，检查目标结合带符号IoU改进与正负点奖励。</li>
+<li>结果/结论：三个COD基准上优于所评MLLM-SAM基线及多数专用COD网络；ECSSD与VIAC显示无需额外训练即可迁移到显著目标检测与可见-红外COD。</li>
+<li>局限或适用：SAM2保持冻结；摘要未说明其他局限。</li>
+</ol>
+<a id="100-2612.18041"></a>
+<h2>100. ScoreLens：基于域条件的统一图像评分</h2>
+<ul>
+<li><strong>原题</strong>：ScoreLens: Unified Image Scoring via Domain Conditioning</li>
+<li><strong>作者</strong>：Haotian Lei, RuiZhe Jiang, Kaixuan Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18041">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18041">PDF</a></li>
+<li><strong>关键词</strong>：图像评分、域条件、知识蒸馏、视觉语言模型、美学质量评估</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：图像评分数据集标准各异，逐集训练专家需独立权重。ScoreLens在视觉编码器输入加入可学习域向量并共享一个评分头，基于预训练视觉语言模型视觉分支构建。其评分器在六个基准上与专家的斯皮尔曼相关仅差0.003，单一检查点领先四项；域条件蒸馏的轻量学生单检查点覆盖六域，平均PLCC与Q-Align相当。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：不同数据集评分标准各异，逐集训练专家需各自独立权重。</li>
+<li>方法：在视觉编码器输入加入可学习域向量、跨数据集共享一个评分头；为轻量学生设计域条件蒸馏方法。</li>
+<li>结果/结论：3.576亿参数模型在六个基准与对应专家斯皮尔曼相关相差0.003内、单一检查点领先四项；1143万参数学生单检查点覆盖六域，平均PLCC与单独微调的82亿参数Q-Align相当。</li>
+<li>局限或适用：代码承诺发布；摘要未说明其他局限。</li>
+</ol>
+<a id="101-2612.18040"></a>
+<h2>101. 为预测性机器人控制学习稳定的视觉令牌</h2>
+<ul>
+<li><strong>原题</strong>：Learning Stable Visual Tokens for Predictive Robot Control</li>
+<li><strong>作者</strong>：Heeseok Jung, Soo-Kyoung Sohn, Minjae Won et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18040">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18040">PDF</a></li>
+<li><strong>关键词</strong>：视觉令牌、视频预测、机器人控制、对比学习、模式分离</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：可靠机器人控制需预见动作后场景如何演化，既往在紧凑视觉令牌空间做视频预测，但语义一致的未来预测仍困难。作者指出令牌化不稳定是主因：令牌器偏重帧重建，跨时间产生虚假变化。提出对比训练目标在保真度下促进模式分离，得到时间稳定的视觉令牌；嵌入自回归预测框架后在三个基准达最优，并提升下游模型预测控制。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有令牌器偏重帧重建，跨时间令牌分配不稳定，给时序预测引入不确定并导致不一致的视觉规划。</li>
+<li>方法：分析潜在空间几何，发现模式分离不足与令牌不稳、预测变差相关；提出在保重建保真度下显式鼓励模式分离的对比训练目标。</li>
+<li>结果/结论：所得稳定令牌嵌入标准自回归视频预测框架，在覆盖语言条件视频预测、视觉规划与机器人操作的三个基准达最优，并提升下游模型预测控制。</li>
+<li>局限或适用：论文已被AAAI 2027接收；摘要未说明其他局限。</li>
+</ol>
+<a id="102-2612.18033"></a>
+<h2>102. D-GIFs：用于多感官场景重建的三维高斯红外场</h2>
+<ul>
+<li><strong>原题</strong>：3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction</li>
+<li><strong>作者</strong>：Janghyun Kim, Minseong Kweon, Ukcheol Shin et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18033">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18033">PDF</a></li>
+<li><strong>关键词</strong>：三维高斯溅射、热成像重建、热传导、辐射先验、多模态场景重建</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：RGB-热三维重建需解释两种成像的共享表示，现有方法未联合约束温度交互与几何耦合。提出3D-GIFs：体素傅里叶热传导模块用有限差分让邻域在光栅化前交互；深度感知辐射先验由斯特藩-玻尔兹曼与平方反比关系启发，以不确定度感知损失耦合热外观与深度。两基准上提升热重建并保持RGB保真。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有多模态渲染未联合约束空间温度交互及其与场景几何的耦合，导致温度场不连贯、几何线索弱。</li>
+<li>方法：体素傅里叶热传导模块加固定有限差分算子模拟热交换；受斯特藩-玻尔兹曼与平方反比启发的深度感知辐射先验，用不确定度感知结构损失耦合热外观与渲染深度。</li>
+<li>结果/结论：在ThermalGaussian与ThermoScenes上改善热重建，同时保持高保真RGB渲染。</li>
+<li>局限或适用：面向RGB-热联合重建；摘要未说明其他局限。</li>
+</ol>
+<a id="103-2612.18029"></a>
+<h2>103. OmniSAR：面向小样本SAR图像分类的统一数据集与基准</h2>
+<ul>
+<li><strong>原题</strong>：OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification</li>
+<li><strong>作者</strong>：Jiyao Qin, Qiwei Ma, Junjie Zhu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18029">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18029">PDF</a></li>
+<li><strong>关键词</strong>：合成孔径雷达、小样本学习、数据集与基准、细粒度分类、跨波段迁移</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：SAR小样本分类因缺少统一公开的大规模数据集与基准而受限。提出OmniSAR：涵盖13个SAR源、287190幅图像、103个细粒度类别并分三级组织；在六种设置下评估CNN、预训练ViT与视觉语言模型等22种方法。SAR训练的CNN给出强基线，ViT对支持集大小敏感，类名文本无一致增益。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：SAR小样本分类受限于缺乏统一、公开、大规模的数据集与基准，既有数据集类别定义与评测协议不一致。</li>
+<li>方法：构建含287190幅图像、13个来源、103个细粒度类别并分三级taxonomy的OmniSAR，在六种设置评估CNN、预训练ViT与视觉语言模型等22种方法。</li>
+<li>结果/结论：SAR训练CNN给出强基线，特征分离随波段设置差异明显，ViT对支持集大小敏感，类名文本在所评CLIP适配方法中无一致增益。</li>
+<li>局限或适用：涵盖飞机、舰船、车辆与地面目标；摘要未说明其他局限。</li>
+</ol>
+<a id="104-2612.18026"></a>
+<h2>104. ReVARE：视觉自回归模型中基于残差对齐的尺度路由概念擦除</h2>
+<ul>
+<li><strong>原题</strong>：ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models</li>
+<li><strong>作者</strong>：Hongbo Xu, Xiaoyan Gu, Rong Yin et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18026">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18026">PDF</a></li>
+<li><strong>关键词</strong>：视觉自回归模型、概念擦除、尺度路由、残差对齐、安全生成</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：视觉自回归模型由粗到细的机制给概念擦除带来挑战：不安全与中性轨迹在所有尺度分叉，纯令牌级过滤使擦除信号平铺整个层级，强化它必破坏结构。提出ReVARE尺度路由残差擦除，把每尺度预测分解为先验与语义残差，依残差差异把监督路由到承载概念的尺度，实现尺度感知语义对齐，得到更干净擦除与更少结构坍缩。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：纯令牌级过滤忽略尺度差异，擦除信号平铺整个层级，强化即破坏周边结构完整性。</li>
+<li>方法：把每尺度预测分解为继承的粗先验与新引入的语义残差，依不安全-中性残差差异把擦除监督路由到承载概念的尺度。</li>
+<li>结果/结论：实验显示更干净的概念移除、更少结构坍缩与更好的整体视觉保持；提出稳定自回归轨迹后擦除语义残差的抽象。</li>
+<li>局限或适用：论文被AAAI 2027主轨接收；摘要未说明其他局限。</li>
+</ol>
+<a id="105-2612.18021"></a>
+<h2>105. 面向预训练模型周围领域专家发现的逐样本优化几何</h2>
+<ul>
+<li><strong>原题</strong>：Sample-Wise Optimisation Geometry for Discovering Domain Specialists Around Pretrained Models</li>
+<li><strong>作者</strong>：Anshul Thakur, Pramit Saha, Soheila Molaei et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.LG, cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18021">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18021">PDF</a></li>
+<li><strong>关键词</strong>：专家发现、逐样本梯度、优化几何、局部权重扰动、领域适配</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：局部权重扰动发现任务变体缺乏引导、需大量评估与推理集成。提出SWOGS把局部适配重构为几何引导的专家发现：分析预训练锚点处逐样本梯度识别专精模式、量化为扰动方向、用留出数据选专家集。在44个医学VQA等基准上优于无引导基线，Qwen2-VL-2B上较Neural Thickets精度提升6.94%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：局部权重扰动探索缺乏引导，需大量候选评估与代价高昂的推理时集成。</li>
+<li>方法：分析预训练锚点处逐样本梯度，识别反复出现的局部专精模式、量化为数据支持的扰动方向，用留出数据挑选紧凑专家集。</li>
+<li>结果/结论：在44个医学VQA数据集及12个其他基准上持续优于无引导基线；Qwen2-VL-2B上较Neural Thickets平均精度提升6.94%、发现时间减少11.3倍。</li>
+<li>局限或适用：覆盖八种成像模态、五种视觉语言模型；摘要未说明其他局限。</li>
+</ol>
+<a id="106-2612.18017"></a>
+<h2>106. HeadFreeVLN：弥合全景视觉语言导航中的驱动与碰撞鸿沟</h2>
+<ul>
+<li><strong>原题</strong>：HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation</li>
+<li><strong>作者</strong>：Mingyang Bi, Weiye Zhu, Runnan Lu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18017">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18017">PDF</a></li>
+<li><strong>关键词</strong>：视觉语言导航、全景模型、避障、虚拟航向、零旋转运动</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：全景视觉语言模型仿真精度高，但途中障碍使现实部署不可靠，原地旋转底盘会漂移撞墙。提出HeadFreeVLN：沿路线布置程序化障碍、合成历史一致绕行并轻度后训练；部署时用虚拟航向接口循环平移360度全景，解耦策略航向与底盘朝向实现零旋转运动。留出障碍上无碰撞成功率从39.6%升至60.6%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：意外中途障碍使仿真高精度的全景VLN在现实中不可靠，训练数据缺乏绕行样本，原地旋转会带来转向漂移与撞墙。</li>
+<li>方法：程序化布置障碍并合成历史一致绕行做轻度后训练；部署时以虚拟航向接口循环平移全景，解耦策略航向与底盘朝向实现零旋转直线运动。</li>
+<li>结果/结论：留出障碍上无碰撞成功率由39.6%升至60.6%，虚拟航向较本体旋转提升11.0点并大幅减少撞墙步数；四轮转向机器人真实部署由0%升至80%、旋转减少97.0%。</li>
+<li>局限或适用：无需架构改动或从头重训；摘要未说明其他局限。</li>
+</ol>
+<a id="107-2612.18012"></a>
+<h2>107. VGTT：面向6G沉浸式通信的前馈式视觉几何令牌传输</h2>
+<ul>
+<li><strong>原题</strong>：VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication</li>
+<li><strong>作者</strong>：Hai-Long Qin, Jincheng Dai, Sixian Wang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：eess.SP, cs.CV, cs.GR</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18012">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18012">PDF</a></li>
+<li><strong>关键词</strong>：数字孪生、视觉几何令牌、联合信源信道编码、跨视图推理、6G沉浸式通信</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：数字孪生网络需同步三维物理世界与数字对应，现有方法把几何表示与传输分离。提出VGTT：发送端跨视图推理把几何感知语义令牌作统一表示传输，接收端单次前馈即从令牌预测多种三维属性；用通道感知的神经联合信源信道编码组件端到端处理带宽、信道与恢复，取得有利的带宽-时延-保真权衡。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：占用单元范式发送原始三维基元、像素特征范式发送无几何的二维视图，二者分离表示与传输，难以兼顾下游多种三维属性。</li>
+<li>方法：发送端跨视图空间推理产生几何感知语义令牌统一传输，接收端单次前馈预测多种三维属性；以三个通道感知组件经神经联合信源信道编码端到端处理带宽、信道与恢复。</li>
+<li>结果/结论：在带宽与时延约束下取得有利的带宽-时延-保真权衡，同时保持信道鲁棒性与任务通用性，为闭环数字孪生网络提供可扩展基础。</li>
+<li>局限或适用：已被IEEE JSAC接收；摘要未说明其他局限。</li>
+</ol>
+<a id="108-2612.18007"></a>
+<h2>108. σ-Shift：重新思考世界-动作模型中一步动作生成的流初始化</h2>
+<ul>
+<li><strong>原题</strong>：σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models</li>
+<li><strong>作者</strong>：Lin Li, Song Jin, Long Chen et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18007">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18007">PDF</a></li>
+<li><strong>关键词</strong>：世界-动作模型、流匹配、一步生成、终端奇异性、免训练推理</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：基于流的世界-动作模型迭代生成动作延迟高；免训练一步生成在全噪声端点查询动作专家，存在终端奇异性：监督消失且理想映射与源无关。提出σ-Shift免训练框架，把一步预测移到监督不消失、流保持源依赖的内部噪声级；用臂运动外推与等似然夹爪中心构建动作结构先验，两级评估后按噪声感知信任准则择一，可即插即用。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：迭代动作生成延迟高，现有免训练一步生成在全噪声端点查询动作专家，存在监督消失、映射与源无关的终端奇异性。</li>
+<li>方法：把一步预测移到监督不消失、流保持源依赖的内部噪声级；以臂运动外推与等似然夹爪中心构建动作结构先验，两级评估后按噪声感知信任准则选择候选。</li>
+<li>结果/结论：无需额外训练即作为即插即用推理模块，仿真与真实世界操作任务上的广泛实验验证了有效性与效率。</li>
+<li>局限或适用：面向已有冻结动作专家的世界-动作模型；摘要未说明其他局限。</li>
+</ol>
+<a id="109-2612.17998"></a>
+<h2>109. 通过正弦非线性嵌入暴露格点一致的生成痕迹</h2>
+<ul>
+<li><strong>原题</strong>：Exposing Lattice-Consistent Generative Traces via Sine-Based Nonlinear Embedding</li>
+<li><strong>作者</strong>：Shilei Zhao, Wenxuan Liu, Xuemei Jia et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17998">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17998">PDF</a></li>
+<li><strong>关键词</strong>：生成图像取证、上采样痕迹、格点相位、非线性强度嵌入、伪造检测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：逼真图像生成给取证带来挑战，现有检测器线索随内容与后处理变化。作者从表示角度重访上采样痕迹：离散上采样把像素分配到单元内重复位置，其统计依赖晶格相位。提出正弦非线性强度嵌入，把加性残差变为有界、内容门控的响应并保留位置，取结构能量最高补丁分类。八子集平均准确率98.92%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有取证线索随图像内容、生成器架构与后处理而变化，稳定性不足。</li>
+<li>方法：从表示角度利用上采样格点相位统计，设计正弦非线性强度嵌入保留位置并作有界内容门控响应，选结构能量最高补丁用卷积网络分类。</li>
+<li>结果/结论：在GenImage八个生成器子集上平均准确率98.92%、平均精度99.92%，每个子集准确率均超98%；精确三角分析区分了强度域周期与空间上采样因子。</li>
+<li>局限或适用：面向离散上采样相关痕迹；摘要未说明其他局限。</li>
+</ol>
+<a id="110-2612.17984"></a>
+<h2>110. PACE：免训练的证据驱动点击渐进仲裁用于GUI定位</h2>
+<ul>
+<li><strong>原题</strong>：PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding</li>
+<li><strong>作者</strong>：Yi Zou, Shun Zou, Jinming Yao et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17984">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17984">PDF</a></li>
+<li><strong>关键词</strong>：GUI定位、免训练、测试时放大、点击仲裁、视觉令牌预算</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：专业桌面GUI元素小且密集，细节在有限令牌预算下丢失；放大虽提升分辨率却可能排除目标或放大误差。提出PACE免训练框架：先用Canvas Guideposts在完整截图高亮相关区域，再用Winner-Stays Refinement仲裁当前点击与放大视图预测，两基准定位精度提升11.2和3.3点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：可操作元素小且密集、视觉细节在有限令牌预算下丢失；单纯放大可能排除目标、丢弃布局上下文或放大初始定位误差。</li>
+<li>方法：Canvas Guideposts在完整截图高亮指令相关区域，Winner-Stays Refinement比较当前点击与放大视图新预测后决定是否更新。</li>
+<li>结果/结论：在十二个3B至72B通用与GUI专用骨干上，ScreenSpot-Pro与UI-Vision平均提升11.2与3.3点；复杂L3-L5设置再提升4.6点。</li>
+<li>局限或适用：论文被AAAI-27主技术轨接收；摘要未说明其他局限。</li>
+</ol>
+<a id="111-2612.17983"></a>
+<h2>111. C2F-GRPO：面向多样化文生图的由粗到细提示探索与选择性轨迹投影</h2>
+<ul>
+<li><strong>原题</strong>：C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation</li>
+<li><strong>作者</strong>：Ren Ohkubo, Yuto Shibata, Rintaro Yanagi et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17983">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17983">PDF</a></li>
+<li><strong>关键词</strong>：文生图、强化学习后训练、生成多样性、偏好对齐、提示探索</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：RL后训练可提升文生图偏好对齐却使分布集中于少数模式，多样性奖励对少探索模式信号有限。提出C2F-GRPO：用更具体描述替换粗提示短语扩大探索，通过奖励与接受率加权的前向KL投影把轨迹迁移到原提示策略；两个门控仅当原提示奖励超过均值与对应轨迹才保留细粒度轨迹。Pick-a-Pic上多样性与对齐提升。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：RL后训练使生成分布集中于少数视觉模式，基于采样图像的多样性奖励对少探索模式学习信号有限。</li>
+<li>方法：以更具体描述替换粗提示短语扩大探索，用奖励与接受率加权的前向KL投影把轨迹迁移到原提示策略，并用两个奖励门控防止损害偏好对齐。</li>
+<li>结果/结论：在Pick-a-Pic上较预训练SD3.5 Medium同时提升多样性与偏好对齐，在CLIP Vendi、HPSv3、PickScore上均超过DiverseGRPO。</li>
+<li>局限或适用：推理时无需修改提示；摘要未说明其他局限。</li>
+</ol>
+<a id="112-2612.17980"></a>
+<h2>112. 基于子孔径图像域DC-QIM的光场图像重聚焦一致水印</h2>
+<ul>
+<li><strong>原题</strong>：Refocus-Consistent Watermarking for Light-Field Images via DC-QIM Embedding in the Sub-Aperture Image Domain</li>
+<li><strong>作者</strong>：Vishakha Bhandari, Siba Sundar Panda, Khushi Dixit et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17980">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17980">PDF</a></li>
+<li><strong>关键词</strong>：光场图像、水印、重聚焦一致性、量化索引调制、DC系数</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：光场相机可采集后重聚焦，其水印须在不同焦深渲染中可检。提出重聚焦一致水印框架，利用空间块DC系数在平移求和重聚焦下不变：用QIM把二值水印嵌入各子孔径图像亮度DC，按跨视图一致性与DC稳定选块，辅以BCH纠错与密钥置乱。PSNR 40.27dB、SSIM 0.9924，无攻击完美提取。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：水印须在不同焦深的二维渲染中可检测，即使没有原始多视图数据。</li>
+<li>方法：利用DC系数在平移求和重聚焦下不变，用QIM把水印嵌入子孔径图像亮度DC；按跨视图一致性与DC稳定选块，辅以BCH纠错与密钥置乱，并支持可选无损恢复。</li>
+<li>结果/结论：9乘9角度网格、512乘512分辨率数据集上PSNR 40.27dB、SSIM 0.9924，原始与离网格重聚焦均无错提取，JPEG质量70以上、适度缩放与轻度噪声下保持鲁棒。</li>
+<li>局限或适用：依托存储的边信息实现无损恢复；摘要未说明其他局限。</li>
+</ol>
+<a id="113-2612.17971"></a>
+<h2>113. DILUT：用于高效图像复原的差分索引查找表</h2>
+<ul>
+<li><strong>原题</strong>：DILUT: Difference-Indexed Look-Up Tables for Efficient Image Restoration</li>
+<li><strong>作者</strong>：Jongwon Ko, Jinook Lee, Moon Gi Kang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17971">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17971">PDF</a></li>
+<li><strong>关键词</strong>：查找表、图像复原、差分索引、边缘设备、敏感度加权结点删除</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：查找表便于边缘设备快速复原，多维LUT保留交互但存储指数增长，一维LUT存储线性但交互靠层堆叠。提出DILUT：证明二维LUT几乎完全由两输入及其差、和的一维LUT表达，以差为键；DI块求和并用减半加法树补偿推理时间，敏感度加权结点删除把存储减少6.5倍。三类复原任务上更准且存储更小。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多维LUT保留输入交互但存储指数增长，一维LUT虽线性存储却只能靠堆叠层产生交互。</li>
+<li>方法：证明二维LUT可由两输入及其差、和的一维LUT近似，以差为键构造DI块求和；减半加法树补偿推理时间，敏感度加权结点删除压缩存储。</li>
+<li>结果/结论：DILUT-S5存储减少6.5倍，在超分辨率、去噪与JPEG去块上比以往一维LUT方法更准确、存储更小且推理时间相当或更短。</li>
+<li>局限或适用：面向边缘设备上的快速复原；摘要未说明其他局限。</li>
+</ol>
+<a id="114-2612.17964"></a>
+<h2>114. 基于退化对齐特征帧的盲一对多图像复原</h2>
+<ul>
+<li><strong>原题</strong>：Blind One-to-Any Image Restoration via a Degradation-Aligned Feature Frame</li>
+<li><strong>作者</strong>：Jinook Lee, Hong-Goo Kang, Moon Gi Kang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17964">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17964">PDF</a></li>
+<li><strong>关键词</strong>：图像复原、一对多、退化对齐、跳跃连接特征、正交特征帧</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：用户常只想去除部分退化，盲复原缺请求级控制、非盲复原须被告知退化类型。提出退化对齐特征帧：观察到预训练盲网络浅层跳跃特征已线性分离各退化，遂为每类退化固定一个正交块，用投影移除目标，无需文本编码器或分类器；遍历所有退化子集训练，一个网络每次前馈即可执行全部2^K请求。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：盲复原缺请求级控制，非盲复原须外部告知存在哪些退化，均不支持"指定去除部分退化"的一对多设定。</li>
+<li>方法：在预训练盲网络跳跃连接特征中为每类退化固定一个正交块，用投影移除目标；两个损失把退化路由到各自块、干净内容留在帧外，并遍历所有退化子集训练。</li>
+<li>结果/结论：一个网络每次前馈即可执行K类退化的全部2^K种请求（含不存在的退化），在一对多与all-in-one设定均取得优越性能。</li>
+<li>局限或适用：需先检查预训练盲网络；摘要未说明其他局限。</li>
+</ol>
+<a id="115-2612.17945"></a>
+<h2>115. Look Again：基于智能体引导纠正的交互式高斯场景分割</h2>
+<ul>
+<li><strong>原题</strong>：Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction</li>
+<li><strong>作者</strong>：Wentao Sun, Yiping Chen, Jingxiang Li et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17945">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17945">PDF</a></li>
+<li><strong>关键词</strong>：三维高斯分割、交互式分割、视觉智能体、点击注意力、实例与语义分割</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：在三维高斯场景选物体需一致原语集与各图稠密掩码，纠正需多视角检查。提出Look Again：把冻结DINOv3描述子提升到高斯上，经带符号点击注意力的点变换器处理；概率投影到各视图由RGB解码器精修，纠正先更新三维目标再更新掩码；智能体复用网络检查视图并放置精确点击。室内与航拍实例mIoU最高。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：选取三维高斯物体需一致原语集与各注册图稠密掩码，纠正须从多视角检查场景。</li>
+<li>方法：冻结DINOv3描述子提升到高斯上，经带符号点击注意力的点变换器处理；概率投影到各视图由RGB解码器精修，智能体复用网络检查视图、放置精确点击并决定停止。</li>
+<li>结果/结论：室内与航拍基准上三维与二维实例mIoU最高、三个语义基准上三维IoU最高；单次点击初始化下Residence场景平均提升5.07与4.94点，含未观察视图，Desktop增益较小。</li>
+<li>局限或适用：智能体无需真值反馈或重训；摘要未说明其他局限。</li>
+</ol>
+<a id="116-2612.17931"></a>
+<h2>116. HiBranch：面向解剖树建模的分层隐式表示</h2>
+<ul>
+<li><strong>原题</strong>：HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling</li>
+<li><strong>作者</strong>：Ruochong Lin, Ruizhi Liu, Yihao Qiu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17931">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17931">PDF</a></li>
+<li><strong>关键词</strong>：解剖树、隐式神经表示、分支对齐、条件建模、管腔结构</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：解剖树紧凑表示须保留细枝与管腔细节且让结构变量可用于生成控制。提出HiBranch分层隐式表示，以统一分支索引对齐拓扑、曲线与连续表面编码；共享解码器把短分支码扩展为局部隐式场并混合为连续表面，指定或观测分支可为其余结构建模定条件。测试结构上达93.13% DSC与98.98% clDice。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：解剖树紧凑表示既要保留细枝与管腔细节，又要让结构变量可用于生成与控制。</li>
+<li>方法：以统一分支索引对齐拓扑、几何曲线与连续表面编码，共享几何支撑解码器把短分支码扩展为局部隐式场并混合为连续表面；保留指定变量实现属性控制，观测分支与已知截断界面为子树补全提供条件。</li>
+<li>结果/结论：在14数据源6558条记录、1349条测试结构上取得93.13% DSC与98.98% clDice，生成覆盖面广、解剖变化可控，缺失分支恢复优于最近邻检索。</li>
+<li>局限或适用：覆盖七种解剖类型；摘要未说明其他局限。</li>
+</ol>
+<a id="117-2612.17929"></a>
+<h2>117. 基于一步反演的快速跨域图像合成</h2>
+<ul>
+<li><strong>原题</strong>：Fast Cross-Domain Image Composition via One-Step Inversion</li>
+<li><strong>作者</strong>：Sunghyun Kim, Sangbeom Han, Minsik Lee ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17929">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17929">PDF</a></li>
+<li><strong>关键词</strong>：跨域图像合成、一步反演、少步生成器、DINOv2特征、免训练注意注入</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：跨域合成把物体插入异域背景，需适配风格又保持身份；扩散方法迭代反演成本高。提出ASAP一步反演框架：一步反演模型把合成图映射到任务特定初始潜变量，使冻结少步生成器产出协调结果；反演网络以前景掩码与掩码交叉注意融入DINOv2特征。推理用混合采样与免训练背景注意注入，至少8.4倍加速、单张0.98秒。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：扩散式跨域合成依赖迭代反演或多步生成，推理成本高。</li>
+<li>方法：一步反演模型映射合成图到任务特定初始潜变量以驱动冻结少步生成器；引入前景掩码与掩码交叉注意融入DINOv2特征，用不同风格同场景变体构造合成对，配合重建、前景特征损失与高斯矩正则训练。</li>
+<li>结果/结论：推理用混合采样与免训练背景注意注入处理大域差异，达最优或竞争性能，较现有方法至少8.4倍加速、单张0.98秒。</li>
+<li>局限或适用：面向风格差异显著的跨域合成；摘要未说明其他局限。</li>
+</ol>
+<a id="118-2612.17928"></a>
+<h2>118. 免训练的精确预算Haar引导分配与图条件两阶段图像压缩感知</h2>
+<ul>
+<li><strong>原题</strong>：Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing</li>
+<li><strong>作者</strong>：Jin Zhang ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, eess.IV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17928">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17928">PDF</a></li>
+<li><strong>关键词</strong>：压缩感知、免训练分配、Haar活动、图条件、精确预算</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：两阶段自适应分块压缩感知先取统一前缀再跨块分配剩余测量。提出免训练Haar-RD分配器，仅由前缀重建把多尺度活动映射为幂律失真代理并确定性算整数行数，精确保预算并复用嵌套前缀。GCRD用中值归一化块间相似度折减难度，图指数置零即退化为Haar-RD。四基准上较对照最高提升1.559dB。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：需为冻结的全速率神经主网络设计免训练、精确保预算的测量分配器。</li>
+<li>方法：Haar-RD由前缀重建把多尺度活动映射为有界幂律失真代理并确定性算整数行数；GCRD以中值归一化块间相似度折减难度，图指数为零即退化为Haar-RD。</li>
+<li>结果/结论：四个基准上Haar-RD较学习显著性等对照最高提升1.559dB，GCRD在Kodak24选参后再增0.097dB且多主网络、多数据集增益为正；前缀不可辨识性限制通用识别。</li>
+<li>局限或适用：论文被AAAI 2027接收；压力测试表明GCRD为分布依赖扩展，Haar-RD为主方法。</li>
+</ol>
+<a id="119-2612.17922"></a>
+<h2>119. 基于语义-几何提议验证交换的免训练开放词汇稠密建图</h2>
+<ul>
+<li><strong>原题</strong>：Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification</li>
+<li><strong>作者</strong>：Siqi Tan, Jan Quenzel, Benjamin Aaron Snowdon et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17922">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17922">PDF</a></li>
+<li><strong>关键词</strong>：开放词汇建图、语义SLAM、解耦系统、提议-验证、回环检测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：大规模三维语义建图需准确几何与可泛化语义，紧耦合牺牲几何精度、分离又限制信息交换。提出免训练解耦系统SAGE-Map：SLAM给位姿、多视图深度恢复几何、视觉语言特征融合成语义体素图，以提议-验证机制做深度校正与回环几何验证。TartanAir上恢复深度精度，室内外基准质量匹敌近期方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：几何精度与可泛化语义难以由单一模型同时获得，紧耦合牺牲几何与扩展性，分离又限制信息交换。</li>
+<li>方法：解耦SLAM位姿、多视图深度与视觉语言语义体素图，以提议-验证机制交换：语义相似度过滤对应做深度尺度校正，语义排序提议回环重访供几何验证。</li>
+<li>结果/结论：交换机制在TartanAir位姿漂移下恢复深度精度、EuRoC-MH轨迹误差减半；室内外基准语义建图质量匹敌或超越近期方法，并发布公园数据集、部署于嵌入式设备。</li>
+<li>局限或适用：面向大规模稠密开放词汇建图；摘要未说明其他局限。</li>
+</ol>
+<a id="120-2612.17921"></a>
+<h2>120. 胸片报告生成中放射科医生纠正的依赖感知传播</h2>
+<ul>
+<li><strong>原题</strong>：Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation</li>
+<li><strong>作者</strong>：Meilu Zhu, Hang Xu, Wenbo Lin et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17921">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17921">PDF</a></li>
+<li><strong>关键词</strong>：胸片报告生成、纠正传播、依赖感知、视觉语言模型、免训练重推导</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：视觉语言模型起草胸片报告后由医生纠正，但纠正须传到所有依赖部分才有用。提出纠正传播问题与RadRipple基准，含五类纠正及同模板正确与错误版本，逐层追踪并评分。三个模型上建议段在管理改变遗漏后漏更35%至51%，与图像矛盾的纠正也几近被接受。DARE免训练重推导依赖段落，把漏更减半至13%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：纠正需传播到印象、建议及下游文档等所有依赖部分，否则无效。</li>
+<li>方法：构建含五类纠正的RadRipple基准逐层评分；提出免训练、依赖感知的DARE对依赖段落重新推导。</li>
+<li>结果/结论：三个开源模型上建议段漏更35%至51%，与图像矛盾的纠正几乎同样被接受；DARE把漏更减半至13%至25%，并在另外四个模型显著降低；图像验证提升选择性却增加漏更。</li>
+<li>局限或适用：LLM评判需逐层验证，否则会高估比较类纠正传播达四倍；选择性接受仍未解决。</li>
+</ol>
+<a id="121-2612.17905"></a>
+<h2>121. R²EC：以推理为中心的指代表达理解基准与渐进推理智能体</h2>
+<ul>
+<li><strong>原题</strong>：R$^2$EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent</li>
+<li><strong>作者</strong>：Zongjian Wu, Tong Zhang, Shijie Zhang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17905">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17905">PDF</a></li>
+<li><strong>关键词</strong>：指代表达理解、推理基准、可变目标数、GGA、渐进推理智能体</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出以推理为中心的开放世界指代理解基准R²EC，覆盖伪造样本、艺术与体育理解、视觉密集等多样场景，支持无目标、单目标到多目标及单图多图输入；提出统一指标GGA，并设计ProRA智能体以观察、候选生成、验证三阶段把表达拆解为核心语义与子证据，缓解漏检与相似实例混淆。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有REC基准推理场景有限、任务设定受限，通常假设每个表达只对应唯一对象。</li>
+<li>方法：构建多场景、可变目标数、灵活图像输入的基准与统一指标GGA；ProRA经观察—候选生成—验证三阶段级联拆解表达。</li>
+<li>结果/结论：大量实验表明R²EC在复杂推理场景下显著挑战现有模型，为推理中心REC铺路。</li>
+<li>局限或适用：面向开放世界复杂推理场景的REC评测；摘要未说明其他局限。</li>
+</ol>
+<a id="122-2612.17896"></a>
+<h2>122. MCL-VLA：用视觉-语言-动作模型做多选驾驶</h2>
+<ul>
+<li><strong>原题</strong>：MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models</li>
+<li><strong>作者</strong>：Amaia Cardiel, Monika Wysoczańska, Sara Meziane et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17896">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17896">PDF</a></li>
+<li><strong>关键词</strong>：自动驾驶、视觉-语言-动作模型、多选学习、轨迹候选、闭环评测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出MCL-VLA，用多选学习训练驾驶视觉-语言-动作模型：一段可学习查询后缀在同一次前馈中预测多条轨迹，胜者通吃损失把它们变成随场景自适应的锚点，评分查询再选出执行轨迹，每步仅多耗4%时间。无角色监督下假设按速度专门化，可命名检查；在Bench2Drive上取得图像类VLA中最高驾驶分与成功率。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：驾驶VLA多直接回归单条轨迹，备选方案隐式且不可检查；已有方法各有局限。</li>
+<li>方法：以多选学习加可学习查询后缀同步预测多轨迹，胜者通吃损失生成自适应锚点，评分查询选择执行轨迹。</li>
+<li>结果/结论：Bench2Drive上图像类VLA中驾驶分与成功率最高，Fail2Drive泛化最好，并零样本迁移到AlpaSim真实场景。</li>
+<li>局限或适用：代码与权重将发布；摘要未说明其他局限。</li>
+</ol>
+<a id="123-2612.17895"></a>
+<h2>123. 约束隐空间编辑实现人口属性保持的人脸混淆</h2>
+<ul>
+<li><strong>原题</strong>：Demographic-Preserving Face Obfuscation via Constrained Latent Editing</li>
+<li><strong>作者</strong>：Seyyed Mohammad Sadegh Moosavi Khorzooghi, Shirin Nilizadeh ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17895">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17895">PDF</a></li>
+<li><strong>关键词</strong>：人脸混淆、隐空间编辑、人口属性保持、零空间投影、隐私评测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出人口属性保持的人脸混淆框架：把人脸反演到预训练生成器隐空间后，将身份编辑投影到已学线性属性方向的零空间，以保持指定隐分数并评估生成图中属性一致性。在RFW衍生集与BFW上用多种识别器对比，C3降低重复发布可链接性并抵御线性验证器，但两项测试均未建立匿名性。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：已有方法把种族、性别等人口属性当软目标，导致属性漂移，混淆后效用受损。</li>
+<li>方法：将身份编辑投影到线性属性方向零空间以保持属性分数，加入可选的垂直推动并单独报告，多识别器与多基线对比。</li>
+<li>结果/结论：代表性配置在种族、性别与联合保持上迁移接近；C3降低跨照片可链接性并抵御线性验证器，但不等于匿名。</li>
+<li>局限或适用：验证抵抗与人口稳定的子群排序多呈弱或负相关；摘要未说明其他局限。</li>
+</ol>
+<a id="124-2612.17894"></a>
+<h2>124. RigSplat：多传感器驾驶仿真中场景与 rig 的联合精修</h2>
+<ul>
+<li><strong>原题</strong>：RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation</li>
+<li><strong>作者</strong>：Tung Phan-Minh, Yunhao Ba, Hongyu Xu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17894">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17894">PDF</a></li>
+<li><strong>关键词</strong>：高保真传感器仿真、高斯溅射、位姿精修、多传感器、雷达建模</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出RigSplat动态高斯模拟器，在rig层面解决位姿误差：联合精修场景、共享rig运动以及相机与激光雷达的安装外参；在固定相机与激光后学习雷达模型，是首个同时渲染相机、激光与雷达的高斯驾驶模拟器。在三个数据集上取得最优保留相机重建，rig精修集成到SplatAD也能提升PSNR。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：公开驾驶数据集记录位姿的误差会降低重建质量，先前精修只恢复部分损失。</li>
+<li>方法：动态高斯模拟器联合精修场景、共享rig运动与相机/激光安装；固定其余部分后学习雷达模型。</li>
+<li>结果/结论：三数据集相机重建达最优、激光保真有竞争力；下游检测nuScenes分数高2.2至9.3点，雷达F1与NeuRadar相当。</li>
+<li>局限或适用：将发布nuScenes位姿与评测协议；摘要未说明其他局限。</li>
+</ol>
+<a id="125-2612.17893"></a>
+<h2>125. FAU CAAI 参加 FathomNetCLEF 2026：多架构集成与分布感知测试时增强</h2>
+<ul>
+<li><strong>原题</strong>：FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation</li>
+<li><strong>作者</strong>：Dan Zimmerman, Shruti Shukla, George Sklivanitis ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17893">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17893">PDF</a></li>
+<li><strong>关键词</strong>：深海目标检测、正样本-无标签学习、模型集成、测试时增强、分布偏移</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：介绍FathomNetCLEF 2026深海检测参赛方案：外部挖掘增训、FathomNet预训练YOLO作零样本集成成员、按测试集双峰原分辨率多尺度TTA三项有效；对21路预测用Soft-NMS集成，公开榜0.3035、私有榜0.2964，均在102队中列第二，未见公开引导选择过拟合。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：深海图像在正样本-无标签监督下面临显著训练/测试分布偏移与尺寸差异。</li>
+<li>方法：外部FathomNet增训、零样本预训练YOLO集成、按原生双峰分辨率多尺度TTA，Soft-NMS融合21路预测。</li>
+<li>结果/结论：公开榜0.3035、私有榜0.2964，双榜第二；独立F1与集成贡献Spearman ρ=-0.74，按单指标剪枝会误导。</li>
+<li>局限或适用：代理F1不稳定，该反相关仅作假设；并记录了多项负结果与截止后变体。</li>
+</ol>
+<a id="126-2612.17889"></a>
+<h2>126. EdiTok：在 token 空间中学习编辑三维场景</h2>
+<ul>
+<li><strong>原题</strong>：EdiTok: Learning to Edit 3D Scenes in Token Space</li>
+<li><strong>作者</strong>：Maria Parelli, Mohammad Asim, Michael Niemeyer et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17889">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17889">PDF</a></li>
+<li><strong>关键词</strong>：三维场景编辑、token表示、扩散Transformer、单视图条件、多轮编辑</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出EdiTok，超越逐实例优化与二维帧级编辑，学习更新紧凑的token场景表示：训练扩散Transformer在单个编辑视图条件下对源场景token做生成式变换，并从真实全景构建含1万配对样本的数据集。模型能学习多样更新并泛化到未见编辑类型，在保真度与一致性上优于以往三维编辑方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：从新观测或编辑后的视图灵活更新三维表示仍是开放挑战。</li>
+<li>方法：以扩散Transformer学习视图条件的token生成式变换，用真实全景构建万级配对编辑数据训练。</li>
+<li>结果/结论：编辑保真度与一致性优于以往方法，紧凑形式支持多轮编辑、演化环境建模与布局转真实场景。</li>
+<li>局限或适用：适用于多轮编辑与真实环境更新等应用；摘要未说明其他局限。</li>
+</ol>
+<a id="127-2612.17885"></a>
+<h2>127. DashWorld：在仪表盘上评测视觉世界模型</h2>
+<ul>
+<li><strong>原题</strong>：DashWorld: Benchmarking Visual World Modeling on Dashboards</li>
+<li><strong>作者</strong>：Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17885">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17885">PDF</a></li>
+<li><strong>关键词</strong>：视觉世界模型、交互仪表盘、视觉-语言模型、图像编辑、交互结果预测</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出DashWorld基准，考察模型能否在执行前预测过滤、选择、导航等交互的视觉后果，充当仪表盘的可靠世界模型：涵盖六类、12种语言的188个真实仪表盘，含五项互补任务，要求选择、生成或描述交互结果或背后的动作。对开源与闭源VLM及IIE模型的实验表明，识别交互结果远易于预测结果。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：协作中AI需预测交互的视觉后果而非仅理解当前画面，但VLM与IIE能否充当世界模型尚待探索。</li>
+<li>方法：构建含188个仪表盘、五项任务的基准，覆盖结果选择、生成、描述与动作反推。</li>
+<li>结果/结论：各VLM与IIE模型识别交互结果远易于预测，确立该基准推动交互仪表盘理解与视觉世界建模。</li>
+<li>局限或适用：聚焦仪表盘交互的世界建模；摘要未说明其他局限。</li>
+</ol>
+<a id="128-2612.17882"></a>
+<h2>128. 面向多标签眼底分类的人口引导表示学习与诊断一致性</h2>
+<ul>
+<li><strong>原题</strong>：Demographic-Guided Representation Learning with Diagnostic Consistency for Multi-Label Fundus Classification</li>
+<li><strong>作者</strong>：Qingshan Hou, Fan Wu, Min Xue et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17882">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17882">PDF</a></li>
+<li><strong>关键词</strong>：眼底图像、多标签分类、对比学习、人口属性监督、诊断一致性</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出C²Net对比学习网络用于眼底多标签分类：多任务联合优化疾病、性别与年龄，注入人口监督；多标签对比按重叠加权正样本对，标签特定focal损失缓解不平衡；诊断一致性抑制空预测与正常异常并出。ODIR-5K与MuReD上macro-F1达0.710、0.792，超最强基线2.2、6.2个百分点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：眼底多标签识别受标签不平衡、疾病标签部分重叠与预测不一致困扰。</li>
+<li>方法：联合疾病/性别/年龄多任务，标签感知对比与focal损失，以及默认分类加冲突抑制的诊断一致性机制。</li>
+<li>结果/结论：ODIR-5K与MuReD上macro-F1为0.710、0.792，超最强基线2.2、6.2点；消融验证各组件贡献。</li>
+<li>局限或适用：面向多标签眼底分类；摘要未说明其他局限。</li>
+</ol>
+<a id="129-2612.17881"></a>
+<h2>129. 从预训练任务到临床评分：自监督表示迁移用于Fazekas评分预测</h2>
+<ul>
+<li><strong>原题</strong>：From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction</li>
+<li><strong>作者</strong>：Tasneem Nasser, Roberto Souza, Naser El-Sheimy ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17881">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17881">PDF</a></li>
+<li><strong>关键词</strong>：自监督学习、Fazekas评分、脑龄预测、图像修复、多任务预训练</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究自监督预训练对Fazekas评分预测的作用：用多尺度编码器特征聚合使SwinUNETR适配图像级预测，比较体素级脑龄预测、图像修复及其多任务与从零训练。在九种训练集规模上，多任务在平衡准确率、macro-F1与二次加权kappa上平均提升8.30、10.54个百分点与0.182。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：自监督学习可降低对标注医学影像的依赖，但不同预训练任务对临床评分迁移的效果尚待厘清。</li>
+<li>方法：改造SwinUNETR做图像级预测，对比脑龄预测、图像修复与二者多任务预训练，九种规模各五次独立运行。</li>
+<li>结果/结论：多任务预训练一致优于从零训练及单任务，尤其在标注数据有限时收益更明显。</li>
+<li>局限或适用：面向Fazekas评分预测；代码已在GitHub公开，摘要未说明其他局限。</li>
+</ol>
+<a id="130-2612.17877"></a>
+<h2>130. ViewFly：面向零样本空中视觉语言导航的语义视点目标规划</h2>
+<ul>
+<li><strong>原题</strong>：ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation</li>
+<li><strong>作者</strong>：Luxia Ai, Haopeng Chen, Wenbing Tao ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17877">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17877">PDF</a></li>
+<li><strong>关键词</strong>：空中视觉语言导航、语义视点目标、零样本、关系推理、视点生命周期</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出以语义视点目标为核心的零样本空中视觉语言导航框架：视点目标含观察位置、终止偏航、观察距离与语言关系；目标可见时采样关系条件视点并按几何打分，不可见时生成搜索视点。视点生命周期仅在事件时调用VLM，每回合约六次；轻量规划器仅用特权仿真代价训练，无需语言数据或专家轨迹，三基准成功率最佳。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：到达目标不等于观察到目标，无人机可能停得太近或背对，且忽略“杆子左前方”等关系。</li>
+<li>方法：把规划目标设为视点而非物体位置，采样并按几何评分视点，事件触发VLM，轻量规划器单前馈飞行并对齐偏航。</li>
+<li>结果/结论：在自建关系中心基准、UAV-ON与AerialVLN-S上均取得最佳成功率。</li>
+<li>局限或适用：规划器依赖特权仿真代价训练；摘要未说明其他局限。</li>
+</ol>
+<a id="131-2612.17876"></a>
+<h2>131. COLORS：整合正交LoRA子空间的持续学习</h2>
+<ul>
+<li><strong>原题</strong>：COLORS: Continual Learning with Consolidated Orthogonal LoRA Subspaces</li>
+<li><strong>作者</strong>：Debabrata Mandal, Zhihan Peng, Praneeth Chakravarthula ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17876">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17876">PDF</a></li>
+<li><strong>关键词</strong>：持续学习、LoRA、正交残差学习、知识整合、参数高效微调</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出COLORS持续学习框架，让基础模型学习扩展任务集同时整合共享技能，参数增长极小且不遗忘旧任务：不假设任务顺序，可证明精确保持已学任务；在可廉价验证的非相干条件下，新任务可学到接近先知质量。方法结合正交残差学习与仅追加整合，分离共享方向与任务残差，存储比独立适配器少3.5倍。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：LoRA便于单任务适配，却缺乏跨任务组织与整合知识的机制；已有方法致任务漂移或参数膨胀。</li>
+<li>方法：正交残差学习分离可复用共享方向与任务残差，配合仅追加整合，不改已学适配器。</li>
+<li>结果/结论：在含图像复原的图像到图像任务集上持续适配多种基础骨干，重建质量常优于当前最优持续学习方法。</li>
+<li>局限或适用：依赖任务间非相干条件以保证近先知质量；摘要未说明其他局限。</li>
+</ol>
+<a id="132-2612.17867"></a>
+<h2>132. 临床提示引导的区域自适应低质眼底图像增强与不确定性感知融合</h2>
+<ul>
+<li><strong>原题</strong>：Clinical Prompt-Guided Region-Adaptive Low-quality Fundus Image Enhancement with Uncertainty-Aware Fusion</li>
+<li><strong>作者</strong>：Qingshan Hou, Yangyang Liu, Fan Wu et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17867">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17867">PDF</a></li>
+<li><strong>关键词</strong>：眼底图像增强、临床提示、区域自适应、不确定性感知、糖尿病视网膜病变分级</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出CLARE统一框架，用描述视网膜结构、病理病灶与图像退化的三重提示建模互补临床先验：临床提示适配器使预训练视觉语言编码器学到判别性提示表示，经跨模态注意力与空间调制生成区域特异增强图；再用一致性正则与不确定性感知困难区域监督融合。两个公开基准上增强质量与下游糖网分级均达最优。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：已有方法对整图统一增强，忽略视网膜结构、病灶与退化背景区域各自的恢复需求。</li>
+<li>方法：三重临床提示加CPA适配视觉语言编码器，跨模态注意力与空间调制生成增强图，一致性正则与不确定性监督融合。</li>
+<li>结果/结论：两个公开眼底基准上增强质量与下游糖尿病视网膜病变分级均达当前最优。</li>
+<li>局限或适用：聚焦临床忠实的眼底增强；摘要未说明其他局限。</li>
+</ol>
+<a id="133-2612.17862"></a>
+<h2>133. 比特量化从何处破坏视觉语言模型的安全性？</h2>
+<ul>
+<li><strong>原题</strong>：Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?</li>
+<li><strong>作者</strong>：Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17862">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17862">PDF</a></li>
+<li><strong>关键词</strong>：4比特量化、视觉语言模型安全、语言骨干、激活修补、排版攻击</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究4比特量化对VLM安全的影响：四个VLM、两个基准上，FP4、NF4、AWQ、GPTQ使不安全回复率最高升4.8个百分点，净变化掩盖剧烈判定翻转，安全损失主要定位于语言骨干；文本位置的16比特点激活修补修复超60%安全转不安全翻转，排版攻击更易翻转为不安全。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：VLM常以4比特权重部署，安全性却多在16比特模型上评估，量化对安全的影响不明。</li>
+<li>方法：跨四个VLM与两个基准测多种训练后量化，做组件级实验、激活修补与输入类型对比，并试残余旋转与LoRA修复。</li>
+<li>结果/结论：量化主要削弱语言骨干安全机制，排版攻击更脆弱；无安全标签的修复可把FP4不安全率降回16比特水平。</li>
+<li>局限或适用：修复后通用多模态能力得以保持；摘要未说明其他局限。</li>
+</ol>
+<a id="134-2612.17844"></a>
+<h2>134. ET⁵：用于线性化视觉Transformer测试时训练的高效初始化</h2>
+<ul>
+<li><strong>原题</strong>：ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training</li>
+<li><strong>作者</strong>：Guangfu Guo, Xiaoqian Lu, Linsey Pang et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.LG</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17844">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17844">PDF</a></li>
+<li><strong>关键词</strong>：测试时训练、视觉Transformer线性化、SwiGLU、高效初始化、LoRA</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出ET⁵：让TTT层更新后输出匹配预训练softmax注意力以高效初始化；对内层更新求导，在缓存教师激活上逐层独立拟合，无需端到端微调。转换后DeiT在ImageNet上距教师不到一个百分点；在Stable Diffusion 3上以2.3个H100 GPU小时恢复教师DPG-Bench分数。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：TTT随机初始化线性化ViT时需大量微调；SwiGLU内层模型的某些初始化会限制其对每个输入序列的自适应。</li>
+<li>方法：以教师输出为监督，对内层展开导数做闭式优化，逐层独立解析拟合，无需端到端训练。</li>
+<li>结果/结论：图像分类与生成任务上以更少训练成本匹配或超过教师与先前线性化方法。</li>
+<li>局限或适用：依赖预训练教师；摘要未说明其他局限。</li>
+</ol>
+<a id="135-2612.17838"></a>
+<h2>135. 通过分层曝光组合成与特征自适应实现鲁棒多曝光HDR重建</h2>
+<ul>
+<li><strong>原题</strong>：Robust Multi-Exposure HDR Reconstruction via Hierarchical Bracket Synthesis and Feature Adaptation</li>
+<li><strong>作者</strong>：Xiyuan Yuan, Wanjie Sun ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17838">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17838">PDF</a></li>
+<li><strong>关键词</strong>：多曝光HDR、分层支架合成、特征自适应、无配准融合、亮度先验</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出HBS分层支架合成与HFANet分层特征自适应网络：HBS在包围、帧与空间三层级建模采集变化并保持条件依赖，生成多样连贯的曝光堆栈；HFANet以亮度先验、帧相对表示与包围共享上下文引导自适应，无需相机元数据。多基准上HBS持续提升重建方法，HFANet以较低开销取得更优性能。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有方法多在受限条件下采集或构造配对数据，包围组形成的变化性有限。</li>
+<li>方法：HBS在包围、帧与空间层级建模采集变化；HFANet用亮度先验、帧相对与包围共享表示引导特征自适应，配无配准融合骨干。</li>
+<li>结果/结论：多个HDR基准上HBS一致改进代表性重建方法，HFANet以较低参数与算力开销取得优越性能。</li>
+<li>局限或适用：无需显式相机元数据；摘要未说明其他局限。</li>
+</ol>
+<a id="136-2612.17836"></a>
+<h2>136. FQD-R1：通过歧义感知记忆与显著性 grounded 推理做细粒度质量决策</h2>
+<ul>
+<li><strong>原题</strong>：FQD-R1: Fine-Grained Quality Decision via Ambiguity-Aware Memory and Saliency-Grounded Reasoning</li>
+<li><strong>作者</strong>：Tian Qiu, Baoliang Chen, Jiaye Chen et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17836">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17836">PDF</a></li>
+<li><strong>关键词</strong>：无参考图像质量评估、强化学习、细粒度排序、显著性、近边界样本</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出FQD-R1细粒度质量决策框架，在统一强化学习范式下兼顾两点：用针对性机制提升决策边界附近困难样本覆盖；把局部感知证据作显式优化目标，促使模型聚焦显著区域、把质量判断扎根可追溯空间证据。多种失真场景上细粒度排序显著提升，尤其近边界情形，并能泛化到未见失真类型与数据集。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：大视觉语言模型用于无参考质量评估时，难样本覆盖不足、局部分辨率有限，近边界样本监督稀疏。</li>
+<li>方法：统一强化学习范式下以针对性机制覆盖困难近边界样本，并以显著性感知监督把质量判断锚定局部证据。</li>
+<li>结果/结论：细粒度排序显著提升，近边界情形改善尤其明显，且能泛化到未见失真类型与数据集。</li>
+<li>局限或适用：面向失真场景下的细粒度质量排序；摘要未说明其他局限。</li>
+</ol>
+<a id="137-2612.17833"></a>
+<h2>137. 低数据场景下配对X光影像与分割掩码的双流文本引导生成</h2>
+<ul>
+<li><strong>原题</strong>：Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings</li>
+<li><strong>作者</strong>：Xingyue Fu, Euijoon Ahn, Michael Fulham et al. ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17833">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17833">PDF</a></li>
+<li><strong>关键词</strong>：多模态生成、文本引导、配对生成、视觉语言分割、低数据</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出mmVAR多模态视觉自回归框架，在文本提示下从有限数据生成对齐的X光影像与掩码对：双向双流交叉注意力让影像流与掩码流在由粗到细解码中交换信息；先做领域自适应持续预训练，再用少量三元组做任务自适应配对微调。在胸片感染与牙科异常分割上，生成保真度、图文对齐与下游效用均优于先进基线。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视觉语言分割需要昂贵像素标注的图文掩码三元组，而现有生成模型难直接构建此类对齐监督。</li>
+<li>方法：以BDCA双向双流交叉注意力实现影像与掩码联合生成，配合DACP领域预训练与TAFT任务微调两阶段训练。</li>
+<li>结果/结论：在MIMIC-CXR与QaTa-COV19、Tufts牙科数据上，生成保真度、对齐与下游分割效用均优于先进基线。</li>
+<li>局限或适用：面向低标注场景的配对生成与分割；摘要未说明其他局限。</li>
+</ol>
+<a id="138-2612.17828"></a>
+<h2>138. 让VGGT可用于无位姿稀疏视图三维高斯溅射</h2>
+<ul>
+<li><strong>原题</strong>：Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting</li>
+<li><strong>作者</strong>：Mahmoud Chick Zaouali, Todd Charter, Homayoun Najjaran ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17828">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17828">PDF</a></li>
+<li><strong>关键词</strong>：稀疏视图、无位姿新视图合成、VGGT、3DGS、尺度自适应</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出流程让VGGT可用于无位姿稀疏视图三维高斯溅射：识别3DGS光栅化器固定近平面裁剪与非度量预测不兼容的尺度不变性缺陷，提出尺度自适应近平面恢复等变性；再用GGPT配RoMa-v2匹配处理残留多视图不一致并重新校准。在T&amp;T、MVImgNet与LLFF的3、6、12视图下对比渲染质量与位姿精度。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：SfM在对应点有限时脆弱，3DGS对初始化敏感；直接用VGGT在稀疏视图下渲染质量明显下降。</li>
+<li>方法：尺度自适应近平面解决尺度不变性缺陷；用GGPT与RoMa-v2匹配并重校准以缓解多视图不一致。</li>
+<li>结果/结论：在三个数据集不同视图数下与以往无位姿稀疏视图基线对比渲染与位姿精度。</li>
+<li>局限或适用：需配合GGPT等后处理；摘要未说明其他局限。</li>
+</ol>
+<a id="139-2612.17794"></a>
+<h2>139. RivetAR：面向移动增强现实的连续动态锚定</h2>
+<ul>
+<li><strong>原题</strong>：RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality</li>
+<li><strong>作者</strong>：Zhanhong Huang, Yiqin Zhao, Tian Guo ｜ <strong>投稿</strong>：2026-12-11 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17794">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17794">PDF</a></li>
+<li><strong>关键词</strong>：移动增强现实、动态锚定、无先验目标跟踪、端边协同、位姿延迟</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出RivetAR端边系统，通过无先验目标跟踪实现连续动态锚定：客户端复用早前深度重建的三维点估位姿，边缘端更新参考几何并校正，并以裁剪与任务协调降本降延迟。30段仿真中相比用CAD先验的FoundationPose，位姿延迟降85.4%、平移RMSE降61.0%，录制序列也显示虚拟内容保持对齐。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：逐帧生成深度超出移动端算力，等待卸载推理又延迟位姿更新，难以持续跟踪运动物体。</li>
+<li>方法：端边协同，客户端复用历史三维点估位姿、边缘更新参考几何并校正，辅以裁剪与任务协调降本降延迟。</li>
+<li>结果/结论：定性上保持虚拟内容对齐；仿真中位姿延迟降85.4%、平移RMSE降61.0%。</li>
+<li>局限或适用：结果为两段录制序列与30段合成仿真；摘要未说明其他局限。</li>
+</ol>
+<a id="140-2612.17785"></a>
+<h2>140. READ：视觉语言模型中基于证据的记忆缓解</h2>
+<ul>
+<li><strong>原题</strong>：READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models</li>
+<li><strong>作者</strong>：Zequn Chen, Jingfen Zhang, Siyuan Huang et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17785">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17785">PDF</a></li>
+<li><strong>关键词</strong>：视觉语言模型、LoRA、记忆化缓解、反事实图像、风险路由</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出READ证据框架缓解VLM微调记忆化：适配阶段把缩放SFT适配器与改字段值及标签的反事实图像结合，削弱模板与固定值关联；推理阶段用风险路由器按需取证，据一致性接受或纠正。MIDV与DocXPand未见模板宏准确率达0.802、0.923，记忆化仅1.28%、0.52%，帕累托优于四种遗忘基线。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：LoRA微调会强化记忆关联，弱视觉证据下模型调取训练值而非读取当前证据，甚至泄露他人隐私。</li>
+<li>方法：适配阶段用缩放SFT适配器加字段值反事实图像，推理阶段用风险路由器按需取证并据一致性接受、纠正或弃答。</li>
+<li>结果/结论：MIDV与DocXPand未见模板宏准确率0.802、0.923且记忆化低；八组对比帕累托优于四种基线。</li>
+<li>局限或适用：收益跨四种4B骨干及0.8B至9B规模；摘要未说明其他局限。</li>
+</ol>
+<a id="141-2612.17775"></a>
+<h2>141. 先定位后定向：三维场景情境位姿检索的分解监督</h2>
+<ul>
+<li><strong>原题</strong>：Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes</li>
+<li><strong>作者</strong>：Cheoloh Park, Jongmin Lee ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.AI</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17775">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17775">PDF</a></li>
+<li><strong>关键词</strong>：情境推理、位姿检索、分解监督、圆谐波场、三维场景</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出VantagePoint独立情境位姿检索方法，在有界格点上为候选位置打分并给出朝向密度：把位姿分布分解为位置边缘与朝向条件，前者全场景监督、后者仅在标注站位附近监督；圆谐波兼容场表示多峰朝向，边缘解码先检索位置再分配朝向重排。同一冻结表示下SQA3D紧联合准确率由7.8升至15.7，参数少9倍。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：自我中心描述依赖所描述主体的位置与朝向，而已有系统把情境估计当问答副产物、只监督单一姿态，忽略依赖。</li>
+<li>方法：将位姿分布分解为位置边缘与朝向条件分别监督，用圆谐波兼容场表示多峰朝向，先检索位置再分配朝向重排。</li>
+<li>结果/结论：SQA3D紧联合准确率从7.8升至15.7、参数少9倍；15度朝向准确率高10.2点，并迁移到MSQA-ScanNet。</li>
+<li>局限或适用：以位置与朝向同时正确为联合准确率标准；摘要未说明其他局限。</li>
+</ol>
+<a id="142-2612.17766"></a>
+<h2>142. 重思在线强化学习中的探索：基于扩散的机器人策略</h2>
+<ul>
+<li><strong>原题</strong>：Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</li>
+<li><strong>作者</strong>：Zeeshan Khan, Javier Alejandro Lopetegui Gonzalez, Paul Pacaud et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17766">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17766">PDF</a></li>
+<li><strong>关键词</strong>：在线强化学习、扩散策略、探索、GRPO、机器人操作</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出PACE-GRPO，基于GRPO沿三维度结构化探索以在线微调扩散机器人策略：输出空间扰动在保持去噪确定性下向最终动作注入噪声；时间相干扰动对动作块施加同一偏移并延续到后续块；窗口化探索把扰动限制在回合内短区间。在三个仿真基准及真机夹持器与灵巧手上均优于先进方法。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：在线强化学习后训练扩散策略时，探索跨去噪步、动作块与回合的高维空间，有用行为变异难发现。</li>
+<li>方法：PACE-GRPO沿输出空间、时间相干与窗口化三维度注入持续动作扰动，结构化探索。</li>
+<li>结果/结论：三个仿真基准与真机任务上优于先进方法，消融显示各组件均有贡献，相对模仿学习基线增益更大。</li>
+<li>局限或适用：覆盖夹持器与灵巧手两类本体；摘要未说明其他局限。</li>
+</ol>
+<a id="143-2612.17745"></a>
+<h2>143. LAXE：跨本体学习统一隐动作空间</h2>
+<ul>
+<li><strong>原题</strong>：LAXE: Learning a Unified Latent Action Space across Embodiments</li>
+<li><strong>作者</strong>：Xinxuan Lu, Zhe Wang, Shanlin Sun et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.RO, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17745">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17745">PDF</a></li>
+<li><strong>关键词</strong>：跨本体、隐动作空间、世界动作模型、机器人学习、迁移</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出LAXE，为不同动作空间的机器人与无动作的人类视频学习跨本体隐动作空间：训练隐动作编码器，改造世界动作模型作解码器，把任意本体视频帧压成隐量再还原为视频与本体动作。隐量比以往模型更能表征动作，可跨视角与本体迁移，从家庭手视频迁移到机器人；隐策略在RoboLab-120超开源先进水平。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：不同机器人动作空间各异、人类视频无动作标签，以往方法需为每台机器人单设动作头或解码器。</li>
+<li>方法：训练隐动作编码器压缩任意本体视频帧，改造世界动作模型把隐量解码为视频与本体动作。</li>
+<li>结果/结论：隐表征更优且可跨视角与本体迁移；隐策略在RoboLab-120超开源先进水平，共享隐头优于逐本体动作头。</li>
+<li>局限或适用：给出先学隐空间再训练隐策略的通用流程；摘要未说明其他局限。</li>
+</ol>
+<a id="144-2612.17744"></a>
+<h2>144. EmbroiderAnything：从野外图像生成机器可用的刺绣图案</h2>
+<ul>
+<li><strong>原题</strong>：EmbroiderAnything: Machine-Ready Embroidery Patterns from Images in the Wild</li>
+<li><strong>作者</strong>：Rafael Bischof, Liu Zhenyuan, Nicola Spirig et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.GR</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17744">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17744">PDF</a></li>
+<li><strong>关键词</strong>：刺绣数字化、DINOv3、结构张量、分水岭分割、针迹方向</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出EmbroiderAnything，结合稠密DINOv3与颜色特征自动生成刺绣图案：因针迹与边界不应跨越显著边缘，计算DINOv3特征结构张量，其幅值形成沿边缘有脊的地形，等高线定针迹方向，分水岭定分割。用单一参数对UHRSD的988张测试图全部生成完整图案，并在家用刺绣机上验证。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：把图像转成刺绣机所需针迹文件仍依赖手工绘制针迹方向与按颜色分割区域。</li>
+<li>方法：以DINOv3特征结构张量构造地形，等高线定针迹方向、分水岭种子定分割，单一参数配置自动生成。</li>
+<li>结果/结论：988张测试图全部生成完整图案；相比标准基线LPIPS升高31%至54%，并实物制作七件多样图案。</li>
+<li>局限或适用：以DINOv3特征为基础；摘要未说明其他局限。</li>
+</ol>
+<a id="145-2612.17735"></a>
+<h2>145. 左并非右：训练翻转决定侧别线索，测试时翻转必须与之匹配</h2>
+<ul>
+<li><strong>原题</strong>：Left Is Not Right: Training Flips Decide the Side Cue, and Test-Time Flips Must Match It</li>
+<li><strong>作者</strong>：Yufeng Wang, Yimeng He, Yifan Gao et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17735">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17735">PDF</a></li>
+<li><strong>关键词</strong>：左右分割、镜像对称、翻转增强、测试时增强、Mirror Probe</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究左右配对结构分割中如何打破镜像对称：保留标签训练得到关注邻近解剖的上下文学习器，翻转标签则得到关注侧别方位的位置学习器，二者仅在匹配设置下成功、错配时失败。提出无标签 Mirror Probe，一次镜像前向判别学习器类型，并在全部 32 种配置中选对测试时增强。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：标准流程盲目施加训练与测试翻转，却不了解网络如何区分左右，导致侧别错判。</li>
+<li>方法：对比保留标签与翻转标签两类训练策略，并用一次镜像前向的无标签 Mirror Probe 判别学习器类型以匹配测试时增强。</li>
+<li>结果/结论：邻近结构有差异时上下文学习器侧别正确率 95-99%，保留侧别方位时位置学习器约 99%，错配下匹配错误可致单侧 Dice 下降达 0.83。</li>
+<li>局限或适用：面向 CT、MRI、CBCT 等左右对称解剖的配对分割；摘要未说明其他局限。</li>
+</ol>
+<a id="146-2612.17715"></a>
+<h2>146. AnnoAnything3D：在三维中自动标注任意对象、任意位置</h2>
+<ul>
+<li><strong>原题</strong>：AnnoAnything3D: Automatically Annotate Anything, Anywhere in 3D</li>
+<li><strong>作者</strong>：Lei Wan, Yijie Zhang, Zeyun Zhong et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17715">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17715">PDF</a></li>
+<li><strong>关键词</strong>：自动三维标注、视觉语言模型、几何恢复、轨迹优化、朝向先验</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 AnnoAnything3D 从二维基础模型自动生成三维标注：用 VLM 验证器筛选低置信候选，密度聚类去背景、邻帧补点并平滑轨迹，视觉 yaw 作朝向先验。无需三维标注即在 ScanNet 达 51.0 mAP@0.25，较 Zoo3D 高 14.7 点，Waymo 等数据集也优于基线。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：三维检测器依赖人工三维框难扩展，二维基础模型的语义错误、几何噪声与朝向不明会传入标注。</li>
+<li>方法：选择性 VLM 验证器筛选候选，密度聚类去背景、邻帧补点、轨迹融合平滑，视觉 yaw 先验拟合框朝向。</li>
+<li>结果/结论：零标注下 ScanNet 达 51.0 mAP@0.25、较 Zoo3D 高 14.7 点；Waymo 与 UAV 车辆 3D AP 约翻倍，nuScenes 超 AutoExpert 3.7 3D mAP。</li>
+<li>局限或适用：覆盖驾驶、室内与空中场景；冻结模型与设置下评估，摘要未说明其他局限。</li>
+</ol>
+<a id="147-2612.17710"></a>
+<h2>147. StemCue：面向影视后期的分轨时间线可控视频配音生成</h2>
+<ul>
+<li><strong>原题</strong>：StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production</li>
+<li><strong>作者</strong>：Jiu Feng, Eric Hoehn, Nikola Medic et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.SD, cs.CV, cs.MM</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17710">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17710">PDF</a></li>
+<li><strong>关键词</strong>：视频配音、分轨生成、帧级时间线、时序控制、影视后期</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 StemCue 面向影视后期的分轨视频配音生成：每个分轨按剪辑师绘制的三态帧级时间线（激活、静音、未指定）单独输出，编码时间线增强共享同步特征，并用无时间线预测反向引导控制。在专业影视分轨数据上训练，时序遵循度与保真度优于分轨微调基线，求和混音也更接近真实分布。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：音效剪辑按分轨构建，何时发声是编辑决策；现有视频配音模型只渲染单一成品轨，缺乏对每轨时序的显式控制。</li>
+<li>方法：以三态帧级时间线逐轨生成，将时间线编码后增强共享同步特征，并用无时间线预测引导以加强时序控制。</li>
+<li>结果/结论：时序与保真度优于分轨微调基线，即使基线接收精确时间戳文本；扰动下仍稳健，用户研究更偏好其分轨。</li>
+<li>局限或适用：依赖专业混音影视分轨数据与剪辑师绘制时间线；摘要未说明其他局限。</li>
+</ol>
+<a id="148-2612.17699"></a>
+<h2>148. Video-GRASP：学习组合证据以理解细粒度人类活动</h2>
+<ul>
+<li><strong>原题</strong>：Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding</li>
+<li><strong>作者</strong>：Arjun Somayazulu, Kristen Grauman ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17699">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17699">PDF</a></li>
+<li><strong>关键词</strong>：组合证据、工具增强推理、强化学习、人类活动理解、视觉语言模型</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：将细粒度人类活动理解建模为组合式证据获取：不仅决定用哪些感知工具，还要决定检查哪个人、手、关节及时间窗。提出工具增强推理模型 Video-GRASP，用新的强化学习奖励同时衡量相对无工具作答的提升与答案对证据的敏感度，在身体运动、重复计数与手物交互基准上优于强基线。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：视觉语言模型擅长事件级视频理解，但身体运动与人物交互的关键证据在采样帧中并不显式。</li>
+<li>方法：把任务表述为组合式证据获取，设计同时度量作答提升幅度与证据敏感度的强化学习奖励来学习工具调用。</li>
+<li>结果/结论：在身体运动、重复计数与手物交互多个基准上超过强接地推理与工具增强基线，形成统一理解方法。</li>
+<li>局限或适用：聚焦需要细粒度证据的复杂活动理解；摘要未说明其他局限。</li>
+</ol>
+<a id="149-2612.17691"></a>
+<h2>149. HArMo：第一人称视角下关键点引导的手部关节运动预测</h2>
+<ul>
+<li><strong>原题</strong>：HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views</li>
+<li><strong>作者</strong>：Ahmad Yehia, Kun Qian, Abduallah Mohamed et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17691">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17691">PDF</a></li>
+<li><strong>关键词</strong>：手部运动预测、第一人称、关键点引导、流匹配、混合现实</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 HArMo 从单帧第一视角图像与文字预测 5 秒双手 MANO 运动：训练 VLM 步骤写入器并冻结，用保留全部末层 token 的 Full-Token Memory 训练关键点头与流匹配解码器。构建 417288 个双手操作窗口，四项域内指标领先并零样本泛化到 HOT3D。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：现有 VLM 预测把目标位置与场景几何隐含在特征中，端到端训练又让运动梯度扰动预训练模型。</li>
+<li>方法：Step Tuning 训练步骤写入器并冻结，Goal-Motion Training 用全 token 记忆训练关键点头与流匹配解码器，引导双手朝图像落地目标运动。</li>
+<li>结果/结论：最佳八次 MPJPE 达 62.56 mm，较 15.4B 参数 Being-H0 与 EMPIRE 分别低 23% 与 28%，零样本在 HOT3D、HoloAssist 也显著更优。</li>
+<li>局限或适用：面向第一人称双手操作辅助；消融显示冻结写入器最关键，摘要未说明其他局限。</li>
+</ol>
+<a id="150-2612.17681"></a>
+<h2>150. GHOST：非同步时空几何人体重建</h2>
+<ul>
+<li><strong>原题</strong>：GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction</li>
+<li><strong>作者</strong>：Tommaso Nanni, Sunghwan Hong, Marc Pollefeys ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17681">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17681">PDF</a></li>
+<li><strong>关键词</strong>：多视角人体重建、非同步视频、测地中值、时间偏移恢复、三维人体姿态</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 GHOST 从非同步视频做多视角人体重建：每视角独立估计人体，事后用跨视角姿态的测地距离恢复时间偏移，再用测地中值融合，并单独估计场景几何置入共享度量世界。组件均为冻结模型或确定性步骤，无需特定训练或逐场景优化，在 RICH 上将 PA-MPJPE 从 35.0 降至 25.4 mm。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：几乎所有多视角人体重建都假设输入视频已同步，而随意拍摄的多视角场景并不满足该前提。</li>
+<li>方法：逐视角独立估计人体，以跨视角单人姿态测地距离恢复时间偏移，再用测地中值融合并借场景几何置入度量世界。</li>
+<li>结果/结论：时间偏移平均误差不足一帧；RICH 上 PA-MPJPE 由 35.0 降至 25.4 mm，在 Ego-Exo4D、EgoHumans 上多项指标超过 HSfM 与 CHROMM。</li>
+<li>局限或适用：无需硬件同步假设，跨数据集泛化；摘要未说明其他局限。</li>
+</ol>
+<a id="151-2612.17680"></a>
+<h2>151. EMMA：通过环境扰动在流形上进行能量匹配</h2>
+<ul>
+<li><strong>原题</strong>：EMMA: Energy Matching on Manifolds through Ambient Perturbations</li>
+<li><strong>作者</strong>：Lukas Glaszner, Andreas Habring, Thomas Pock ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.LG, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17680">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17680">PDF</a></li>
+<li><strong>关键词</strong>：能量基先验、逆成像、分数匹配、流形、Metropolis Hastings</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 EMMA 学习显式的能量基逆成像先验，而非隐式去噪器或分数网络：训练能量在训练数据上取小值、远离数据时按凸目标轮廓增长，目标类似无梯度分数匹配。该方法有闭式解，在完全支撑与低维子流形数据下收敛到分数匹配；显式能量可用于变分重建与采样，并支持 Metropolis Hastings 校正。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：当代逆成像学习先验多由去噪器或分数网络隐式定义，缺少可直接使用的显式能量形式。</li>
+<li>方法：训练能量在数据处取小值、远离时按凸轮廓增长，构造类似无梯度分数匹配的目标并求其闭式解。</li>
+<li>结果/结论：闭式解在完全支撑与低维子流形下收敛到分数匹配，显式能量支持变分重建、采样与 Metropolis Hastings 校正，并在玩具例与去噪、加速 MRI 上验证。</li>
+<li>局限或适用：面向逆成像先验建模；摘要未说明其他局限。</li>
+</ol>
+<a id="152-2612.17667"></a>
+<h2>152. EgoREACH：真实工作场景中动作、相机轨迹与三维手部姿态的第一人称数据集</h2>
+<ul>
+<li><strong>原题</strong>：EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work</li>
+<li><strong>作者</strong>：Jikai Wang, Tianrui Wang, Justin Yue et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.RO</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17667">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17667">PDF</a></li>
+<li><strong>关键词</strong>：第一人称数据集、三维手部姿态、相机轨迹、原子动作、机器人学习</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：推出 EgoREACH 第一人称工作场景数据集，含 433 小时、49967 段、37 类工作场所、8 个领域的立体视频，配相机轨迹、三维手部姿态与原子动作描述。配套 StereoREACH 管线融合双目几何、相机跟踪与惯导重建运动；实验显示其提升手部姿态估计与机器人策略鲁棒性。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：真实环境中捕捉多样操作技能对视觉理解与机器人学习重要，但大规模精确三维运动标注难以获得。</li>
+<li>方法：StereoREACH 自动管线融合立体几何、相机跟踪与惯性测量，在重力对齐度量坐标系重建相机与手部运动并生成动作描述。</li>
+<li>结果/结论：以独立多相机参考验证标注精度，下游实验提升第一人称手部姿态估计，并使预训练机器人策略对仿真中未见干扰更鲁棒。</li>
+<li>局限或适用：面向工作场景日常操作与人类活动、机器人学习、世界建模研究；摘要未说明其他局限。</li>
+</ol>
+<a id="153-2612.17656"></a>
+<h2>153. ObjBridge：把对象级语言三维模型桥接到文本到场景检索</h2>
+<ul>
+<li><strong>原题</strong>：ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval</li>
+<li><strong>作者</strong>：Tengjia Kang, Fanghui Sun, Jilong Zhang et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.IR</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17656">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17656">PDF</a></li>
+<li><strong>关键词</strong>：文本到场景检索、语言三维模型、对象级证据、免训练、跨模态检索</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出免训练框架 ObjBridge，把对象级语言三维模型用于文本到三维场景检索：设计对象到场景证据提升机制，将两类查询视图中最强的语言-对象对应转为场景级相关性，再与全局检索分融合。在 7 个检索器与 2 个文本编码器的 56 种设置中 Rsum 全部提升，宏平均由 66.37 升至 84.56。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：语言三维模型的对象级表征与场景级检索粒度不同，难独立刻画整体场景相关性，现有方法仅隐式表示细粒度对象证据。</li>
+<li>方法：从两类互补查询视图提取最强语言-对象对应并提升为场景级证据，与完整图库上的全局检索分融合，无需重训。</li>
+<li>结果/结论：56 种报告设置的 Rsum 全部提升，宏平均从 66.37 升至 84.56，对象级基础特征对各类检索器提供互补证据。</li>
+<li>局限或适用：依赖已有对象级语言三维模型与全局检索器；摘要未说明其他局限。</li>
+</ol>
+<a id="154-2612.17641"></a>
+<h2>154. 自然动作的结构预测物理感知</h2>
+<ul>
+<li><strong>原题</strong>：The Structure of Natural Action Predicts Physical Perception</li>
+<li><strong>作者</strong>：Abdul-Rahim Deeb, Jason Fischer, Leyla Isik ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：q-bio.NC, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17641">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17641">PDF</a></li>
+<li><strong>关键词</strong>：物理感知、经验统计结构、泛化、Patchwork、自然视频</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究经验的统计结构如何支持跨不同物理事件的泛化。提出非参数框架 Patchwork，用所经历特征间的关系支持超出其获取情境的泛化：从日常物体操作的统计几何恢复关系，无需拟合人类行为数据或指定物理定律，即可跨多类物理事件预测感知扭曲幅度与物理属性判断；从自然视频直接重建经验时同样涌现该预测结构。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：感知能超越其发展所依的具体经验，经验的统计结构如何支撑跨不同物理事件的泛化是认知科学基本问题。</li>
+<li>方法：Patchwork 非参数框架以经验特征间关系支持泛化，从普通物体操作的统计几何恢复关系并作定量预测。</li>
+<li>结果/结论：不拟合行为数据、不指定物理定律即可预测多类事件的感知扭曲幅度与物理属性判断，自然视频重建经验时结构同样涌现。</li>
+<li>局限或适用：面向物理事件感知与泛化的认知建模；摘要未说明其他局限。</li>
+</ol>
+<a id="155-2612.17634"></a>
+<h2>155. 基于 RGB 与关键点的深度学习词级美国手语识别对比</h2>
+<ul>
+<li><strong>原题</strong>：RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition</li>
+<li><strong>作者</strong>：KaiJun He, Yaw Ofori-Addae, Emma Park et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, cs.AI, cs.CG, cs.CL</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17634">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17634">PDF</a></li>
+<li><strong>关键词</strong>：美国手语识别、词级识别、CNN-LSTM、MediaPipe 关键点、RGB 外观</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：对比两条词级美国手语识别管线：CNN-LSTM 用 ResNet-18 编码 RGB 帧接循环模型，MediaPipe-LSTM 提每手 21 个关键点建 126 维轨迹 LSTM，测 5 类与 10 类时准确率分别为 85.71%、94.6% 与 60.27%、73.5%，揭示两类特征的权衡。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：词级手语识别是实用手语转文字工具的前提，但手语动态、依赖手语者且录制条件多变，识别困难。</li>
+<li>方法：对比预训练 ResNet-18 加 LSTM 的 RGB 外观管线与 MediaPipe 提 21 个三维关键点建 126 维轨迹的 LSTM 管线，并做消融与摄像头原型时延测试。</li>
+<li>结果/结论：5 类上 CNN-LSTM 达 85.71%、MediaPipe-LSTM 达 94.6%，10 类为 60.27% 与 73.5%；关键点提取每帧约 30-40 ms 快于 CNN 的 70-80 ms。</li>
+<li>局限或适用：两管线用了不同片段质量过滤、测试集不同，准确率差距仅为指示性而非受控对比。</li>
+</ol>
+<a id="156-2612.17632"></a>
+<h2>156. UnsupTissueFlow：运动引导的无监督软组织分割</h2>
+<ul>
+<li><strong>原题</strong>：UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation</li>
+<li><strong>作者</strong>：Dennis N. Schneider, Lars Wagner, Daniel Rueckert et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17632">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17632">PDF</a></li>
+<li><strong>关键词</strong>：无监督分割、光流、软组织、腹腔镜手术、运动引导</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究手术视频中的无监督软组织分割：结直肠手术需识别并跟随解剖组织平面，仅凭外观难分辨。提出运动引导管线，利用连续腹腔镜帧间的像素表观运动识别具特征运动与形变模式的组织区域。在两个手术中心评估显示光流有助勾勒解剖边界，在未见中心上 HD95 较现有方法降低 5.18 个百分点。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：理解手术视频解剖结构对自主手术系统重要，而组织平面仅凭视觉外观难区分，现有方法多依赖人工标注或改做器械分割。</li>
+<li>方法：利用连续帧间像素光流识别具特定运动与形变模式的组织区域，实现无标注的运动引导分割。</li>
+<li>结果/结论：两个手术中心评估显示光流可帮助勾勒解剖边界，在未见中心上 HD95 较现有方法降低 5.18 个百分点。</li>
+<li>局限或适用：面向腹腔镜结直肠手术的组织平面识别，为大规模无监督手术场景理解奠基；摘要未说明其他局限。</li>
+</ol>
+<a id="157-2612.17629"></a>
+<h2>157. 面向 FPGA 视觉推理的整体图优化与协同设计</h2>
+<ul>
+<li><strong>原题</strong>：Monolithic Graph Optimization and Co-Design for FPGA Vision Inference</li>
+<li><strong>作者</strong>：Uygar Ege Kocakir, H. Fatih Ugurdag ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.AR, cs.CV, cs.PF</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17629">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17629">PDF</a></li>
+<li><strong>关键词</strong>：FPGA 推理、图优化、量化误差、YOLOv8m、测量驱动方法</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出测量驱动方法按固定顺序分离固定指令集加速器损失的三类来源：网络图、数值与主机运行时。先替换不兼容激活、把动态分块改写为静态分支，验证导出等价后再评估量化误差，最后测主机瓶颈。YOLOv8m 在 FPGA 上把 149 个分区并为单一子图，校正缺陷后达 68.19% mAP@0.5。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：部署后精度或速度损失可能源于网络图、数值或主机运行时，端到端测量容易把损失归因到错误来源。</li>
+<li>方法：按固定顺序隔离三类来源，替换不兼容激活、改写动态通道切分为静态分支，先做 FP32 等价核验再评估量化，并分阶段测主机运行时。</li>
+<li>结果/结论：YOLOv8m 把 149 个编译分区并为无主机回退的单一子图；校正导出缺陷后加速特征配 FP32 检测头达 68.19% mAP@0.5，板上视频流水线达 37.40 fps。</li>
+<li>局限或适用：以 YOLOv8m 为用例并在 YOLOv5su、SSDLite320 上验证通用性，不同模型需特定干预。</li>
+</ol>
+<a id="158-2612.17627"></a>
+<h2>158. 多视图总是更好吗？PRISM-ECG：评估心电分类的表征</h2>
+<ul>
+<li><strong>原题</strong>：Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification</li>
+<li><strong>作者</strong>：Eduardo de Moura Campos, Giovani D Lucafo, Diego Furtado Silva et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.LG, cs.CV, cs.CY</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17627">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17627">PDF</a></li>
+<li><strong>关键词</strong>：心电分类、多视图表征、视图选择、图神经网络、表征评估</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出 PRISM-ECG 评估 12 种心电变换为序列、图像与图视图：现有方法的视图变换常随意选取并忽略容量与集成效应。在统一协议下做任务特定视图选择，访问测试集前注册评估。三数据集上梯度提升 AUROC 接近 MiniROCKET；PTB-XL 图网络以少 58 倍参数逼近大 CNN。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多视图表征被用于改善心电分类，但各视图变换常随意选取，且忽视模型容量与集成效应，难以判断收益是否来自视图多样性。</li>
+<li>方法：在统一协议下评估 12 种变换为序列、图像、图视图，做任务特定视图选择，并在访问测试集前注册最终评估。</li>
+<li>结果/结论：三数据集上选定视图的梯度提升 AUROC 接近 MiniROCKET；PTB-XL 上图网络以少 58 倍参数逼近 33.6M CNN，Chapman-Shaoxing 上显式节律特征仍最强。</li>
+<li>局限或适用：表征效用随任务而异，多视图并非总更好；摘要未说明其他局限。</li>
+</ol>
+<a id="159-2612.17616"></a>
+<h2>159. TCut：无监督零样本分割的二邻接转置图与基于度的簇数估计</h2>
+<ul>
+<li><strong>原题</strong>：TCut: Biadjacency Transpose Graphs and Degree-Based Cluster Estimation for Unsupervised Zero-Shot Image Segmentation</li>
+<li><strong>作者</strong>：Tanmay Kulkarni, Pedro Gronda Garrigues, Marta Tintore Gazulla et al. ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17616">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17616">PDF</a></li>
+<li><strong>关键词</strong>：零样本分割、稳定扩散、谱聚类、二邻接转置图、簇数估计</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出图框架 TCut 做无监督零样本图像分割：用 Bhattacharyya 距离把锚点-块相似度视为二部图得二邻接转置（BT）图，借 Hellinger 界经薄 SVD 从较小矩阵做谱聚类；再拟合度分布核密度估计组数。COCO-Stuff-27 上比特征间隙法快约 1.65 倍且误差最低。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：预训练 Stable Diffusion 的自注意力层编码丰富空间语义，是无监督零样本分割基础，但稠密块图计算代价高、簇数难定。</li>
+<li>方法：构造 BT 图借薄 SVD 从锚点-块小矩阵做谱聚类，并用对度分布拟合核密度、数梯度极小值的方式解析估计物体组数。</li>
+<li>结果/结论：COCO-Stuff-27 上簇数估计比经典特征间隙启发式快约 1.65 倍且误差最低、准确率最高；掩码质量优于 DiffCut 但仍落后 DiffSeg 与 MAN-C。</li>
+<li>局限或适用：质量差距源于相近大小区域与碎片化背景；适用零样本无监督分割场景。</li>
+</ol>
+<a id="160-2612.17569"></a>
+<h2>160. 一次混合，共同学习：面向单轮联邦学习的预算化隐空间混合</h2>
+<ul>
+<li><strong>原题</strong>：Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning</li>
+<li><strong>作者</strong>：Ripu Daman Singh Bankawat, Bikash Santra ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.LG, cs.AI, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17569">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17569">PDF</a></li>
+<li><strong>关键词</strong>：单轮联邦学习、隐空间混合、知识蒸馏、特征摘要、隐私效用权衡</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：提出无生成器框架 FedLatMix 用于单轮联邦学习：客户端在归一化冻结编码器特征上训练仿射分类器，上传采样特征中点与参数；服务器用置信度加权蒸馏训练全局分类器，无需代理数据或合成样本。六个数据集、三种编码器下 54 种设置中 48 种精度最高，CIFAR-100 达 67.17%。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：单轮联邦学习靠紧凑特征摘要降低传输成本，但可能丢失对分类有用的信息。</li>
+<li>方法：客户端上传采样特征中点与仿射分类器参数，服务器用置信度加权蒸馏训练全局分类器，无需生成器、公共数据或合成样本优化。</li>
+<li>结果/结论：54 种设置中 48 种平均精度最高，CIFAR-100 ResNet-18 严重异构下达 67.17%、超最强基线 10.59 个百分点；固定中点降低信息泄露但有精度代价。</li>
+<li>局限或适用：非隐私版本仍易受成员推断攻击；可选差分隐私扩展量化额外隐私-效用权衡。</li>
+</ol>
+<a id="161-2612.17566"></a>
+<h2>161. GNSS 辅助自校准 UAV 摄影测量中的曝光时刻模糊性：不变性、可识别性与无曝光反馈的定时</h2>
+<ul>
+<li><strong>原题</strong>：Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback</li>
+<li><strong>作者</strong>：Balint Vanek ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.CV, eess.SY</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17566">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17566">PDF</a></li>
+<li><strong>关键词</strong>：UAV 摄影测量、时间标签误差、自校准、可识别性、曝光定时</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：本报告配套 GNSS 辅助自校准 UAV 摄影测量的时间标签误差研究，给出推导、可识别性与定时流程：理想块中公共时间误差可由主点吸收机架位移而精确等价；最小二乘分解预测真实块偏移，注入 -50 至 +100 ms 时检查点位移达预测值 83-105%；无曝光反馈图像可由自驾仪日志定时。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：GNSS 辅助自校准摄影测量中时间标签误差会使主点与物方发生偏移，需厘清其不变性与可识别性并给出无曝光反馈时的定时方法。</li>
+<li>方法：推导理想块的精确等价关系，用轨迹位移的最小二乘分解预测偏移，借先验权重与深度信息的两项平衡判断主点吸收偏移或相机残差暴露，并提出三次运行与曝光事件日志的定时流程。</li>
+<li>结果/结论：注入偏移下检查点位移达预测 83-105%、主点达 96-101%；四次飞行自校准时间偏移与电曝光事件差 -5.3 至 +5.1 ms，无时间参数软件可估至 1-2 ms。</li>
+<li>局限或适用：时间偏移、前杠杆臂与主点沿机架轴可交换，相机俯仰会打破权重与深度的平衡；面向固定翼航块与商用软件。</li>
+</ol>
+<a id="162-2612.17505"></a>
+<h2>162. 从早期训练预测神经网络精度：基于激活的 Taylor 重要性与输入冗余</h2>
+<ul>
+<li><strong>原题</strong>：Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy</li>
+<li><strong>作者</strong>：Trisrota Bose, Radu Timofte, Dmitry Ignatov ｜ <strong>投稿</strong>：2026-12-10 ｜ <strong>分类</strong>：cs.LG, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.17505">arXiv</a> · <a href="https://arxiv.org/pdf/2612.17505">PDF</a></li>
+<li><strong>关键词</strong>：精度预测、早期训练、Taylor 重要性、激活、神经架构搜索</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：研究早期训练的廉价内部测量能否提升精度预测：提出基于激活 Taylor 重要性，估计移除每层激活时训练损失变化并在层内平均。NAS-Bench-201 上加入它使 MAE 降 23.7-26.6%、Spearman 相关升 0.19-0.22；LEMUR 上 RMSE 由 9.09 降至 8.47。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：设计网络需训练大量候选，耗时耗算力，探究早期内部测量能否超越仅用早期精度的预测。</li>
+<li>方法：定义基于激活的 Taylor 重要性并叠加到语言模型预测器、梯度提升树等，配合 Holm 校正与嵌套按架构分组评估。</li>
+<li>结果/结论：NAS-Bench-201 上 MAE 降 23.7-26.6%、相关升 0.19-0.22，LEMUR 上 RMSE 由 9.09 降至 8.47；测量每检查点约 0.49 秒。</li>
+<li>局限或适用：增益跨预测器成立但依赖早期轮次可用；摘要未说明其他局限。</li>
+</ol>
+<a id="163-2612.18591"></a>
+<h2>163. 量化多模态大语言模型中的偏差：弃答偏移与输出不稳定</h2>
+<ul>
+<li><strong>原题</strong>：Bias in Quantized MLLMs: Abstention Shifts and Output Instability</li>
+<li><strong>作者</strong>：Satya Uday Sanku, Zaima Zarnaz, Ian Cody Koratsky et al. ｜ <strong>投稿</strong>：2026-12-09 ｜ <strong>分类</strong>：cs.LG, cs.CL, cs.CV</li>
+<li><strong>链接</strong>：<a href="https://arxiv.org/abs/2612.18591">arXiv</a> · <a href="https://arxiv.org/pdf/2612.18591">PDF</a></li>
+<li><strong>关键词</strong>：多模态大模型、后训练量化、偏差、弃答行为、输出坍缩</li>
+</ul>
+<p><strong>摘用（可直接引用）</strong>：评估后训练量化对多模态大模型偏差的影响：对 Qwen3-VL-Instruct 三个规模、四种量化设置，以 LLaVA-v1.5-7B 为基线在多个基准上测试。发现 W4A16 主要改变模糊题的弃答行为而非刻板印象方向；关键风险是输出坍缩，尤其小模型会使聚合偏差分数失真，建议联合报告弃答与生成质量。</p>
+<p><strong>要点</strong>：</p>
+<ol>
+<li>问题/动机：多模态大语言模型部署前常被量化，但其在后训练量化下的偏差行为尚不清楚。</li>
+<li>方法：跨三规模四量化设置评估 Qwen3-VL-Instruct，并以 LLaVA-v1.5-7B 为跨族基线，在多个偏差与图像基准上测量。</li>
+<li>结果/结论：W4A16 主要改变模糊题上选 UNKNOWN 的弃答行为而非刻板印象方向，无偏答案率波动大；小模型输出坍缩会使聚合偏差分数误导。</li>
+<li>局限或适用：主张同时报告弃答、无效输出、刻板印象方向、人口统计精度与生成质量；摘要未说明其他局限。</li>
+</ol>
+</div>
+<div class="card" style="margin-top:20px;padding:18px 28px">
+  <h2 style="margin-top:0;border:0;padding:0">历史中文摘用</h2>
+  <nav><a href="最新-2026-12-15.html">2026-12-15</a></nav>
+</div>
+<footer>本地定时任务每日更新 · GitHub 私有仓库仅作云端备份</footer>
+</div>
+</body>
+</html>
