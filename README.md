@@ -2,7 +2,7 @@
 
 
 <!-- LATEST:LINK:START -->
-> 最新一期：[最新-2026-12-15.html（HTML，双击打开）](最新-2026-12-15.html) ｜ [最新-2026-12-15.md（Markdown）](最新-2026-12-15.md) ｜ 2026-12-15：今日新增 163 篇，以下为逐篇独立中文摘用。
+> 最新一期：[最新-2026-12-16.html（HTML，双击打开）](最新-2026-12-16.html) ｜ [最新-2026-12-16.md（Markdown）](最新-2026-12-16.md) ｜ 2026-12-16：今日新增 400 篇，以下为逐篇独立中文摘用。
 <!-- LATEST:LINK:END -->
 
 每天自动抓取 arXiv `cs.CV`（计算机视觉与模式识别）分类的最新投稿，按日期归档并更新本页榜单。内容为论文标题、作者、摘要、分类与原文链接，适合快速扫一眼当天 CV / 深度学习视觉方向的新工作。
@@ -17,30 +17,30 @@
 
 <!-- PAPERS:START -->
 
-> 共收录 **5000** 篇 · 最近更新 2026-12-15 05:21 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
+> 共收录 **5000** 篇 · 最近更新 2026-12-16 05:22 (UTC+8) · 每天 08:23 (UTC+8) 自动更新
 
 | 投稿日期 | 标题 | 作者 | 分类 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-11 | ArcheOne-3D: Grounding Any 3D Object in the Wild | Dingkang Liang, Sifan Tu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.19038) · [pdf](https://arxiv.org/pdf/2612.19038) |
-| 2026-12-11 | SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images | Qinpei Luo, Ruichun Ma et al. | cs.CV | [abs](https://arxiv.org/abs/2612.19037) · [pdf](https://arxiv.org/pdf/2612.19037) |
-| 2026-12-11 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | Sara Pieri, Paul Pacaud et al. | cs.RO | [abs](https://arxiv.org/abs/2612.19034) · [pdf](https://arxiv.org/pdf/2612.19034) |
-| 2026-12-11 | FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition | Ünsal Öztürk, Hatef Otroshi Shahreza et al. | cs.CV | [abs](https://arxiv.org/abs/2612.19012) · [pdf](https://arxiv.org/pdf/2612.19012) |
-| 2026-12-11 | Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing | Rodrigo Da-Silva-Gomez, Javier Melero-Deza et al. | cs.RO | [abs](https://arxiv.org/abs/2612.19001) · [pdf](https://arxiv.org/pdf/2612.19001) |
-| 2026-12-11 | What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models | Matteo Morellini, Francesco Gentile et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18990) · [pdf](https://arxiv.org/pdf/2612.18990) |
-| 2026-12-11 | Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models | Mahyar Ghazanfari, Milad Heidari Sorkhehdizaj et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18988) · [pdf](https://arxiv.org/pdf/2612.18988) |
-| 2026-12-11 | Action-Conditioned Video World Model as a Generalist Robotic Data Platform | Weiyang Jin, Haoyu Wu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18985) · [pdf](https://arxiv.org/pdf/2612.18985) |
-| 2026-12-11 | Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2 | Vishal Das, Vivek Khetan | cs.AI | [abs](https://arxiv.org/abs/2612.18975) · [pdf](https://arxiv.org/pdf/2612.18975) |
-| 2026-12-11 | Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model | Shengming Yin, Zhening Liu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18943) · [pdf](https://arxiv.org/pdf/2612.18943) |
-| 2026-12-11 | There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching | Krishna Srikar Durbha, Shashank Gupta et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18933) · [pdf](https://arxiv.org/pdf/2612.18933) |
-| 2026-12-11 | TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection | Shiyun Lang, Haisu Guan et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18922) · [pdf](https://arxiv.org/pdf/2612.18922) |
-| 2026-12-11 | Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head | Elian Alfonso Lopez Preciado | cs.CV | [abs](https://arxiv.org/abs/2612.18911) · [pdf](https://arxiv.org/pdf/2612.18911) |
-| 2026-12-11 | No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines | Maulik Chevli, Johannes Brandt et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18892) · [pdf](https://arxiv.org/pdf/2612.18892) |
-| 2026-12-11 | MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor | Karanpreet Raja, SaiKiran Tedla et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18891) · [pdf](https://arxiv.org/pdf/2612.18891) |
-| 2026-12-11 | MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding | Louis Geist, Elliot Vincent et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18889) · [pdf](https://arxiv.org/pdf/2612.18889) |
-| 2026-12-11 | Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification | Xin Tian, Jiuliu Lu et al. | eess.IV | [abs](https://arxiv.org/abs/2612.18876) · [pdf](https://arxiv.org/pdf/2612.18876) |
-| 2026-12-11 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | Théo Danielou, Antoine Saporta et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18862) · [pdf](https://arxiv.org/pdf/2612.18862) |
-| 2026-12-11 | Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features | Onur Ali Zeybekoglu, David Tilly et al. | eess.IV | [abs](https://arxiv.org/abs/2612.18860) · [pdf](https://arxiv.org/pdf/2612.18860) |
-| 2026-12-11 | Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry | Pujith Kachana, Samuel Li et al. | cs.CV | [abs](https://arxiv.org/abs/2612.18840) · [pdf](https://arxiv.org/pdf/2612.18840) |
+| 2026-12-14 | Just-in-Time Worlds: An Agentic World Model That Grows Where You Go | Canyu Zhao, Xunzhi Xiang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22951) · [pdf](https://arxiv.org/pdf/2612.22951) |
+| 2026-12-14 | Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy | Jini Yang, Chenglin Cui et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22942) · [pdf](https://arxiv.org/pdf/2612.22942) |
+| 2026-12-14 | GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors | Qi Wu, Tarasha Khurana et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22925) · [pdf](https://arxiv.org/pdf/2612.22925) |
+| 2026-12-14 | Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning | Khiem Vuong, Nikhil Keetha et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22924) · [pdf](https://arxiv.org/pdf/2612.22924) |
+| 2026-12-14 | TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery | Mehmet Ozan Unal, Hasan Taşkın et al. | eess.IV | [abs](https://arxiv.org/abs/2612.22915) · [pdf](https://arxiv.org/pdf/2612.22915) |
+| 2026-12-14 | Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative | Hamed Amini, Shohreh Kasaei | cs.CV | [abs](https://arxiv.org/abs/2612.22913) · [pdf](https://arxiv.org/pdf/2612.22913) |
+| 2026-12-14 | Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation | Shin-Fang Chng, Hanwen Yang et al. | cs.RO | [abs](https://arxiv.org/abs/2612.22905) · [pdf](https://arxiv.org/pdf/2612.22905) |
+| 2026-12-14 | SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks | Amina Izbassar, Luis Vitor Zerkowski | cs.HC | [abs](https://arxiv.org/abs/2612.22894) · [pdf](https://arxiv.org/pdf/2612.22894) |
+| 2026-12-14 | AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer | Usman Khan | cs.CV | [abs](https://arxiv.org/abs/2612.22892) · [pdf](https://arxiv.org/pdf/2612.22892) |
+| 2026-12-14 | Reins: Agentic Autonomous Driving | Ellington Kirby, Elias Ramzi et al. | cs.RO | [abs](https://arxiv.org/abs/2612.22840) · [pdf](https://arxiv.org/pdf/2612.22840) |
+| 2026-12-14 | ConstructionBench: How Does Collaborative Visual Construction Scale? | Jasin Cekinmez, Addison J. Wu et al. | cs.AI | [abs](https://arxiv.org/abs/2612.22831) · [pdf](https://arxiv.org/pdf/2612.22831) |
+| 2026-12-14 | BEP: Enforcing Energy Budgets for Individual Sessions in Adaptive Video Streaming | Yikang Qiao, Desen Zha et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22795) · [pdf](https://arxiv.org/pdf/2612.22795) |
+| 2026-12-14 | KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners | Lechen Hu, Zhengxian Chen et al. | cs.RO | [abs](https://arxiv.org/abs/2612.22782) · [pdf](https://arxiv.org/pdf/2612.22782) |
+| 2026-12-14 | Direct Text-Driven Humanoid Control as Motion Diffusion | Zichong Meng, Zeyu Han et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22772) · [pdf](https://arxiv.org/pdf/2612.22772) |
+| 2026-12-14 | Procedural VFX Generation with AI Agents | Yuekun Dai, Weifeng Chen et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22765) · [pdf](https://arxiv.org/pdf/2612.22765) |
+| 2026-12-14 | RelScan: Open-Vocabulary Object Relations for 3D Scans with Query-Time Semantic Cracking | Soham Pahari, Mohammad Farukh Hashmi et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22760) · [pdf](https://arxiv.org/pdf/2612.22760) |
+| 2026-12-14 | NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing | Yanan Wang, Tianyi Wang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22751) · [pdf](https://arxiv.org/pdf/2612.22751) |
+| 2026-12-14 | ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling | Dongxu Wei, Minqing Huang et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22746) · [pdf](https://arxiv.org/pdf/2612.22746) |
+| 2026-12-14 | HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining | Yuhan Chen, Wenxuan Yu et al. | cs.CV | [abs](https://arxiv.org/abs/2612.22742) · [pdf](https://arxiv.org/pdf/2612.22742) |
+| 2026-12-14 | YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO | Michael Holm, Guang Lin | cs.CV | [abs](https://arxiv.org/abs/2612.22727) · [pdf](https://arxiv.org/pdf/2612.22727) |
 
 <!-- PAPERS:END -->
 
@@ -50,6 +50,7 @@
 
 <!-- ARCHIVE:START -->
 
+- [2026-12-16](data/2026-12-16.md)
 - [2026-12-15](data/2026-12-15.md)
 - [2026-12-14](data/2026-12-14.md)
 - [2026-12-13](data/2026-12-13.md)
@@ -63,7 +64,6 @@
 - [2026-12-05](data/2026-12-05.md)
 - [2026-12-03](data/2026-12-03.md)
 - [2026-12-02](data/2026-12-02.md)
-- [2026-12-01](data/2026-12-01.md)
 
 <!-- ARCHIVE:END -->
 
